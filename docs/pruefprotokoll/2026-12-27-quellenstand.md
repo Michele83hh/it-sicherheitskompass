@@ -84,3 +84,47 @@ Die Angabe „24-48 Stunden“ stand schon nicht mehr im Text. Gestrichen ist �
 Die Frage selbst nennt die 3-2-1-Regel nicht mehr; sie stand noch in der Empfehlung `rn1`. Die Seite des CIS zu Control 11 zeigt öffentlich nur Titel und Kurzbeschreibung; dort kommt „3-2-1“ nicht vor. In der Empfehlung ist „monatlichen“ zu „regelmäßigen“ geändert und ergänzt: „Die 3-2-1-Regel ist eine Faustregel und kein Zitat aus den CIS Controls.“
 
 **Nicht geprüft:** der Wortlaut der Schutzmaßnahmen 11.1 bis 11.5 (nur nach Anmeldung beim CIS abrufbar) und damit der Bezug „CIS Control 11.1-11.4“ der Empfehlung. Die 3-2-1-Regel steht außerdem in Texten zu SOC 2, IT-Grundschutz und auf den Wissensseiten; die sind nicht angefasst.
+
+## Nachtrag 2: TISAX-Hilfetexte und Empfehlungen ganz gegen den VDA ISA 2027.1 gelegt
+
+**Quelle:** VDA ISA 2027.1, deutsch und englisch (enx.com, Abruf 27.12.2026), Muss- und Sollte-Anforderungen und Zusatzanforderungen von 42 Controls. Gelesen wurden alle 36 Hilfetexte und alle 24 Empfehlungen (deutsch); die englischen Texte wurden an denselben Stellen mit dem englischen Wortlaut des Katalogs geändert.
+
+**Maßstab:** Ein Satz mit „muss“, „verlangt“, „fordert“ oder einer Zuschreibung an TISAX, den VDA ISA oder OEMs braucht eine Fundstelle im Katalog. Steht dort eine Sollte-Anforderung oder nichts, heißt es jetzt „sollte“ oder „sinnvoll ist“. Sätze mit „Sie brauchen“, „Sorgen Sie dafür“ und „Klären Sie“ sind Empfehlungen des Tools und bleiben.
+
+### Hilfetexte: 21 Fragen, 23 Stellen je Sprache
+
+| Frage | Vorher (Kern) | Jetzt | Beleg |
+|---|---|---|---|
+| `org-q2` | Rollen „müssen … gegenüber OEM-Partnern nachgewiesen werden können“ | Zuständigkeiten definiert, dokumentiert, zugewiesen; Ansprechpartner bei Geschäftspartnern bekannt | 1.2.2 muss |
+| `per-q2` | Schulungen „müssen“ vier Themen abdecken | Inhalte laut Katalog als Sollte-Anforderung, übrige Themen als Empfehlung | 2.1.3 sollte |
+| `per-q3` | Vereinbarungen „müssen“ Umfang, Dauer, Sanktionen regeln | Inhalte laut Katalog als Sollte-Anforderung | 6.1.2 sollte |
+| `phy-q2` | „Mobile Geräte müssen verschlüsselt sein“ | Aspekte Verschlüsselung, Zugangsschutz, Kennzeichnung | 3.1.4 muss |
+| `phy-q3`, `bs-q1`, `kom-q3` | „muss“ ohne Fundstelle | „sollte“ | kein Beleg |
+| `tech-q1` | „Jedes Asset muss einem Verantwortlichen zugeordnet … sein“ | Sollte-Anforderung; Klassifizierung ist Muss | 1.3.1 sollte, 1.3.2 muss |
+| `tech-q2` | Schema „muss“ zu OEM-Klassifizierungen passen; alles „muss“ gekennzeichnet werden | OEM-Bezug als Empfehlung; Vorgaben für den Umgang je Klassifizierung | 1.3.2 muss |
+| `tech-q3` | „Viele OEMs fordern ein vollständiges USB-Verbot …“ | gestrichen | kein Beleg |
+| `proto-q1` | „zentrales Differenzierungsmerkmal gegenüber ISO 27001“; „OEMs verlangen …“; Konzept „muss“ Tarnung, Fotoverbot, Transport umfassen | eigenes Modul; Richtlinie und Sicherheitskonzept mit den sechs Aspekten des Katalogs; Verweis auf 8.1.2 und 8.1.10 | 8.1.1, 8.2.1, 8.1.2, 8.1.10 muss |
+| `proto-q3` | „OEMs fordern …“; Anforderungen „müssen“ weitergegeben und geprüft werden | Freigabe des Auftraggebers und Geheimhaltungsvereinbarungen | 8.1.6 muss |
+| `ds-q1` | „Datenschutzanforderungen, die über die reine Informationssicherheit hinausgehen“ | eigenes Modul Datenschutz | Aufbau des Katalogs |
+| `zk-q3` | „Shared-Admin-Konten müssen vermieden werden“ | Nutzung von Sammel-Konten muss geregelt sein; Vermeiden als Empfehlung | 4.1.3 muss |
+| `kry-q1` | Richtlinie „muss“ vier Bereiche umfassen; alte Algorithmen „dürfen nicht“ | Konzept als Sollte-Anforderung; Muss ist die Sicherheit nach anerkannter Industrienorm | 5.1.1 muss und sollte |
+| `kry-q2` | OEM-Daten „müssen verschlüsselt gespeichert und übertragen werden“ | Übertragung bei hohem Schutzbedarf; Speicherung als Empfehlung | 5.1.2 hoch |
+| `kry-q3` | Schlüssel „müssen“ erzeugt, rotiert, widerrufen werden | „sollten“; Lebenszyklus als Sollte-Anforderung | 5.1.1 sollte |
+| `bs-q2` | Schutzsoftware „muss“ überall laufen; „besondere Anforderungen“ für Produktionsnetze | Sollte-Anforderungen des Katalogs; alternative Maßnahmen für Systeme ohne Schutzsoftware | 5.2.3 sollte |
+| `bs-q3` | „essentiell für TISAX-Compliance“; Scans und Fristen als Pflicht | Schwachstellen sammeln, bewerten, behandeln; Patch-Management als Sollte; Scans als Empfehlung | 5.2.5 muss und sollte |
+| `kom-q2` | MFA, WPA3, getrenntes Gäste-WLAN als Pflicht | Aspekte für Fernzugriffe laut Katalog; Rest als Empfehlung | 5.1.2 sollte |
+| `lief-q1` | „Ohne vertragliche Absicherung haften Sie …“ | gestrichen; Weitergabe vertraglicher Vereinbarungen mit Fundstelle | 6.1.1 muss |
+
+### Empfehlungen: 6 von 24
+
+- `org1`: „Die Leitlinie muss Prototypenschutz … abdecken“ steht jetzt als „sollte“.
+- `phy2`: Titel und Text sprachen von Videoüberwachung „gemäß VDA ISA“. Control 8.2.6 verlangt ein Einbruchmeldesystem mit Weiterleitung an Sicherheitsdienst oder Leitstelle oder eine 24/7-Bewachung; so steht es jetzt da.
+- `proto1`: „Dies umfasst … Verschrottung“ ist als Empfehlung gefasst.
+- `zk1`, `zk2`, `bs1`: Die im Text genannte ISO-Nummer stand nicht in der Zuordnung des Katalogs. Jetzt A.5.18 (`zk1`), A.8.5 (`zk2`); bei `bs1` ist die ISO-Angabe gestrichen, weil der Katalog für 5.2.3 „A.8.1“ nennt (schon am 14.11. als Auffälligkeit vermerkt).
+- Bei 15 der übrigen 18 Empfehlungen stimmt die ISO-Nummer im Text mit der Zuordnung des Katalogs überein, bei 3 steht keine.
+
+### Stufentexte
+
+Die 144 Stufentexte beschreiben Umsetzungsstände, die das Tool festlegt. Durchgesehen sind die 35 Stufentexte, die TISAX, den VDA ISA, OEMs oder Assessments nennen. Keiner schreibt dem Katalog eine Anforderung zu; geändert ist nichts.
+
+**Nicht geprüft:** die übrigen 109 Stufentexte; die Abstufung selbst (was Stufe 1, 2 oder 3 ist) stammt nicht aus dem Katalog. Die Texte „firstStep“ der Empfehlungen enthalten Zahlen des Tools (zum Beispiel „mindestens monatlich“, „quartalsweise“), die als Empfehlung stehen. Die Empfehlungsanzeige auf der Ergebnisseite ist im Browser nicht angesehen.

@@ -4020,7 +4020,7 @@
     },
     "questions": {
       "bsQ1": {
-        "help": "System hardening means minimising the attack surface of your IT systems: disabling unneeded services, closing open ports, changing default passwords, restricting user rights and patching promptly. You need documented hardening guidelines, ideally based on CIS Benchmarks or comparable standards. Systems connected to OEMs in particular must be hardened.",
+        "help": "System hardening means minimising the attack surface of your IT systems: disabling unneeded services, closing open ports, changing default passwords, restricting user rights and patching promptly. You need documented hardening guidelines, ideally based on CIS Benchmarks or comparable standards. Systems connected to OEMs in particular should be hardened.",
         "maturity": {
           "level0": "No systematic hardening — systems run with default configurations, patches are not applied regularly",
           "level1": "Individual hardening measures on certain systems, but no standardised process — patch management reactive and patchy",
@@ -4031,7 +4031,7 @@
         "tooltip": "VDA ISA 2027.1, control 5.2.5: “To what extent are vulnerabilities identified and addressed?” The German VDA ISA 2027.1 does not use the term “hardening” in its controls."
       },
       "bsQ2": {
-        "help": "Control 5.2.3 requires that technical and organizational measures for protection against malware are defined and implemented. All workstations, servers and gateways must be equipped with up-to-date protection software. Check whether signatures are updated automatically, whether real-time scanning is active and whether incidents are centrally logged and evaluated. Special requirements apply to production networks.",
+        "help": "Control 5.2.3 requires that technical and organizational measures for protection against malware are defined and implemented. As should requirements, the catalogue lists malware protection software that is updated automatically at regular intervals and inspection of data transferred by central gateways. Check whether signatures are updated automatically, whether real-time scanning is active and whether incidents are centrally logged and evaluated. For IT systems operated without malware protection software, alternative measures should be implemented (e.g. network isolation).",
         "maturity": {
           "level0": "No systematic malware protection — no antivirus on all systems, no central management",
           "level1": "Antivirus software on most workstations, but no central management — signatures not always current, not all servers and endpoints covered",
@@ -4042,7 +4042,7 @@
         "tooltip": "VDA ISA 2027.1, control 5.2.3: “To what extent are IT systems protected against malware?”"
       },
       "bsQ3": {
-        "help": "Systematic vulnerability management is essential for TISAX compliance. You must carry out regular vulnerability scans (internal and external), prioritise the results by severity (CVSS) and apply patches within defined deadlines. Vulnerabilities in systems with OEM connections or access to prototype data are particularly critical.",
+        "help": "Control 5.2.5 requires information on technical vulnerabilities to be gathered and evaluated (e.g. using CVSS), affected IT systems to be identified and the risks to be treated. Adequate patch management is a should requirement. Regular vulnerability scans (internal and external) and defined deadlines for patches are sensible. Vulnerabilities in systems with OEM connections or access to prototype data are particularly critical.",
         "maturity": {
           "level0": "No vulnerability management — no regular scans, no systematic patch prioritisation",
           "level1": "Occasional vulnerability scans, but not regular — results are not systematically followed up, no defined remediation deadlines",
@@ -4086,7 +4086,7 @@
         "tooltip": "VDA ISA 2027.1, control 1.5.1: “To what extent is compliance with information security ensured in procedures and processes?” control 1.5.2: “To what extent is the ISMS reviewed by an independent authority?”"
       },
       "dsQ1": {
-        "help": "TISAX also covers data protection requirements that go beyond pure information security. As an automotive supplier you process personal data of employees, customers and contacts. Check whether a data protection officer is designated, whether a record of processing activities is maintained and whether the GDPR principles (lawfulness, purpose limitation, data minimisation) are observed.",
+        "help": "The VDA ISA contains a separate data protection module. As an automotive supplier you process personal data of employees, customers and contacts. Check whether a data protection officer is designated, whether a record of processing activities is maintained and whether the GDPR principles (lawfulness, purpose limitation, data minimisation) are observed.",
         "maturity": {
           "level0": "No systematic consideration of data protection requirements — no data protection officer designated, no record of processing activities",
           "level1": "Data protection officer designated, but data protection processes not fully implemented — record of processing activities incomplete, no data protection impact assessments",
@@ -4130,7 +4130,7 @@
         "tooltip": "VDA ISA 2027.1, control 5.2.7: “​To what extent is the network of the organization managed?”"
       },
       "komQ2": {
-        "help": "You need a complete overview of all network services and connections. VPN access for remote maintenance and home office must be secured with strong authentication (MFA). Wi-Fi networks require WPA3 or WPA2-Enterprise; guest Wi-Fi must be separated from the corporate network. Remote maintenance access by OEMs and service providers must be controlled particularly closely.",
+        "help": "You need a complete overview of all network services and connections. For remote access connections, control 5.1.2 (should requirement) lists the aspects encryption, authentication strength, granting and termination of access, and using a secured connection (e.g. VPN). Secure VPN access for remote maintenance and home office with strong authentication (MFA). For Wi-Fi, WPA3 or WPA2-Enterprise and a guest Wi-Fi separated from the corporate network are recommended. Remote maintenance access by OEMs and service providers should be controlled particularly closely.",
         "maturity": {
           "level0": "No systematic overview or control of network services — VPN without MFA, open Wi-Fi networks, uncontrolled remote maintenance access",
           "level1": "Basic VPN solution and Wi-Fi encryption in place, but no MFA — network services not fully documented, remote maintenance access not secured uniformly",
@@ -4141,7 +4141,7 @@
         "tooltip": "VDA ISA 2027.1, control 5.2.7: “​To what extent is the network of the organization managed?” control 5.3.2: “To what extent are requirements for network services defined?”"
       },
       "komQ3": {
-        "help": "Control 5.1.2 requires measures for the protection of transferred contents against unauthorized access; for high protection needs at least transport encryption or similarly effective measures, for very high protection needs content encryption. Design data, prototype information and quality data must be transferred via secure channels — e.g. OEM-specific platforms (Teamcenter, ENOVIA), encrypted data transfer solutions or SFTP.",
+        "help": "Control 5.1.2 requires measures for the protection of transferred contents against unauthorized access; for high protection needs at least transport encryption or similarly effective measures, for very high protection needs content encryption. Design data, prototype information and quality data should be transferred via secure channels — e.g. OEM-specific platforms (Teamcenter, ENOVIA), encrypted data transfer solutions or SFTP.",
         "maturity": {
           "level0": "No secured data exchange channels — confidential data is exchanged via unencrypted email or open file-sharing services",
           "level1": "Individual secure channels (e.g. OEM portal) are used, but no uniform standard — confidential data is still partly sent by email",
@@ -4152,7 +4152,7 @@
         "tooltip": "VDA ISA 2027.1, control 5.1.2: “To what extent is information protected during transfer?”"
       },
       "kryQ1": {
-        "help": "You need a documented cryptography policy defining which encryption mechanisms and key lengths are used. The policy must cover data encryption (at rest and in transit), email encryption, disk encryption of mobile devices and VPN connections. Outdated algorithms (e.g. MD5, SHA-1, DES) may no longer be used.",
+        "help": "You need a documented cryptography policy defining which encryption mechanisms and key lengths are used. Under control 5.1.1, a concept should cover cryptographic methods, key strengths and the lifecycle of keys. It makes sense to include data encryption (at rest and in transit), email encryption, disk encryption of mobile devices and VPN connections. The catalogue requires all procedures to provide the required security according to the recognized industry standard; you should no longer use outdated algorithms (e.g. MD5, SHA-1, DES).",
         "maturity": {
           "level0": "No cryptography policy in place — encryption is used sporadically and without standards",
           "level1": "Individual encryption measures implemented (e.g. VPN), but no overarching policy — algorithms and key lengths not standardised",
@@ -4163,7 +4163,7 @@
         "tooltip": "VDA ISA 2027.1, control 5.1.1: “To what extent is the use of cryptographic procedures managed?”"
       },
       "kryQ2": {
-        "help": "This is particularly relevant for automotive suppliers: OEM design data, prototype information and test results must be stored and transferred encrypted. You need disk encryption for mobile devices, encryption of databases with protection needs and the use of secure transfer protocols (TLS 1.2+, SFTP, encrypted email) for data exchange with OEMs.",
+        "help": "For high protection needs, control 5.1.2 requires information to be transferred in encrypted form (at least transport encryption) or protected by similarly effective measures. You should store and transfer OEM design data, prototype information and test results encrypted. You need disk encryption for mobile devices, encryption of databases with protection needs and the use of secure transfer protocols (TLS 1.2+, SFTP, encrypted email) for data exchange with OEMs.",
         "maturity": {
           "level0": "No systematic encryption — confidential data is stored unencrypted and transferred by email or FTP",
           "level1": "Partial encryption in place (e.g. HTTPS for web applications), but no consistent implementation — hard drives of mobile devices not encrypted, internal email traffic unencrypted",
@@ -4174,7 +4174,7 @@
         "tooltip": "VDA ISA 2027.1, control 5.1.1: “To what extent is the use of cryptographic procedures managed?” control 5.1.2: “To what extent is information protected during transfer?”"
       },
       "kryQ3": {
-        "help": "Even the strongest encryption is worthless if the keys are managed insecurely. You need documented key management: keys must be generated with cryptographically secure random generators, stored in secured keystores, rotated regularly and revoked immediately upon suspected compromise. Particularly important for certificates used in OEM data exchange.",
+        "help": "Even the strongest encryption is worthless if the keys are managed insecurely. You need documented key management: keys should be generated with cryptographically secure random generators, stored in secured keystores, rotated regularly and revoked immediately upon suspected compromise. As a should requirement, control 5.1.1 lists procedures for the complete lifecycle of cryptographic keys. Particularly important for certificates used in OEM data exchange.",
         "maturity": {
           "level0": "No key management — keys are generated ad hoc, stored in configuration files, not rotated or revoked",
           "level1": "Basic awareness of key protection, but no documented process — keys are managed manually, rotation does not happen regularly",
@@ -4185,7 +4185,7 @@
         "tooltip": "VDA ISA 2027.1, control 5.1.1: “To what extent is the use of cryptographic procedures managed?”"
       },
       "liefQ1": {
-        "help": "As an automotive supplier, you must pass your OEMs' security requirements on to your own suppliers and service providers. Contracts should contain clauses on confidentiality, information protection, audit rights, incident reporting duties and TISAX label requirements. Without contractual safeguards, you are liable for security incidents at your suppliers.",
+        "help": "Under control 6.1.1, contractual agreements with clients and customers must, where applicable, be passed on to contractors and partners. Contracts should contain clauses on confidentiality, information protection, audit rights, incident reporting duties and TISAX label requirements.",
         "maturity": {
           "level0": "No information security requirements in supplier contracts — service providers get access without contractual security obligations",
           "level1": "General confidentiality clauses exist, but no specific information security requirements — no audit rights, no reporting duties agreed",
@@ -4229,7 +4229,7 @@
         "tooltip": "VDA ISA 2027.1, control 1.1.1: “To what extent are information security policies available?”"
       },
       "orgQ2": {
-        "help": "An information security officer (ISO) should be designated who reports directly to management. In addition, responsibilities for risk management, incident handling, physical security and prototype protection must be clearly assigned. In the automotive industry, these roles must also be demonstrable towards OEM partners.",
+        "help": "An information security officer (ISO) should be designated who reports directly to management. Under control 1.2.2, responsibilities for information security must be defined, documented and assigned, for example for risk management, incident handling, physical security and prototype protection. The contact persons must be known within the organization and to relevant business partners.",
         "maturity": {
           "level0": "No defined roles for information security — nobody is formally responsible for information security topics",
           "level1": "Information security officer informally designated, but no documented role description, no clear separation of responsibilities",
@@ -4262,7 +4262,7 @@
         "tooltip": "VDA ISA 2027.1, control 2.1.1: “To what extent is the qualification of employees for sensitive work fields ensured?”"
       },
       "perQ2": {
-        "help": "All employees — including temporary staff and agency workers — should receive regular information security training. The training must cover handling confidential OEM data, prototype protection, recognising social engineering and reporting duties for security incidents. Under control 2.1.3, participation in training and awareness measures should be documented.",
+        "help": "All employees — including temporary staff and agency workers — should receive regular information security training. As contents of a training concept, control 2.1.3 (should requirement) lists, among others, the information security policy, reporting of information security events, reaction to occurrence of malware and the use of non-disclosure agreements. Handling confidential OEM data, prototype protection and social engineering are also sensible topics. Under control 2.1.3, participation in training and awareness measures should be documented.",
         "maturity": {
           "level0": "No information security training — employees are not sensitised systematically",
           "level1": "Occasional training as needed, but no annual programme — no success monitoring, not all employees covered",
@@ -4273,7 +4273,7 @@
         "tooltip": "VDA ISA 2027.1, control 2.1.3: “To what extent is staff made aware of and trained with respect to the risks arising from the handling of information?”"
       },
       "perQ3": {
-        "help": "Control 2.1.2 requires a non-disclosure obligation; control 6.1.2 requires valid non-disclosure agreements before sensitive information is forwarded. You need demonstrable NDAs for all persons with access to confidential information. The agreements must govern the scope of secrecy, its duration, sanctions for violations and the obligations upon termination of the relationship.",
+        "help": "Control 2.1.2 requires a non-disclosure obligation; control 6.1.2 requires valid non-disclosure agreements before sensitive information is forwarded. You need demonstrable NDAs for all persons with access to confidential information. Under control 6.1.2, non-disclosure agreements should include the persons or organizations involved, the type of information covered, the subject, the validity period and the responsibilities of the obliged party, as well as provisions beyond the contractual relationship.",
         "maturity": {
           "level0": "No confidentiality agreements — neither with employees nor with external partners",
           "level1": "Confidentiality clauses in employment contracts, but no separate NDAs with externals — content not aligned with information security requirements",
@@ -4295,7 +4295,7 @@
         "tooltip": "VDA ISA 2027.1, control 3.1.1: “To what extent are security zones managed to protect information assets?”"
       },
       "phyQ2": {
-        "help": "Confidential OEM design data, measurement results and prototype images may be stored on local systems. These should be physically secured: laptops with Kensington locks or in locked cabinets, a clean desk policy, secure disposal of storage media and printed materials. Mobile devices must be encrypted.",
+        "help": "Confidential OEM design data, measurement results and prototype images may be stored on local systems. These should be physically secured: laptops with Kensington locks or in locked cabinets, a clean desk policy, secure disposal of storage media and printed materials. For mobile IT devices and mobile data storage devices, control 3.1.4 lists the aspects encryption, access protection and marking.",
         "maturity": {
           "level0": "No physical protection for IT devices and storage media — laptops and USB sticks are left unsecured, no clean desk rule",
           "level1": "Basic measures such as lockable offices, but no specific rules for devices and storage media — no controlled handling of removable media",
@@ -4306,7 +4306,7 @@
         "tooltip": "VDA ISA 2027.1, control 3.1.3: “​To what extent is the handling of supporting assets managed?” control 3.1.4: “To what extent is the handling of mobile IT devices and mobile data storage devices managed?”"
       },
       "phyQ3": {
-        "help": "Server rooms, archive areas and prototype workshops need appropriate protection against physical threats. Check whether a fire alarm system, extinguishing system (gas or water), UPS, climate monitoring and water sensors are in place. The scope of protection must match the protection needs of the information processed in the area.",
+        "help": "Server rooms, archive areas and prototype workshops need appropriate protection against physical threats. Check whether a fire alarm system, extinguishing system (gas or water), UPS, climate monitoring and water sensors are in place. The scope of protection should match the protection needs of the information processed in the area.",
         "maturity": {
           "level0": "No specific protection against environmental threats for IT areas — no fire protection, no UPS, no air conditioning in the server room",
           "level1": "Basic fire protection (extinguishers, smoke detectors) in place, but no UPS or dedicated air conditioning for the server room",
@@ -4317,7 +4317,7 @@
         "tooltip": "VDA ISA 2027.1, control 1.6.3: “To what extent is the organization prepared to handle crisis situations?” control 5.2.8: “To what extent is continuity planning for IT services in place?” VDA ISA 2027.1 has no separate control on environmental threats; the former control 3.1.2 is listed there as superseded by 1.6.3, 5.2.8 and 5.2.9."
       },
       "protoQ1": {
-        "help": "Prototype protection is one of the central differentiators of TISAX compared with ISO 27001. OEMs require suppliers to protect prototypes — whether vehicles, parts or design studies — through physical and organisational measures. The protection concept must cover camouflage measures, access restrictions, photo/film bans and transport rules.",
+        "help": "The VDA ISA contains a separate prototype protection module. Control 8.1.1 requires a released policy defining the goals and specifications of prototype protection; control 8.2.1 requires a security concept. This concept considers stability of the outer skin, view and sight protection, protection against unauthorized entry and access control, intrusion monitoring, documented visitor management and client segregation. Specifications for camouflage and transport are in control 8.1.2, for image recording in control 8.1.10.",
         "maturity": {
           "level0": "No prototype protection concept — prototypes are not specially protected, no special access rules",
           "level1": "Basic awareness of prototype protection, but no documented concept — individual measures (e.g. a locked room) without a systematic approach",
@@ -4339,7 +4339,7 @@
         "tooltip": "VDA ISA 2027.1, control 8.1.2: “To what extent are order-specific requirements and specifications for handling prototypes regulated?” control 8.1.10: “To what extent are regulations for image recording and handling of created image material existent?”"
       },
       "protoQ3": {
-        "help": "OEMs require their prototype protection requirements to be observed along the entire supply chain. If you, as a tier 1 or tier 2 supplier, pass prototype parts or information on to your sub-suppliers, you must pass on the protection requirements contractually and verify compliance. For subcontractors, control 8.1.6 requires ensuring compliance with the security requirements of the actual customer (“proof is obtained”).",
+        "help": "If you, as a tier 1 or tier 2 supplier, pass prototype parts or information on to your sub-suppliers, control 8.1.6 requires approval by the original customer and contractually valid non-disclosure agreements with the subcontractor. For subcontractors, control 8.1.6 requires ensuring compliance with the security requirements of the actual customer (“proof is obtained”).",
         "maturity": {
           "level0": "No contractual prototype protection requirements for sub-suppliers — prototypes are passed on without security conditions",
           "level1": "General confidentiality clauses in supplier contracts, but no specific prototype protection requirements — no compliance checks",
@@ -4350,7 +4350,7 @@
         "tooltip": "VDA ISA 2027.1, control 8.1.5: “To what extent are non-disclosure agreements/obligations existent according to the valid contractual law?” control 8.1.6: “To what extent are requirements for commissioning subcontractors known and fulfilled?”"
       },
       "techQ1": {
-        "help": "You need a complete inventory of all IT assets: servers, clients, network components, software, databases and cloud services. Every asset must be assigned to an owner and classified according to the protection needs of the information processed on it.",
+        "help": "You need a complete inventory of all IT assets: servers, clients, network components, software, databases and cloud services. Under control 1.3.1, a responsible person should be assigned to each information asset; classification according to protection needs is required by control 1.3.2.",
         "maturity": {
           "level0": "No IT asset inventory — there is no overview of the systems, software and data holdings in use",
           "level1": "Partial overview of IT assets, but not complete or current — no protection-needs mapping, no defined asset owners",
@@ -4361,7 +4361,7 @@
         "tooltip": "VDA ISA 2027.1, control 1.3.1: “To what extent are information assets identified and recorded?” control 1.3.2: “To what extent are information assets classified and managed in terms of their protection needs?”"
       },
       "techQ2": {
-        "help": "Control 1.3.2 requires a consistent scheme for the classification of information assets regarding the protection goal of confidentiality. You must define a classification scheme (e.g. public, internal, confidential, strictly confidential) that is compatible with the OEM classifications. Every document and piece of information must be labelled accordingly. The handling rules determine how classified information may be stored, transferred and destroyed.",
+        "help": "Control 1.3.2 requires a consistent scheme for the classification of information assets regarding the protection goal of confidentiality. Define a classification scheme (e.g. public, internal, confidential, strictly confidential); it makes sense for it to match the classifications of your OEM customers. The catalogue also requires specifications for handling depending on the classification, for example identification, transport, storage and deletion. The handling rules determine how classified information may be stored, transferred and destroyed.",
         "maturity": {
           "level0": "No classification scheme — information is not handled differently by confidentiality",
           "level1": "Informal understanding of confidentiality, but no documented scheme — no uniform labelling, no handling rules",
@@ -4372,7 +4372,7 @@
         "tooltip": "VDA ISA 2027.1, control 1.3.2: “To what extent are information assets classified and managed in terms of their protection needs?”"
       },
       "techQ3": {
-        "help": "Removable media pose a considerable security risk: data loss through misplacement, uncontrolled data leakage and malware introduction. You need clear rules for using USB devices, encryption of mobile storage media and secure disposal. Many OEMs demand a complete USB ban or whitelist-based control.",
+        "help": "Removable media pose a considerable security risk: data loss through misplacement, uncontrolled data leakage and malware introduction. You need clear rules for using USB devices, encryption of mobile storage media and secure disposal.",
         "maturity": {
           "level0": "No control over removable media — USB ports freely usable, no disposal rules for old media",
           "level1": "Policy on removable media use exists, but not technically enforced — disposal not systematically regulated",
@@ -4405,7 +4405,7 @@
         "tooltip": "VDA ISA 2027.1, control 4.1.3: “To what extent are user accounts and login information securely managed and applied?” control 4.2.1: “To what extent are access rights assigned and managed?”"
       },
       "zkQ3": {
-        "help": "Administrator accounts have far-reaching rights and are therefore preferred attack targets. Privileged accounts should be specially protected: separate admin accounts (not for daily use), strong authentication (MFA), logging of all administrative activities and regular review of necessity. Shared admin accounts must be avoided.",
+        "help": "Administrator accounts have far-reaching rights and are therefore preferred attack targets. Privileged accounts should be specially protected: separate admin accounts (not for daily use), strong authentication (MFA), logging of all administrative activities and regular review of necessity. Under control 4.1.3, the use of shared accounts must be regulated; for administrators you should avoid them.",
         "maturity": {
           "level0": "No separate management of privileged accounts — administrators use standard accounts with elevated rights for all activities",
           "level1": "Separate administrator accounts exist, but no special protection — no MFA for admin access, no logging of administrative actions",
@@ -4462,7 +4462,7 @@
     },
     "recommendations": {
       "bs1": {
-        "description": "Implement comprehensive malware protection for all automotive development and production systems per VDA ISA and ISO 27001 A.8.7. Take special requirements for OT environments into account.",
+        "description": "Implement comprehensive malware protection for all automotive development and production systems per VDA ISA. Take special requirements for OT environments into account.",
         "firstStep": "Deploy anti-malware solutions on all workstations and servers handling automotive data (development, PLM, MES).",
         "title": "Malware protection for automotive development environments"
       },
@@ -4522,7 +4522,7 @@
         "title": "Conduct supplier monitoring and audits"
       },
       "org1": {
-        "description": "Develop an automotive-specific information security policy and implement an ISMS per VDA ISA and ISO 27001 A.5.1. The policy must cover prototype protection and supply chain requirements.",
+        "description": "Develop an automotive-specific information security policy and implement an ISMS per VDA ISA and ISO 27001 A.5.1. The policy should cover prototype protection and supply chain requirements.",
         "firstStep": "Draft a written information security policy referencing VDA ISA requirements and have it approved by senior management.",
         "title": "Establish an information security policy and ISMS"
       },
@@ -4547,12 +4547,12 @@
         "title": "Set up physical security perimeters for prototypes"
       },
       "phy2": {
-        "description": "Install surveillance systems for critical areas (prototype zones, test grounds) per VDA ISA and ISO 27001 A.7.4. Observe data protection requirements (GDPR).",
+        "description": "Monitor critical areas (prototype zones, test grounds) for intrusion. VDA ISA control 8.2.6 requires an intrusion detection system with alarm tracking to a qualified security service or control center, or 24/7 guarding. Data protection requirements (GDPR) apply to video surveillance.",
         "firstStep": "Conduct a risk analysis for critical areas and identify zones requiring surveillance (prototypes, test grounds).",
-        "title": "Implement video surveillance and physical monitoring"
+        "title": "Set up intrusion monitoring and physical monitoring"
       },
       "proto1": {
-        "description": "Implement specific physical protection measures for prototype vehicles and components per VDA ISA (Prototype Protection module) This includes secure storage, transportation, labeling, and disposal.",
+        "description": "Implement specific physical protection measures for prototype vehicles and components per VDA ISA (Prototype Protection module). Rules for secure storage, transportation, labeling, and disposal are sensible.",
         "firstStep": "Create a prototype protection policy with clear guidelines for storage, labeling, transportation, and destruction.",
         "title": "Implement physical prototype protection"
       },
@@ -4572,12 +4572,12 @@
         "title": "Endpoint security for development environments"
       },
       "zk1": {
-        "description": "Implement a comprehensive access control policy for all automotive systems (development, production, prototypes) per VDA ISA and ISO 27001 A.5.15. Apply least-privilege and need-to-know principles.",
+        "description": "Implement a comprehensive access control policy for all automotive systems (development, production, prototypes) per VDA ISA and ISO 27001 A.5.18. Apply least-privilege and need-to-know principles.",
         "firstStep": "Document an access control policy with rules for automotive-specific systems (CAD, PLM, test databases).",
         "title": "Access control policy for automotive environments"
       },
       "zk2": {
-        "description": "Implement Privileged Access Management (PAM) for critical automotive systems (development environments, prototype networks) per VDA ISA and ISO 27001 A.8.2.",
+        "description": "Implement Privileged Access Management (PAM) for critical automotive systems (development environments, prototype networks) per VDA ISA and ISO 27001 A.8.5.",
         "firstStep": "Identify all privileged accounts in automotive-critical systems and implement a PAM solution with session recording.",
         "title": "Privileged Access Management (PAM) for critical systems"
       }

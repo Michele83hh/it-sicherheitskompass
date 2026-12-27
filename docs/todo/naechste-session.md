@@ -78,7 +78,9 @@ Einzelheiten in `docs/pruefprotokoll/2026-11-14-wortlautpruefung.md`.
 - [ ] Empfehlungen (`recommendations.ts` aller Regelwerke) sind nicht am Wortlaut geprüft. Bei OWASP ASVS und C5 sind die Kennungen der Empfehlungen am 14.11. mit umgestellt, die Texte nicht geprüft. Die 24 TISAX-Empfehlungen sind am 14.11. auf Controls des VDA ISA 2027.1 umgestellt, die Texte nicht geprüft.
 - [x] TISAX-Hilfetexte: Erfahrungsaussagen ohne Quelle am 27.12.2026 durch Wortlaut aus VDA ISA 2027.1 und Teilnehmerhandbuch 2.8 ersetzt oder gestrichen (18 Fragen).
 - [ ] Selbst gegenlesen: die Tabelle dazu im Protokoll vom 27.12.2026.
-- [ ] Übrige Sätze der TISAX-Hilfetexte und alle Stufentexte sind nicht Satz für Satz gegen die Anforderungen gelegt.
+- [x] TISAX am 27.12.2026 ganz gegen den VDA ISA 2027.1 gelegt: alle 36 Hilfetexte, alle 24 Empfehlungen, 35 Stufentexte mit Normbezug (Nachtrag 2 im Protokoll vom 27.12.2026).
+- [ ] Selbst gegenlesen: die beiden Tabellen dazu.
+- [ ] Nicht geprüft bei TISAX: 109 Stufentexte ohne Normbezug und die Empfehlungsanzeige auf der Ergebnisseite.
 
 ## Testwerkzeug
 
