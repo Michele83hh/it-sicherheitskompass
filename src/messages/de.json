@@ -3103,7 +3103,7 @@
       "rmQ3": {
         "title": "Werden Systeme zur Angriffserkennung (SzA) gemäß §31 Abs. 2 BSIG eingesetzt?",
         "tooltip": "§31 Abs. 2 BSIG verpflichtet Betreiber kritischer Anlagen, für die informationstechnischen Systeme, Komponenten und Prozesse, die für die Funktionsfähigkeit der kritischen Anlagen maßgeblich sind, Systeme zur Angriffserkennung einzusetzen. Diese müssen geeignete Parameter und Merkmale aus dem laufenden Betrieb kontinuierlich und automatisch erfassen und auswerten.",
-        "help": "Systeme zur Angriffserkennung (SzA) umfassen technische Maßnahmen wie SIEM-Systeme, IDS/IPS, Log-Analyse und Anomalieerkennung. Das BSI unterscheidet in seiner Orientierungshilfe drei Bereiche: Protokollierung (Logs sammeln), Detektion (Angriffe erkennen) und Reaktion (auf erkannte Angriffe reagieren). KRITIS-Betreiber müssen den Einsatz von SzA im Rahmen der BSI-Nachweispflicht belegen.",
+        "help": "Systeme zur Angriffserkennung (SzA) umfassen technische Maßnahmen wie SIEM-Systeme, IDS/IPS, Log-Analyse und Anomalieerkennung. Das BSI unterscheidet in seiner Orientierungshilfe drei Bereiche: Protokollierung (Logs sammeln), Detektion (Angriffe erkennen) und Reaktion (auf erkannte Angriffe reagieren).",
         "maturity": {
           "level0": "Keine Systeme zur Angriffserkennung im Einsatz",
           "level1": "Grundlegende Log-Sammlung vorhanden, aber keine systematische Auswertung oder Detektion",

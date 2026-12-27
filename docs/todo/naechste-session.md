@@ -65,7 +65,12 @@ Einzelheiten in `docs/pruefprotokoll/2026-11-14-wortlautpruefung.md`.
 - [x] BSI C5: am 14.11. auf C5:2026 umgestellt (BSI empfiehlt ihn für Prüfzeiträume mit Ende ab 1.6.2027).
 - [ ] Selbst gegenlesen: die Zuordnungstabelle C5:2020 → C5:2026 im Nachtrag des Protokolls. Falls die Zielgruppe überwiegend früher endende Prüfzeiträume hat, wäre C5:2020 die passendere Fassung.
 - [x] BSI-KritisV: gilt am 14.11.2026 weiter (zuletzt geändert 15.5.2026). Nach ihrem § 12 tritt sie außer Kraft, sobald die Rechtsverordnung nach § 4 Abs. 3 und § 5 Abs. 1 KRITIS-Dachgesetz in Kraft tritt.
-- [ ] Beobachten: Sobald diese Verordnung in Kraft ist, die Zusatzzeile „BSI-KritisV“ bei 26 KRITIS-Fragen ersetzen.
+- [ ] Beobachten: Sobald diese Verordnung in Kraft ist, die Zusatzzeile „BSI-KritisV“ bei 26 KRITIS-Fragen ersetzen. Stand 27.12.2026: noch nicht in Kraft.
+- [x] Quellenstand am 27.12.2026 neu geprüft (`docs/pruefprotokoll/2026-12-27-quellenstand.md`): nur das BSIG ist geändert (G v. 30.11.2026). Im Hilfetext von KRITIS `rm-q3` ist der Satz zur Nachweispflicht für die Angriffserkennung gestrichen.
+- [ ] Entscheiden: Neue Pflicht in § 31 Abs. 3 BSIG (automatisierte Übermittlung von Indikatoren an das BSI) hat keine Frage im Tool. Sie greift frühestens zwölf Monate, nachdem das BSI die Anforderungen veröffentlicht hat.
+- [ ] Zum 11.12.2027: „§ 65 BSIG“ (Bußgeld) wird § 68 (BGBl. 2026 I Nr. 355). Im Tool stehen 23 Stellen.
+- [ ] Prüfen: Gesetz vom 21.12.2026 (BGBl. 2026 I Nr. 412) ändert AO und HGB. Aufbewahrungsfristen in den DSGVO-Texten (10 und 8 Jahre) dagegenlegen, sobald der Wortlaut eingearbeitet ist.
+- [x] Wortlautprotokoll am 27.12.2026 geteilt (50-KB-Grenze): Zwischenstände zu ASVS 4.0.3, C5:2020 und ISA 6.0.2 stehen in `2026-11-14-wortlautpruefung-archiv.md`.
 - [x] VDA ISA: am 14.11. auf 2027.1 umgestellt (Grundlage für ab 1.1.2027 beauftragte Assessments; 30 von 36 verwendeten Controls unverändert).
 - [ ] Selbst gegenlesen: die drei neu zugeordneten Prototypenschutz-Fragen im Nachtrag des Protokolls.
 - [ ] Nicht geprüft, weil kein Normtext vorlag: ISO 27001, ISO 22301, PCI DSS, CIS Controls, SOC 2 (120 Fragen). Mit den Normtexten nachholen.

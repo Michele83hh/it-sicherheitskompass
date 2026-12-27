@@ -3101,7 +3101,7 @@
         "tooltip": "§30(1) BSIG requires appropriate, proportionate and effective technical and organisational measures and their documentation (sentence 3). The law does not prescribe a specific management system; an ISMS is the usual framework. See BSI building block ISMS.1 (security management)."
       },
       "rmQ3": {
-        "help": "Attack detection systems (SzA) comprise technical measures such as SIEM systems, IDS/IPS, log analysis and anomaly detection. In its guidance, the BSI distinguishes three areas: logging (collecting logs), detection (recognising attacks) and response (reacting to detected attacks). KRITIS operators must demonstrate the use of SzA as part of the BSI evidence obligation.",
+        "help": "Attack detection systems (SzA) comprise technical measures such as SIEM systems, IDS/IPS, log analysis and anomaly detection. In its guidance, the BSI distinguishes three areas: logging (collecting logs), detection (recognising attacks) and response (reacting to detected attacks).",
         "maturity": {
           "level0": "No attack detection systems in use",
           "level1": "Basic log collection in place, but no systematic evaluation or detection",
