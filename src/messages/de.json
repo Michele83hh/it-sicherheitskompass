@@ -2457,7 +2457,7 @@
       "tomQ3": {
         "title": "Können Sie die Verfügbarkeit personenbezogener Daten nach einem physischen oder technischen Zwischenfall rasch wiederherstellen?",
         "tooltip": "Art. 32 Abs. 1 lit. c DSGVO verlangt die Fähigkeit, die Verfügbarkeit personenbezogener Daten und den Zugang zu ihnen bei einem physischen oder technischen Zwischenfall rasch wiederherzustellen. Art. 32 Abs. 1 lit. d DSGVO fordert zusätzlich ein Verfahren zur regelmäßigen Überprüfung und Bewertung der Wirksamkeit der Maßnahmen.",
-        "help": "Wenn Ihre Systeme durch einen Ransomware-Angriff, einen Serverschaden, Brand oder Wasserschaden ausfallen -- wie schnell können Sie die personenbezogenen Daten wiederherstellen? 'Rasch' bedeutet: innerhalb von Stunden, nicht Wochen. Dafür brauchen Sie getestete Backups, die getrennt vom Hauptsystem aufbewahrt werden, und einen dokumentierten Wiederherstellungsplan. Testen Sie regelmäßig, ob die Wiederherstellung tatsächlich funktioniert.",
+        "help": "Wenn Ihre Systeme durch einen Ransomware-Angriff, einen Serverschaden, Brand oder Wasserschaden ausfallen -- wie schnell können Sie die personenbezogenen Daten wiederherstellen? Eine Frist nennt die DSGVO nicht. Dafür brauchen Sie getestete Backups, die getrennt vom Hauptsystem aufbewahrt werden, und einen dokumentierten Wiederherstellungsplan. Testen Sie regelmäßig, ob die Wiederherstellung tatsächlich funktioniert.",
         "maturity": {
           "level0": "Keine Backup- oder Wiederherstellungsstrategie vorhanden",
           "level1": "Backups werden erstellt, aber nicht getestet; Wiederherstellungszeit und -ablauf sind unklar",
@@ -4033,7 +4033,7 @@
       "bsQ2": {
         "title": "Werden Schutzmaßnahmen gegen Schadsoftware (Malware) auf allen Endpunkten und Servern eingesetzt?",
         "tooltip": "VDA ISA 2027.1, Control 5.2.3: „Inwieweit werden IT-Systeme vor Schadsoftware geschützt?“",
-        "help": "Malware-Schutz ist eine Grundanforderung bei TISAX-Assessments. Alle Arbeitsplätze, Server und Gateways müssen mit aktueller Schutzsoftware ausgestattet sein. Klären Sie, ob Signaturen automatisch aktualisiert werden, ob Echtzeit-Scanning aktiv ist und ob Vorfälle zentral protokolliert und ausgewertet werden. Für Produktionsnetzwerke gelten besondere Anforderungen.",
+        "help": "Control 5.2.3 verlangt, dass technische und organisatorische Maßnahmen zum Schutz vor Schadsoftware definiert und umgesetzt sind. Alle Arbeitsplätze, Server und Gateways müssen mit aktueller Schutzsoftware ausgestattet sein. Klären Sie, ob Signaturen automatisch aktualisiert werden, ob Echtzeit-Scanning aktiv ist und ob Vorfälle zentral protokolliert und ausgewertet werden. Für Produktionsnetzwerke gelten besondere Anforderungen.",
         "maturity": {
           "level0": "Kein systematischer Malware-Schutz — kein Antivirenprogramm auf allen Systemen, keine zentrale Verwaltung",
           "level1": "Antivirensoftware auf den meisten Arbeitsplätzen, aber keine zentrale Verwaltung — Signaturen nicht immer aktuell, keine Abdeckung aller Server und Endpunkte",
@@ -4066,7 +4066,7 @@
       "compQ2": {
         "title": "Werden regelmäßige interne Audits und Managementbewertungen des ISMS durchgeführt?",
         "tooltip": "VDA ISA 2027.1, Control 1.5.1: „Inwieweit wird die Einhaltung der Informationssicherheit in Verfahren und Prozessen sichergestellt?“ Control 1.5.2: „Inwieweit wird das ISMS von einer unabhängigen Stelle überprüft?“",
-        "help": "Sie brauchen einen funktionierenden PDCA-Zyklus: Planen, Umsetzen, Überprüfen, Verbessern. Interne Audits sind der zentrale Überprüfungsmechanismus. Sie sollten alle VDA-ISA-Kapitel abdecken, die Ergebnisse dokumentieren und der Geschäftsleitung im Rahmen eines Management Reviews vorlegen. Befunde müssen nachverfolgt und Maßnahmen auf Wirksamkeit geprüft werden.",
+        "help": "Sie brauchen einen funktionierenden PDCA-Zyklus: Planen, Umsetzen, Überprüfen, Verbessern. Interne Audits sind der zentrale Überprüfungsmechanismus. Sie sollten alle VDA-ISA-Kapitel abdecken, die Ergebnisse dokumentieren und der Geschäftsleitung im Rahmen eines Management Reviews vorlegen. Nach Control 1.5.1 müssen Korrekturmaßnahmen für Abweichungen eingeleitet und verfolgt werden.",
         "maturity": {
           "level0": "Keine internen ISMS-Audits — keine systematische Überprüfung der Informationssicherheitsmaßnahmen",
           "level1": "Einzelne Überprüfungen auf Anfrage, aber kein jährlicher Audit-Plan — kein Management Review, keine dokumentierte Maßnahmenverfolgung",
@@ -4077,7 +4077,7 @@
       "compQ3": {
         "title": "Werden die Ergebnisse von TISAX-Assessments und Audits in einen kontinuierlichen Verbesserungsprozess überführt?",
         "tooltip": "VDA ISA 2027.1, Control 1.5.1: „Inwieweit wird die Einhaltung der Informationssicherheit in Verfahren und Prozessen sichergestellt?“ Control 1.5.2: „Inwieweit wird das ISMS von einer unabhängigen Stelle überprüft?“",
-        "help": "TISAX ist kein einmaliges Projekt, sondern ein kontinuierlicher Prozess. Nach jedem Assessment, Audit oder Sicherheitsvorfall müssen die Erkenntnisse analysiert und in konkrete Verbesserungsmaßnahmen überführt werden. Klären Sie vor Folge-Assessments, ob frühere Befunde adressiert wurden und ob ein nachweisbarer Verbesserungstrend erkennbar ist.",
+        "help": "TISAX ist kein einmaliges Projekt, sondern ein kontinuierlicher Prozess. Die Controls 1.5.1 und 1.5.2 verlangen, dass Korrekturmaßnahmen für Abweichungen eingeleitet und verfolgt werden. Werten Sie dazu Assessments, Audits und Sicherheitsvorfälle aus. Klären Sie vor Folge-Assessments, ob frühere Befunde adressiert wurden und ob ein nachweisbarer Verbesserungstrend erkennbar ist.",
         "maturity": {
           "level0": "Keine systematische Verbesserung — Befunde aus Assessments und Audits werden nicht nachverfolgt oder adressiert",
           "level1": "Einzelne Befunde werden bearbeitet, aber kein strukturierter Verbesserungsprozess — keine Priorisierung, keine Wirksamkeitskontrolle",
@@ -4099,7 +4099,7 @@
       "dsQ2": {
         "title": "Werden Auftragsverarbeitungsverträge mit allen relevanten Dienstleistern geschlossen und gepflegt?",
         "tooltip": "VDA ISA 2027.1, Control 9.5.2: „Inwieweit werden vertragliche Vereinbarungen an Auftragnehmer und Kooperationspartner weitergegeben und deren Einhaltung überprüft?“",
-        "help": "Als Automobilzulieferer geben Sie häufig personenbezogene Daten an IT-Dienstleister, Cloud-Anbieter, Personaldienstleister oder Entsorger weiter. Für jede dieser Verarbeitungen benötigen Sie einen rechtskonformen AVV nach Art. 28 DSGVO. Klären Sie, ob AVVs vorhanden, vollständig und aktuell sind — insbesondere bei Cloud-Diensten und Fernwartungszugriff.",
+        "help": "Wenn Sie personenbezogene Daten an IT-Dienstleister, Cloud-Anbieter, Personaldienstleister oder Entsorger weitergeben, benötigen Sie für jede dieser Verarbeitungen einen rechtskonformen AVV nach Art. 28 DSGVO. Klären Sie, ob AVVs vorhanden, vollständig und aktuell sind — insbesondere bei Cloud-Diensten und Fernwartungszugriff.",
         "maturity": {
           "level0": "Keine Auftragsverarbeitungsverträge vorhanden — Datenverarbeitung durch Dritte erfolgt ohne vertragliche Grundlage",
           "level1": "Einzelne AVVs vorhanden, aber nicht für alle relevanten Dienstleister — Vertragsinhalte teilweise veraltet oder unvollständig",
@@ -4121,7 +4121,7 @@
       "komQ1": {
         "title": "Sind Netzwerke segmentiert und durch geeignete Sicherheitskomponenten geschützt?",
         "tooltip": "VDA ISA 2027.1, Control 5.2.7: „Inwieweit wird das Netzwerk der Organisation verwaltet?“",
-        "help": "Netzwerksegmentierung ist eine zentrale Anforderung bei TISAX: OEM-Daten, Prototypen-Informationen und Produktionssysteme müssen in separaten Netzwerksegmenten betrieben werden, die durch Firewalls voneinander getrennt sind. TISAX-Assessoren prüfen die Netzwerkarchitektur, Firewall-Regelwerke und die Überwachung der Netzwerkübergänge. Eine flache Netzwerkarchitektur ohne Segmentierung ist ein häufiger Hauptbefund.",
+        "help": "Control 5.2.7 verlangt, dass die Anforderungen an eine Segmentierung des Netzwerks ermittelt, festgelegt und erfüllt sind. Als Aspekte nennt der Katalog unter anderem die Trennung von Netzwerken mit unterschiedlichen Betriebszwecken (z. B. Test- und Entwicklungsnetzwerke, Büronetzwerk, Produktionsnetzwerke) und eine angemessene Trennung zwischen eigenen Netzwerken und Kundennetzwerken. Sinnvoll ist, OEM-Daten, Prototypen-Informationen und Produktionssysteme in getrennten Segmenten zu betreiben, die durch Firewalls voneinander getrennt sind.",
         "maturity": {
           "level0": "Keine Netzwerksegmentierung — flache Netzwerkarchitektur ohne Zonenkonzept, kein Firewall-Management",
           "level1": "Grundlegende Firewall am Internetübergang, aber keine interne Segmentierung — OEM-Systeme, Büronetzwerk und Produktion im gleichen Netz",
@@ -4143,7 +4143,7 @@
       "komQ3": {
         "title": "Werden Datenübertragungen mit Fahrzeugherstellern (OEMs) und Geschäftspartnern über sichere Kanäle abgewickelt?",
         "tooltip": "VDA ISA 2027.1, Control 5.1.2: „Inwieweit werden Informationen während der Übertragung geschützt?“",
-        "help": "Der Datenaustausch mit OEMs ist ein zentrales Thema bei TISAX-Assessments. Konstruktionsdaten, Prototypen-Informationen und Qualitätsdaten müssen über sichere Kanäle übertragen werden — z.B. über OEM-spezifische Plattformen (Teamcenter, ENOVIA), verschlüsselte Datentransferlösungen oder SFTP. Unverschlüsselte E-Mail-Anhänge für vertrauliche OEM-Daten sind ein typischer Befund.",
+        "help": "Control 5.1.2 verlangt Maßnahmen zum Schutz übertragener Inhalte vor unberechtigtem Zugriff; bei hohem Schutzbedarf mindestens Transportverschlüsselung oder gleichwertige Maßnahmen, bei sehr hohem Schutzbedarf Inhaltsverschlüsselung. Konstruktionsdaten, Prototypen-Informationen und Qualitätsdaten müssen über sichere Kanäle übertragen werden — z.B. über OEM-spezifische Plattformen (Teamcenter, ENOVIA), verschlüsselte Datentransferlösungen oder SFTP.",
         "maturity": {
           "level0": "Keine gesicherten Datenaustauschkanäle — vertrauliche Daten werden per unverschlüsselter E-Mail oder offenen Filesharing-Diensten ausgetauscht",
           "level1": "Einzelne sichere Kanäle (z.B. OEM-Portal) werden genutzt, aber kein einheitlicher Standard — vertrauliche Daten werden teilweise noch per E-Mail versandt",
@@ -4220,7 +4220,7 @@
       "orgQ1": {
         "title": "Existiert eine dokumentierte Informationssicherheitsleitlinie, die von der Geschäftsleitung freigegeben und kommuniziert wurde?",
         "tooltip": "VDA ISA 2027.1, Control 1.1.1: „Inwieweit sind Richtlinien zur Informationssicherheit vorhanden?“",
-        "help": "Die IS-Leitlinie definiert die strategische Ausrichtung Ihrer Informationssicherheit und zeigt das Commitment der Geschäftsleitung. Der VDA ISA fragt in Control 1.1.1, inwieweit Richtlinien zur Informationssicherheit vorhanden sind. Sie sollte Schutzziele, Geltungsbereich, Verantwortlichkeiten und den Bezug zu OEM-Anforderungen enthalten. Ohne freigegebene Leitlinie kann kein Assessment Level bestanden werden.",
+        "help": "Die IS-Leitlinie definiert die strategische Ausrichtung Ihrer Informationssicherheit und zeigt das Commitment der Geschäftsleitung. Der VDA ISA fragt in Control 1.1.1, inwieweit Richtlinien zur Informationssicherheit vorhanden sind. Sie sollte Schutzziele, Geltungsbereich, Verantwortlichkeiten und den Bezug zu OEM-Anforderungen enthalten. Muss-Anforderung in Control 1.1.1 ist eine Richtlinie, die von der Geschäftsleitung genehmigt wurde.",
         "maturity": {
           "level0": "Keine Informationssicherheitsleitlinie vorhanden — kein dokumentiertes Bekenntnis der Geschäftsleitung zur Informationssicherheit",
           "level1": "Entwurf einer Leitlinie existiert, aber nicht formal von der Geschäftsleitung freigegeben oder den Mitarbeitern kommuniziert",
@@ -4242,7 +4242,7 @@
       "orgQ3": {
         "title": "Werden Informationssicherheitsrisiken systematisch identifiziert, bewertet und behandelt?",
         "tooltip": "VDA ISA 2027.1, Control 1.4.1: „Inwieweit werden Informationssicherheitsrisiken gemanagt?“",
-        "help": "Das Risikomanagement ist für TISAX zentral: Sie müssen eine methodische Risikoanalyse durchführen, die alle relevanten Assets (insbesondere OEM-Daten, Prototypen, IT-Systeme) umfasst. Die Risikobewertung bestimmt, welche Schutzmaßnahmen erforderlich sind. Der Assessor prüft, ob die Methodik nachvollziehbar und die Risikobehandlung angemessen ist.",
+        "help": "Führen Sie eine methodische Risikoanalyse durch, die alle relevanten Assets (insbesondere OEM-Daten, Prototypen, IT-Systeme) umfasst. Die Risikobewertung bestimmt, welche Schutzmaßnahmen erforderlich sind. Nach Control 1.4.1 müssen Risiken angemessen bewertet, dokumentiert und einem Risikoeigner zugeordnet sein.",
         "maturity": {
           "level0": "Kein systematisches Risikomanagement — Risiken werden nicht strukturiert erfasst oder bewertet",
           "level1": "Einzelne Risiken sind bekannt, aber keine dokumentierte Methodik zur Identifikation und Bewertung — Behandlung erfolgt ad hoc",
@@ -4253,7 +4253,7 @@
       "perQ1": {
         "title": "Werden Mitarbeiter vor der Einstellung hinsichtlich ihrer Zuverlässigkeit und Qualifikation überprüft?",
         "tooltip": "VDA ISA 2027.1, Control 2.1.1: „Inwieweit wird die Eignung von Mitarbeitern für sensible Tätigkeitsbereiche sichergestellt?“",
-        "help": "In der Automobilindustrie haben Mitarbeiter häufig Zugang zu streng vertraulichen OEM-Daten und Prototypen. Vor der Einstellung sollten Sie Identität, Qualifikation und Zuverlässigkeit überprüfen. Bei Tätigkeiten mit Zugang zu hochvertraulichen Informationen kann ein polizeiliches Führungszeugnis erforderlich sein. Klären Sie, ob ein dokumentierter Prozess für Pre-Employment-Screening existiert.",
+        "help": "Control 2.1.1 betrifft sensible Tätigkeitsbereiche, zum Beispiel mit Zugang zu streng vertraulichen OEM-Daten und Prototypen. Vor der Einstellung sollten Sie Identität, Qualifikation und Zuverlässigkeit überprüfen. Bei Tätigkeiten mit Zugang zu hochvertraulichen Informationen kann ein polizeiliches Führungszeugnis erforderlich sein. Klären Sie, ob ein dokumentierter Prozess für Pre-Employment-Screening existiert.",
         "maturity": {
           "level0": "Keine Hintergrundprüfung vor der Einstellung — weder Identität noch Qualifikation werden verifiziert",
           "level1": "Grundlegende Identitätsprüfung und Lebenslauf-Check, aber kein formalisierter Prozess — Prüfungsumfang nicht nach Schutzbedarf differenziert",
@@ -4264,7 +4264,7 @@
       "perQ2": {
         "title": "Gibt es ein strukturiertes Programm für Informationssicherheits-Awareness und -Schulungen?",
         "tooltip": "VDA ISA 2027.1, Control 2.1.3: „Inwieweit werden Mitarbeiter hinsichtlich der Risiken beim Umgang mit Informationen geschult und sensibilisiert?“",
-        "help": "Sorgen Sie dafür, dass alle Mitarbeiter — einschließlich temporärem Personal und Leiharbeitern — regelmäßig zu Informationssicherheit geschult werden. Die Schulungen müssen den Umgang mit vertraulichen OEM-Daten, Prototypenschutz, Social-Engineering-Erkennung und Meldepflichten bei Sicherheitsvorfällen abdecken. Schulungsnachweise müssen dokumentiert und beim Assessment vorgelegt werden können.",
+        "help": "Sorgen Sie dafür, dass alle Mitarbeiter — einschließlich temporärem Personal und Leiharbeitern — regelmäßig zu Informationssicherheit geschult werden. Die Schulungen müssen den Umgang mit vertraulichen OEM-Daten, Prototypenschutz, Social-Engineering-Erkennung und Meldepflichten bei Sicherheitsvorfällen abdecken. Nach Control 2.1.3 sollte die Teilnahme an Schulungs- und Sensibilisierungsmaßnahmen dokumentiert werden.",
         "maturity": {
           "level0": "Keine Informationssicherheitsschulungen — Mitarbeiter werden nicht systematisch sensibilisiert",
           "level1": "Gelegentliche Schulungen bei Bedarf, aber kein jährliches Programm — keine Erfolgskontrolle, keine Abdeckung aller Mitarbeiter",
@@ -4275,7 +4275,7 @@
       "perQ3": {
         "title": "Sind Regelungen für Vertraulichkeit und Geheimhaltung mit Mitarbeitern und externen Partnern vereinbart?",
         "tooltip": "VDA ISA 2027.1, Control 2.1.2: „Inwieweit werden alle Mitarbeiter vertraglich zur Einhaltung der Informationssicherheitsrichtlinien verpflichtet?“ Control 6.1.2: „Inwieweit ist Geheimhaltung beim Austausch von Informationen vertraglich vereinbart?“",
-        "help": "In der Automobilindustrie ist die vertragliche Absicherung der Vertraulichkeit besonders wichtig, da OEM-Partner häufig strenge Geheimhaltungsanforderungen stellen. Sie brauchen nachweisbare NDAs für alle Personen mit Zugang zu vertraulichen Informationen. Die Vereinbarungen müssen den Umfang der Geheimhaltung, die Dauer, Sanktionen bei Verstoßen und die Pflichten bei Beendigung des Verhältnisses regeln.",
+        "help": "Control 2.1.2 verlangt eine Verpflichtung zur Geheimhaltung, Control 6.1.2 gültige Geheimhaltungsvereinbarungen vor der Weitergabe sensibler Informationen. Sie brauchen nachweisbare NDAs für alle Personen mit Zugang zu vertraulichen Informationen. Die Vereinbarungen müssen den Umfang der Geheimhaltung, die Dauer, Sanktionen bei Verstoßen und die Pflichten bei Beendigung des Verhältnisses regeln.",
         "maturity": {
           "level0": "Keine Vertraulichkeitsvereinbarungen vorhanden — weder mit Mitarbeitern noch mit externen Partnern",
           "level1": "Vertraulichkeitsklauseln im Arbeitsvertrag vorhanden, aber keine separaten NDAs mit Externen — Inhalte nicht auf IS-Anforderungen abgestimmt",
@@ -4286,7 +4286,7 @@
       "phyQ1": {
         "title": "Sind physische Sicherheitsbereiche definiert und mit angemessenen Zutrittskontrollen ausgestattet?",
         "tooltip": "VDA ISA 2027.1, Control 3.1.1: „Inwieweit werden Sicherheitszonen für den Schutz von Informationswerten gemanagt?“",
-        "help": "Sie brauchen eine klare Zonierung Ihrer Räumlichkeiten: Öffentlicher Bereich, allgemeiner Unternehmensbereich, sicherheitsrelevanter Bereich und Hochsicherheitsbereich (z.B. Prototypenwerkstatt). Jede Zone erfordert angemessene Zutrittskontrollen — von der einfachen Ausweispflicht bis zur biometrischen Zutrittskontrolle mit Vereinzelungsanlage. Der Assessor prüft die Wirksamkeit der Zonierung vor Ort.",
+        "help": "Sie brauchen eine klare Zonierung Ihrer Räumlichkeiten: Öffentlicher Bereich, allgemeiner Unternehmensbereich, sicherheitsrelevanter Bereich und Hochsicherheitsbereich (z.B. Prototypenwerkstatt). Jede Zone erfordert angemessene Zutrittskontrollen — von der einfachen Ausweispflicht bis zur biometrischen Zutrittskontrolle mit Vereinzelungsanlage. Bei einer Prüfung im Assessment-Level 3 betrachtet der Prüfer laut TISAX-Teilnehmerhandbuch die örtlichen Gegebenheiten.",
         "maturity": {
           "level0": "Keine Sicherheitsbereiche definiert — keine differenzierte Zutrittskontrolle, freier Zugang zu allen Räumlichkeiten",
           "level1": "Grundlegende Zutrittskontrolle am Eingang (z.B. Rezeption), aber keine Zonierung sicherheitsrelevanter Bereiche — Serverräume nicht separat gesichert",
@@ -4297,7 +4297,7 @@
       "phyQ2": {
         "title": "Sind IT-Systeme und Datenträger gegen Diebstahl, Manipulation und unbefugten Zugriff physisch geschützt?",
         "tooltip": "VDA ISA 2027.1, Control 3.1.3: „Inwieweit ist der Umgang mit unterstützenden Assets gemanagt?“ Control 3.1.4: „Inwieweit ist der Umgang mit mobilen IT-Geräten und mobilen Datenträgern gemanagt?“",
-        "help": "In der Automobilindustrie werden häufig vertrauliche OEM-Konstruktionsdaten, Messergebnisse und Prototypenbilder auf lokalen Systemen verarbeitet. Sorgen Sie dafür, dass diese physisch gesichert sind: Laptops mit Kensington-Schloss oder in verschlossenen Schränken, Clean-Desk-Policy, gesicherte Entsorgung von Datenträgern und Druckerzeugnissen. Mobile Geräte müssen verschlüsselt sein.",
+        "help": "Vertrauliche OEM-Konstruktionsdaten, Messergebnisse und Prototypenbilder können auf lokalen Systemen liegen. Sorgen Sie dafür, dass diese physisch gesichert sind: Laptops mit Kensington-Schloss oder in verschlossenen Schränken, Clean-Desk-Policy, gesicherte Entsorgung von Datenträgern und Druckerzeugnissen. Mobile Geräte müssen verschlüsselt sein.",
         "maturity": {
           "level0": "Kein physischer Schutz für IT-Geräte und Datenträger — Laptops und USB-Sticks werden ungesichert zurückgelassen, keine Clean-Desk-Regelung",
           "level1": "Grundlegende Maßnahmen wie abschließbare Büros, aber keine spezifischen Vorgaben für Geräte und Datenträger — kein kontrollierter Umgang mit Wechselmedien",
@@ -4330,7 +4330,7 @@
       "protoQ2": {
         "title": "Ist die Handhabung und Weitergabe von Prototypen-Informationen (Bilder, CAD-Daten, Spezifikationen) geregelt?",
         "tooltip": "VDA ISA 2027.1, Control 8.1.2: „Inwieweit sind auftragsspezifische Anforderungen und Vorgaben für den Umgang mit Prototypen geregelt?“ Control 8.1.10: „Inwieweit sind Regelungen zur Bildaufzeichnung und zum Umgang mit erstelltem Bildmaterial vorhanden?“",
-        "help": "Neben physischen Prototypen müssen auch digitale Prototypen-Informationen geschützt werden. CAD-Daten, Rendering-Bilder, Simulationsergebnisse und Spezifikationen sind häufig das primäre Ziel von Industriespionage. Sie brauchen klare Regeln für Speicherung (verschlüsselt, zugangsgeschützt), Übermittlung (sichere Kanäle) und Löschung (nach Projektende). Der Need-to-Know-Grundsatz muss streng angewandt werden.",
+        "help": "Neben physischen Prototypen müssen auch digitale Prototypen-Informationen geschützt werden. Dazu gehören CAD-Daten, Rendering-Bilder, Simulationsergebnisse und Spezifikationen. Sie brauchen klare Regeln für Speicherung (verschlüsselt, zugangsgeschützt), Übermittlung (sichere Kanäle) und Löschung (nach Projektende). Der Need-to-Know-Grundsatz muss streng angewandt werden.",
         "maturity": {
           "level0": "Keine Regelungen für den Umgang mit digitalen Prototypen-Informationen — CAD-Daten und Bilder werden ungeschützt gespeichert und per E-Mail versandt",
           "level1": "Grundlegende Awareness vorhanden, aber keine formalen Handhabungsvorschriften — Verteilung von Prototypen-Informationen wird nicht nachverfolgt",
@@ -4341,7 +4341,7 @@
       "protoQ3": {
         "title": "Werden Anforderungen an den Prototypenschutz in der Lieferkette vertraglich sichergestellt und überwacht?",
         "tooltip": "VDA ISA 2027.1, Control 8.1.5: „Inwieweit liegen vertragsrechtlich gültige Geheimhaltungsvereinbarungen/ -verpflichtungen vor?“ Control 8.1.6: „Inwieweit sind Vorgaben für die Beauftragung von Unterauftragnehmern bekannt und erfüllt?“",
-        "help": "OEMs fordern, dass ihre Prototypenschutzanforderungen entlang der gesamten Lieferkette eingehalten werden. Wenn Sie als Tier-1 oder Tier-2-Lieferant Prototypenteile oder -informationen an Ihre Unterlieferanten weitergeben, müssen Sie die Schutzanforderungen vertraglich weitergeben und deren Einhaltung überprüfen. TISAX-Assessoren fragen gezielt nach Nachweisen der Lieferantenüberwachung.",
+        "help": "OEMs fordern, dass ihre Prototypenschutzanforderungen entlang der gesamten Lieferkette eingehalten werden. Wenn Sie als Tier-1 oder Tier-2-Lieferant Prototypenteile oder -informationen an Ihre Unterlieferanten weitergeben, müssen Sie die Schutzanforderungen vertraglich weitergeben und deren Einhaltung überprüfen. Control 8.1.6 verlangt bei Unterauftragnehmern, die Einhaltung der Sicherheitsanforderungen des eigentlichen Kunden sicherzustellen („Nachweis wird eingeholt“).",
         "maturity": {
           "level0": "Keine vertraglichen Prototypenschutzanforderungen an Unterlieferanten — Weitergabe von Prototypen ohne Sicherheitsauflagen",
           "level1": "Allgemeine Vertraulichkeitsklauseln in Lieferantenverträgen, aber keine spezifischen Prototypenschutzanforderungen — keine Überprüfung der Einhaltung",
@@ -4352,7 +4352,7 @@
       "techQ1": {
         "title": "Ist ein systematisches Management der IT-Assets einschließlich Klassifizierung und Inventarisierung etabliert?",
         "tooltip": "VDA ISA 2027.1, Control 1.3.1: „Inwieweit werden Informationswerte (Assets) identifiziert und erfasst?“ Control 1.3.2: „Inwieweit werden Informationswerte hinsichtlich ihres Schutzbedarfs klassifiziert und gemanagt?“",
-        "help": "Sie brauchen ein vollständiges Inventar aller IT-Assets: Server, Clients, Netzwerkkomponenten, Software, Datenbanken und Cloud-Dienste. Jedes Asset muss einem Verantwortlichen zugeordnet und nach dem Schutzbedarf der darauf verarbeiteten Informationen klassifiziert sein. Besonders OEM-bezogene Systeme erfordern häufig eine erhöhte Klassifizierung.",
+        "help": "Sie brauchen ein vollständiges Inventar aller IT-Assets: Server, Clients, Netzwerkkomponenten, Software, Datenbanken und Cloud-Dienste. Jedes Asset muss einem Verantwortlichen zugeordnet und nach dem Schutzbedarf der darauf verarbeiteten Informationen klassifiziert sein.",
         "maturity": {
           "level0": "Kein IT-Asset-Inventar vorhanden — es gibt keine Übersicht über eingesetzte Systeme, Software und Datenbestände",
           "level1": "Teilweise Übersicht über IT-Assets, aber nicht vollständig oder aktuell — keine Schutzbedarfszuordnung, keine definierten Asset-Eigentümer",
@@ -4363,7 +4363,7 @@
       "techQ2": {
         "title": "Werden Informationen und Dokumente nach einem definierten Klassifizierungsschema gekennzeichnet und behandelt?",
         "tooltip": "VDA ISA 2027.1, Control 1.3.2: „Inwieweit werden Informationswerte hinsichtlich ihres Schutzbedarfs klassifiziert und gemanagt?“",
-        "help": "Die Informationsklassifizierung ist ein Kernthema bei TISAX-Assessments. Sie müssen ein Klassifizierungsschema definieren (z.B. öffentlich, intern, vertraulich, streng vertraulich), das kompatibel mit den OEM-Klassifizierungen ist. Jedes Dokument und jede Information muss entsprechend gekennzeichnet werden. Die Handhabungsvorschriften bestimmen, wie klassifizierte Informationen gespeichert, übermittelt und vernichtet werden dürfen.",
+        "help": "Control 1.3.2 verlangt ein einheitliches Schema zur Klassifizierung von Informationswerten hinsichtlich des Schutzziels Vertraulichkeit. Sie müssen ein Klassifizierungsschema definieren (z.B. öffentlich, intern, vertraulich, streng vertraulich), das kompatibel mit den OEM-Klassifizierungen ist. Jedes Dokument und jede Information muss entsprechend gekennzeichnet werden. Die Handhabungsvorschriften bestimmen, wie klassifizierte Informationen gespeichert, übermittelt und vernichtet werden dürfen.",
         "maturity": {
           "level0": "Kein Klassifizierungsschema vorhanden — Informationen werden nicht nach Vertraulichkeit differenziert behandelt",
           "level1": "Informelles Verständnis von Vertraulichkeit, aber kein dokumentiertes Schema — keine einheitliche Kennzeichnung, keine Handhabungsvorschriften",
@@ -4396,7 +4396,7 @@
       "zkQ2": {
         "title": "Werden Benutzerkonten und Zugriffsberechtigungen über den gesamten Lebenszyklus verwaltet?",
         "tooltip": "VDA ISA 2027.1, Control 4.1.3: „Inwieweit werden Benutzerkonten und Anmeldeinformationen sicher verwaltet und angewendet?“ Control 4.2.1: „Inwieweit werden Zugriffsrechte vergeben und verwaltet?“",
-        "help": "Ein häufiger Befund bei TISAX-Assessments sind verwaiste Konten: Mitarbeiter sind längst ausgeschieden, aber ihre Zugänge bestehen noch. Sie brauchen einen definierten Identity-Lifecycle-Prozess, der Konten bei Eintritt anlegt, bei Rollenwechsel anpasst und bei Austritt zeitnah deaktiviert. Besonders kritisch ist dies für Konten mit Zugriff auf OEM-Systeme oder Prototypen-Daten.",
+        "help": "Nach Control 4.1.3 müssen Benutzerkonten unmittelbar gesperrt werden, nachdem der Benutzer aus der Organisation ausgeschieden ist. Verwaiste Konten ausgeschiedener Mitarbeiter widersprechen dem. Sie brauchen einen definierten Identity-Lifecycle-Prozess, der Konten bei Eintritt anlegt, bei Rollenwechsel anpasst und bei Austritt zeitnah deaktiviert. Besonders kritisch ist dies für Konten mit Zugriff auf OEM-Systeme oder Prototypen-Daten.",
         "maturity": {
           "level0": "Keine systematische Verwaltung von Benutzerkonten — Konten werden angelegt, aber nicht systematisch deaktiviert oder überprüft",
           "level1": "Grundlegender Prozess für Kontoerstellung, aber keine zeitnahe Deaktivierung bei Austritt — verwaiste Konten werden nicht systematisch bereinigt",
@@ -13913,7 +13913,7 @@
       },
       "rn1": {
         "title": "3-2-1-Backup implementieren",
-        "description": "3 Kopien, 2 verschiedene Medien, 1 extern — mit monatlichen Wiederherstellungstests.",
+        "description": "3 Kopien, 2 verschiedene Medien, 1 extern — mit regelmäßigen Wiederherstellungstests. Die 3-2-1-Regel ist eine Faustregel und kein Zitat aus den CIS Controls.",
         "firstStep": "Prüfen Sie Ihre aktuelle Backup-Strategie und planen Sie den ersten Wiederherstellungstest."
       },
       "rn2": {

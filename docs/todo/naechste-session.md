@@ -21,7 +21,8 @@ Die Vorschläge stehen in `docs/pruefprotokoll/2026-11-14-fragen-vorschlaege.md`
 - [ ] Selbst prüfen: Ist die Auswahl der 21 Fragen richtig? Sie ist KI-erstellt. Liste in Abschnitt 3.2 der Vorschläge.
 - [x] NIS2-Fragen, die über die Richtlinie hinausgehen (Abschnitt 3.4): Frist aus `bc-q2` entfernt, drei Fragen gekennzeichnet. Am deutschen Wortlaut von Art. 21 Abs. 2 geprüft, Einordnung bestätigt.
 - [ ] Entscheiden: Sollen die drei gekennzeichneten NIS2-Fragen weiter in den Wert eingehen? Derzeit ja.
-- [ ] Gleiche Stellen außerhalb von NIS2: DSGVO `tom-q3` (Stufe 2 nennt „24-48 Stunden“), CIS `cis-rn-q1` (3-2-1-Regel).
+- [x] Gleiche Stellen außerhalb von NIS2: DSGVO `tom-q3` und CIS-Empfehlung `rn1` am 27.12.2026 bereinigt (`docs/pruefprotokoll/2026-12-27-quellenstand.md`).
+- [ ] Die 3-2-1-Regel steht noch in Texten zu SOC 2 (`avlQ2`, `avl1`), IT-Grundschutz (`conQ2`) und auf den Wissensseiten. Nicht an einer Norm belegt.
 - [x] Doppelungen je Regelwerk: abgegrenzt statt gestrichen, 42 Texte je Sprache (Abschnitt 4a).
 - [ ] Selbst gegenlesen: die Tabelle in Abschnitt 4a, vor allem die neu gefassten Fragen DORA `rt-q4` und DSGVO `dv-q2`.
 - [x] Normbezüge DORA: `da-q2` und die Zusatzzeilen sind am 14.11. am Amtstext geklärt (Wortlautprüfung).
@@ -75,7 +76,9 @@ Einzelheiten in `docs/pruefprotokoll/2026-11-14-wortlautpruefung.md`.
 - [ ] Selbst gegenlesen: die drei neu zugeordneten Prototypenschutz-Fragen im Nachtrag des Protokolls.
 - [ ] Nicht geprüft, weil kein Normtext vorlag: ISO 27001, ISO 22301, PCI DSS, CIS Controls, SOC 2 (120 Fragen). Mit den Normtexten nachholen.
 - [ ] Empfehlungen (`recommendations.ts` aller Regelwerke) sind nicht am Wortlaut geprüft. Bei OWASP ASVS und C5 sind die Kennungen der Empfehlungen am 14.11. mit umgestellt, die Texte nicht geprüft. Die 24 TISAX-Empfehlungen sind am 14.11. auf Controls des VDA ISA 2027.1 umgestellt, die Texte nicht geprüft.
-- [ ] Hilfetexte bei TISAX enthalten noch Erfahrungsaussagen über Assessments ohne Quelle („zentrales Thema“, „häufiger Befund“).
+- [x] TISAX-Hilfetexte: Erfahrungsaussagen ohne Quelle am 27.12.2026 durch Wortlaut aus VDA ISA 2027.1 und Teilnehmerhandbuch 2.8 ersetzt oder gestrichen (18 Fragen).
+- [ ] Selbst gegenlesen: die Tabelle dazu im Protokoll vom 27.12.2026.
+- [ ] Übrige Sätze der TISAX-Hilfetexte und alle Stufentexte sind nicht Satz für Satz gegen die Anforderungen gelegt.
 
 ## Testwerkzeug
 

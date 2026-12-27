@@ -2455,7 +2455,7 @@
         "tooltip": "Art. 32(1)(b) GDPR requires the ability to ensure the ongoing confidentiality, integrity, availability and resilience of systems and services. Confidentiality: only authorised persons have access. Integrity: data is not altered without authorisation. Availability: systems function when needed."
       },
       "tomQ3": {
-        "help": "If your systems fail due to a ransomware attack, server damage, fire or water damage — how quickly can you restore the personal data? 'Rapidly' means: within hours, not weeks. This requires tested backups stored separately from the main system and a documented recovery plan. Test regularly whether recovery actually works.",
+        "help": "If your systems fail due to a ransomware attack, server damage, fire or water damage — how quickly can you restore the personal data? The GDPR does not specify a time limit for this. This requires tested backups stored separately from the main system and a documented recovery plan. Test regularly whether recovery actually works.",
         "maturity": {
           "level0": "No backup or recovery strategy in place",
           "level1": "Backups are created but not tested; recovery time and procedure are unclear",
@@ -4031,7 +4031,7 @@
         "tooltip": "VDA ISA 2027.1, control 5.2.5: “To what extent are vulnerabilities identified and addressed?” The German VDA ISA 2027.1 does not use the term “hardening” in its controls."
       },
       "bsQ2": {
-        "help": "Malware protection is a basic requirement in TISAX assessments. All workstations, servers and gateways must be equipped with up-to-date protection software. Check whether signatures are updated automatically, whether real-time scanning is active and whether incidents are centrally logged and evaluated. Special requirements apply to production networks.",
+        "help": "Control 5.2.3 requires that technical and organizational measures for protection against malware are defined and implemented. All workstations, servers and gateways must be equipped with up-to-date protection software. Check whether signatures are updated automatically, whether real-time scanning is active and whether incidents are centrally logged and evaluated. Special requirements apply to production networks.",
         "maturity": {
           "level0": "No systematic malware protection — no antivirus on all systems, no central management",
           "level1": "Antivirus software on most workstations, but no central management — signatures not always current, not all servers and endpoints covered",
@@ -4064,7 +4064,7 @@
         "tooltip": "VDA ISA 2027.1, control 7.1.1: “To what extent is compliance with regulatory and contractual provisions ensured?”"
       },
       "compQ2": {
-        "help": "You need a working PDCA cycle: plan, do, check, act. Internal audits are the central verification mechanism. They should cover all VDA ISA chapters, the results must be documented and presented to management as part of a management review. Findings must be tracked and measures checked for effectiveness.",
+        "help": "You need a working PDCA cycle: plan, do, check, act. Internal audits are the central verification mechanism. They should cover all VDA ISA chapters, the results must be documented and presented to management as part of a management review. Under control 1.5.1, measures for correcting non-conformities must be initiated and pursued.",
         "maturity": {
           "level0": "No internal ISMS audits — no systematic review of the information security measures",
           "level1": "Individual reviews on request, but no annual audit plan — no management review, no documented follow-up of measures",
@@ -4075,7 +4075,7 @@
         "tooltip": "VDA ISA 2027.1, control 1.5.1: “To what extent is compliance with information security ensured in procedures and processes?” control 1.5.2: “To what extent is the ISMS reviewed by an independent authority?”"
       },
       "compQ3": {
-        "help": "TISAX is not a one-off project but a continuous process. After every assessment, audit or security incident, the findings must be analysed and turned into concrete improvement measures. Before follow-up assessments, check whether earlier findings have been addressed and whether a demonstrable improvement trend is visible.",
+        "help": "TISAX is not a one-off project but a continuous process. Controls 1.5.1 and 1.5.2 require that measures for correcting deviations are initiated and pursued. Evaluate assessments, audits and security incidents for this purpose. Before follow-up assessments, check whether earlier findings have been addressed and whether a demonstrable improvement trend is visible.",
         "maturity": {
           "level0": "No systematic improvement — findings from assessments and audits are not followed up or addressed",
           "level1": "Individual findings are handled, but no structured improvement process — no prioritisation, no effectiveness checks",
@@ -4097,7 +4097,7 @@
         "tooltip": "VDA ISA 2027.1, control 7.1.2: “To what extent is the protection of personal data considered when implementing information security?” control 9.1.1: “To what extent do data protection policies exist?”"
       },
       "dsQ2": {
-        "help": "As an automotive supplier, you frequently pass personal data on to IT service providers, cloud providers, staffing agencies or disposal companies. For each of these processing operations you need a legally compliant DPA under Art. 28 GDPR. Check whether DPAs exist, are complete and current — particularly for cloud services and remote maintenance access.",
+        "help": "If you pass personal data on to IT service providers, cloud providers, staffing agencies or disposal companies, you need a legally compliant DPA under Art. 28 GDPR for each of these processing operations. Check whether DPAs exist, are complete and current — particularly for cloud services and remote maintenance access.",
         "maturity": {
           "level0": "No data processing agreements in place — data processing by third parties takes place without a contractual basis",
           "level1": "Individual DPAs exist, but not for all relevant service providers — contract content partly outdated or incomplete",
@@ -4119,7 +4119,7 @@
         "tooltip": "VDA ISA 2027.1, control 9.6.2: “To what extent are data protection incidents processed?”"
       },
       "komQ1": {
-        "help": "Network segmentation is a central TISAX requirement: OEM data, prototype information and production systems must run in separate network segments divided by firewalls. TISAX assessors review the network architecture, firewall rule sets and the monitoring of network transitions. A flat network architecture without segmentation is a common major finding.",
+        "help": "Control 5.2.7 requires that requirements regarding network segmentation are determined and fulfilled. Among the aspects the catalogue lists are the separation of networks with different operational purpose (e.g., test and development networks, office network, manufacturing networks) and adequate separation between own networks and customer networks. It makes sense to run OEM data, prototype information and production systems in separate segments divided by firewalls.",
         "maturity": {
           "level0": "No network segmentation — flat network architecture without a zone concept, no firewall management",
           "level1": "Basic firewall at the internet gateway, but no internal segmentation — OEM systems, office network and production in the same network",
@@ -4141,7 +4141,7 @@
         "tooltip": "VDA ISA 2027.1, control 5.2.7: “​To what extent is the network of the organization managed?” control 5.3.2: “To what extent are requirements for network services defined?”"
       },
       "komQ3": {
-        "help": "Data exchange with OEMs is a central topic in TISAX assessments. Design data, prototype information and quality data must be transferred via secure channels — e.g. OEM-specific platforms (Teamcenter, ENOVIA), encrypted data transfer solutions or SFTP. Unencrypted email attachments for confidential OEM data are a typical finding.",
+        "help": "Control 5.1.2 requires measures for the protection of transferred contents against unauthorized access; for high protection needs at least transport encryption or similarly effective measures, for very high protection needs content encryption. Design data, prototype information and quality data must be transferred via secure channels — e.g. OEM-specific platforms (Teamcenter, ENOVIA), encrypted data transfer solutions or SFTP.",
         "maturity": {
           "level0": "No secured data exchange channels — confidential data is exchanged via unencrypted email or open file-sharing services",
           "level1": "Individual secure channels (e.g. OEM portal) are used, but no uniform standard — confidential data is still partly sent by email",
@@ -4218,7 +4218,7 @@
         "tooltip": "VDA ISA 2027.1, control 6.1.1: “To what extent is information security ensured among contractors and cooperation partners?”"
       },
       "orgQ1": {
-        "help": "The information security policy defines the strategic direction of your information security and demonstrates management commitment. VDA ISA control 1.1.1 asks to what extent information security policies are available. It should contain protection goals, scope, responsibilities and the link to OEM requirements. Without an approved policy, no assessment level can be passed.",
+        "help": "The information security policy defines the strategic direction of your information security and demonstrates management commitment. VDA ISA control 1.1.1 asks to what extent information security policies are available. It should contain protection goals, scope, responsibilities and the link to OEM requirements. A must requirement in control 1.1.1 is a policy approved by the organization’s management.",
         "maturity": {
           "level0": "No information security policy in place — no documented management commitment to information security",
           "level1": "A draft policy exists, but not formally approved by management or communicated to employees",
@@ -4240,7 +4240,7 @@
         "tooltip": "VDA ISA 2027.1, control 1.2.2: “To what extent are information security responsibilities organized?”"
       },
       "orgQ3": {
-        "help": "Risk management is central to TISAX: you must carry out a methodical risk analysis covering all relevant assets (especially OEM data, prototypes, IT systems). The risk assessment determines which protective measures are required. The assessor checks whether the methodology is traceable and the risk treatment appropriate.",
+        "help": "Carry out a methodical risk analysis covering all relevant assets (especially OEM data, prototypes, IT systems). The risk assessment determines which protective measures are required. Under control 1.4.1, risks must be appropriately assessed, documented and assigned to a risk owner.",
         "maturity": {
           "level0": "No systematic risk management — risks are not captured or assessed in a structured way",
           "level1": "Individual risks are known, but no documented methodology for identification and assessment — treatment happens ad hoc",
@@ -4251,7 +4251,7 @@
         "tooltip": "VDA ISA 2027.1, control 1.4.1: “To what extent are information security risks managed?”"
       },
       "perQ1": {
-        "help": "In the automotive industry, employees frequently have access to strictly confidential OEM data and prototypes. Before hiring, you should verify identity, qualifications and reliability. For roles with access to highly confidential information, a police clearance certificate may be required. Check whether a documented pre-employment screening process exists.",
+        "help": "Control 2.1.1 concerns sensitive work fields, for example with access to strictly confidential OEM data and prototypes. Before hiring, you should verify identity, qualifications and reliability. For roles with access to highly confidential information, a police clearance certificate may be required. Check whether a documented pre-employment screening process exists.",
         "maturity": {
           "level0": "No background checks before hiring — neither identity nor qualifications are verified",
           "level1": "Basic identity check and CV review, but no formalised process — the depth of checks is not differentiated by protection needs",
@@ -4262,7 +4262,7 @@
         "tooltip": "VDA ISA 2027.1, control 2.1.1: “To what extent is the qualification of employees for sensitive work fields ensured?”"
       },
       "perQ2": {
-        "help": "All employees — including temporary staff and agency workers — should receive regular information security training. The training must cover handling confidential OEM data, prototype protection, recognising social engineering and reporting duties for security incidents. Training records must be documented and presentable at the assessment.",
+        "help": "All employees — including temporary staff and agency workers — should receive regular information security training. The training must cover handling confidential OEM data, prototype protection, recognising social engineering and reporting duties for security incidents. Under control 2.1.3, participation in training and awareness measures should be documented.",
         "maturity": {
           "level0": "No information security training — employees are not sensitised systematically",
           "level1": "Occasional training as needed, but no annual programme — no success monitoring, not all employees covered",
@@ -4273,7 +4273,7 @@
         "tooltip": "VDA ISA 2027.1, control 2.1.3: “To what extent is staff made aware of and trained with respect to the risks arising from the handling of information?”"
       },
       "perQ3": {
-        "help": "In the automotive industry, contractual confidentiality safeguards are particularly important, as OEM partners often impose strict secrecy requirements. You need demonstrable NDAs for all persons with access to confidential information. The agreements must govern the scope of secrecy, its duration, sanctions for violations and the obligations upon termination of the relationship.",
+        "help": "Control 2.1.2 requires a non-disclosure obligation; control 6.1.2 requires valid non-disclosure agreements before sensitive information is forwarded. You need demonstrable NDAs for all persons with access to confidential information. The agreements must govern the scope of secrecy, its duration, sanctions for violations and the obligations upon termination of the relationship.",
         "maturity": {
           "level0": "No confidentiality agreements — neither with employees nor with external partners",
           "level1": "Confidentiality clauses in employment contracts, but no separate NDAs with externals — content not aligned with information security requirements",
@@ -4284,7 +4284,7 @@
         "tooltip": "VDA ISA 2027.1, control 2.1.2: “​To what extent is all staff contractually bound to comply with information security policies?” control 6.1.2: “To what extent is non-disclosure regarding the exchange of information contractually agreed?”"
       },
       "phyQ1": {
-        "help": "You need clear zoning of your premises: public area, general company area, security-relevant area and high-security area (e.g. prototype workshop). Each zone requires appropriate access controls — from a simple badge requirement to biometric access control with a mantrap. The assessor checks the effectiveness of the zoning on site.",
+        "help": "You need clear zoning of your premises: public area, general company area, security-relevant area and high-security area (e.g. prototype workshop). Each zone requires appropriate access controls — from a simple badge requirement to biometric access control with a mantrap. In an assessment at assessment level 3, the auditor observes local conditions, according to the TISAX participant handbook.",
         "maturity": {
           "level0": "No security areas defined — no differentiated access control, free access to all premises",
           "level1": "Basic access control at the entrance (e.g. reception), but no zoning of security-relevant areas — server rooms not separately secured",
@@ -4295,7 +4295,7 @@
         "tooltip": "VDA ISA 2027.1, control 3.1.1: “To what extent are security zones managed to protect information assets?”"
       },
       "phyQ2": {
-        "help": "In the automotive industry, confidential OEM design data, measurement results and prototype images are often processed on local systems. These should be physically secured: laptops with Kensington locks or in locked cabinets, a clean desk policy, secure disposal of storage media and printed materials. Mobile devices must be encrypted.",
+        "help": "Confidential OEM design data, measurement results and prototype images may be stored on local systems. These should be physically secured: laptops with Kensington locks or in locked cabinets, a clean desk policy, secure disposal of storage media and printed materials. Mobile devices must be encrypted.",
         "maturity": {
           "level0": "No physical protection for IT devices and storage media — laptops and USB sticks are left unsecured, no clean desk rule",
           "level1": "Basic measures such as lockable offices, but no specific rules for devices and storage media — no controlled handling of removable media",
@@ -4328,7 +4328,7 @@
         "tooltip": "VDA ISA 2027.1, control 8.1.1: “To what extent are regulations for prototype protection defined within the organization and responsibilities established?” control 8.2.1: “To what extent is a security concept available describing minimum requirements regarding the physical and environmental security for prototype protection?”"
       },
       "protoQ2": {
-        "help": "Besides physical prototypes, digital prototype information must also be protected. CAD data, rendering images, simulation results and specifications are often the primary target of industrial espionage. You need clear rules for storage (encrypted, access-protected), transfer (secure channels) and deletion (after project end). The need-to-know principle must be applied strictly.",
+        "help": "Besides physical prototypes, digital prototype information must also be protected. This includes CAD data, rendering images, simulation results and specifications. You need clear rules for storage (encrypted, access-protected), transfer (secure channels) and deletion (after project end). The need-to-know principle must be applied strictly.",
         "maturity": {
           "level0": "No rules for handling digital prototype information — CAD data and images are stored unprotected and sent by email",
           "level1": "Basic awareness exists, but no formal handling rules — distribution of prototype information is not tracked",
@@ -4339,7 +4339,7 @@
         "tooltip": "VDA ISA 2027.1, control 8.1.2: “To what extent are order-specific requirements and specifications for handling prototypes regulated?” control 8.1.10: “To what extent are regulations for image recording and handling of created image material existent?”"
       },
       "protoQ3": {
-        "help": "OEMs require their prototype protection requirements to be observed along the entire supply chain. If you, as a tier 1 or tier 2 supplier, pass prototype parts or information on to your sub-suppliers, you must pass on the protection requirements contractually and verify compliance. TISAX assessors specifically ask for evidence of supplier monitoring.",
+        "help": "OEMs require their prototype protection requirements to be observed along the entire supply chain. If you, as a tier 1 or tier 2 supplier, pass prototype parts or information on to your sub-suppliers, you must pass on the protection requirements contractually and verify compliance. For subcontractors, control 8.1.6 requires ensuring compliance with the security requirements of the actual customer (“proof is obtained”).",
         "maturity": {
           "level0": "No contractual prototype protection requirements for sub-suppliers — prototypes are passed on without security conditions",
           "level1": "General confidentiality clauses in supplier contracts, but no specific prototype protection requirements — no compliance checks",
@@ -4350,7 +4350,7 @@
         "tooltip": "VDA ISA 2027.1, control 8.1.5: “To what extent are non-disclosure agreements/obligations existent according to the valid contractual law?” control 8.1.6: “To what extent are requirements for commissioning subcontractors known and fulfilled?”"
       },
       "techQ1": {
-        "help": "You need a complete inventory of all IT assets: servers, clients, network components, software, databases and cloud services. Every asset must be assigned to an owner and classified according to the protection needs of the information processed on it. OEM-related systems in particular often require a higher classification.",
+        "help": "You need a complete inventory of all IT assets: servers, clients, network components, software, databases and cloud services. Every asset must be assigned to an owner and classified according to the protection needs of the information processed on it.",
         "maturity": {
           "level0": "No IT asset inventory — there is no overview of the systems, software and data holdings in use",
           "level1": "Partial overview of IT assets, but not complete or current — no protection-needs mapping, no defined asset owners",
@@ -4361,7 +4361,7 @@
         "tooltip": "VDA ISA 2027.1, control 1.3.1: “To what extent are information assets identified and recorded?” control 1.3.2: “To what extent are information assets classified and managed in terms of their protection needs?”"
       },
       "techQ2": {
-        "help": "Information classification is a core topic in TISAX assessments. You must define a classification scheme (e.g. public, internal, confidential, strictly confidential) that is compatible with the OEM classifications. Every document and piece of information must be labelled accordingly. The handling rules determine how classified information may be stored, transferred and destroyed.",
+        "help": "Control 1.3.2 requires a consistent scheme for the classification of information assets regarding the protection goal of confidentiality. You must define a classification scheme (e.g. public, internal, confidential, strictly confidential) that is compatible with the OEM classifications. Every document and piece of information must be labelled accordingly. The handling rules determine how classified information may be stored, transferred and destroyed.",
         "maturity": {
           "level0": "No classification scheme — information is not handled differently by confidentiality",
           "level1": "Informal understanding of confidentiality, but no documented scheme — no uniform labelling, no handling rules",
@@ -4394,7 +4394,7 @@
         "tooltip": "VDA ISA 2027.1, control 4.2.1: “To what extent are access rights assigned and managed?”"
       },
       "zkQ2": {
-        "help": "A common finding in TISAX assessments is orphaned accounts: employees left long ago, but their access still exists. You need a defined identity lifecycle process that creates accounts on joining, adjusts them on role changes and deactivates them promptly on departure. This is especially critical for accounts with access to OEM systems or prototype data.",
+        "help": "Under control 4.1.3, user accounts must be disabled immediately after the user has resigned from or left the organization. Orphaned accounts of former employees contradict this. You need a defined identity lifecycle process that creates accounts on joining, adjusts them on role changes and deactivates them promptly on departure. This is especially critical for accounts with access to OEM systems or prototype data.",
         "maturity": {
           "level0": "No systematic management of user accounts — accounts are created but not systematically deactivated or reviewed",
           "level1": "Basic process for account creation, but no prompt deactivation upon departure — orphaned accounts are not systematically cleaned up",
@@ -13913,7 +13913,7 @@
       },
       "rn1": {
         "title": "Implement 3-2-1 Backup",
-        "description": "3 copies, 2 different media types, 1 offsite — with monthly recovery tests.",
+        "description": "3 copies, 2 different media types, 1 offsite — with regular recovery tests. The 3-2-1 rule is a rule of thumb and not a quotation from the CIS Controls.",
         "firstStep": "Review your current backup strategy and schedule your first recovery test."
       },
       "rn2": {
