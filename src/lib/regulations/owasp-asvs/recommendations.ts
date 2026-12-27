@@ -26,7 +26,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     titleKey: 'owasp-asvs.recommendations.au1.title',
     descriptionKey: 'owasp-asvs.recommendations.au1.description',
     firstStepKey: 'owasp-asvs.recommendations.au1.firstStep',
-    legalReference: 'ASVS 5.0.0 V6.2.1, V6.2.4, V6.2.12',
+    legalReference: 'ASVS 5.0.0 V6.2.1, V6.2.10, V6.2.12',
     owaspReference: 'OWASP Top 10 A07:2021, CWE-521',
   },
   {

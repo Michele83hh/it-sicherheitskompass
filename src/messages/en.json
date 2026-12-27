@@ -1218,7 +1218,7 @@
     "ih2": {
       "title": "Compile Emergency Contacts",
       "description": "Create a current contact list with internal contacts, external IT service providers, and BSI reporting channels.",
-      "firstStep": "Collect your IT service provider's contact details and learn about the BSI reporting obligation (meldestelle@bsi.bund.de)."
+      "firstStep": "Collect your IT service provider's contact details and learn about the reporting obligation under Section 32 BSIG and the joint reporting office of BSI and BBK."
     },
     "bc1": {
       "title": "Implement a Backup Strategy",
@@ -1315,8 +1315,8 @@
     },
     "ih3": {
       "title": "Establish NIS2-Compliant Reporting Process per Section 32 BSIG",
-      "description": "Establish a documented reporting process for significant security incidents with the three legal reporting stages: initial notification (24h), follow-up (72h), and final report (1 month).",
-      "firstStep": "Create a reporting obligation flowchart: Incident detected → Significant? → 24h initial report to BSI → 72h update → Final report within one month.",
+      "description": "Establish a documented reporting process for significant security incidents under Section 32(1) BSIG: early warning (within 24 hours of becoming aware), incident notification (within 72 hours of becoming aware), intermediate report at the request of the BSI, and final report (no later than one month after the incident notification).",
+      "firstStep": "Create a reporting obligation flowchart: Incident detected → Significant? → early warning within 24 hours → incident notification within 72 hours → final report no later than one month after the notification.",
       "checklist": [
         "Define criteria for 'significant security incident'",
         "Create 24h initial notification template",
@@ -1367,7 +1367,7 @@
     },
     "ea3": {
       "title": "Introduce Security KPIs and Management Reporting",
-      "description": "Define measurable security metrics and report them regularly to management. This simultaneously fulfills management obligations under Section 38 BSIG.",
+      "description": "Define measurable security metrics and report them regularly to management. This helps management oversee the implementation of the risk management measures (Section 38(1) BSIG).",
       "firstStep": "Start with 5 basic KPIs: open vulnerabilities, patch compliance rate, training completion rate, backup success rate, security incidents per month.",
       "checklist": [
         "Define KPI set (5-10 metrics)",
@@ -1380,8 +1380,8 @@
     },
     "ch3": {
       "title": "Establish Management Training Program per Section 38 BSIG",
-      "description": "Set up a regular training program for management. Under Section 38 BSIG, managers are personally obligated to approve risk management measures and oversee their implementation.",
-      "firstStep": "Organize an initial NIS2 briefing for management: applicability, personal liability (Section 38 BSIG), penalty risk, and next steps.",
+      "description": "Set up a regular training programme for management. Under Section 38(1) BSIG, management bodies must implement the risk management measures and oversee their implementation; under Section 38(3) BSIG they must regularly take part in training.",
+      "firstStep": "Organize an initial NIS2 briefing for management: applicability, duties and liability of management (Section 38 BSIG), penalty risk, and next steps.",
       "checklist": [
         "Conduct NIS2 overview briefing for management",
         "Explain personal liability risks under Section 38 BSIG",
@@ -2594,23 +2594,23 @@
         "title": "Review data processing agreements under Art. 28 GDPR"
       },
       "av2": {
-        "description": "Before engagement, check whether the processor provides sufficient guarantees for data protection and data security (Art. 28(1) GDPR). This includes certifications, security concepts and audit reports.",
+        "description": "Before engagement, check whether the processor provides sufficient guarantees for data protection and data security (Art. 28(1) GDPR). Certifications, security concepts and audit reports, for example, are helpful for this.",
         "firstStep": "Request current ISO 27001 certificates, SOC 2 reports or comparable evidence from all cloud and SaaS providers.",
         "title": "Carry out due diligence on processors"
       },
       "av3": {
         "checklist": "Review and update data processing agreements per Art. 28 GDPR\nDocument and approve sub-processors\nVerify technical and organizational measures of processors",
-        "description": "Ensure that processors do not engage sub-processors without your approval (Art. 28(2) and (4) GDPR). You must be informed about sub-processors and have a right to object.",
+        "description": "Ensure that processors engage further processors only with your prior specific or general written authorisation (Art. 28(2) GDPR). In the case of general authorisation, the processor must inform you of intended changes so that you can object.",
         "firstStep": "Request a current list of sub-processors from all main service providers and have changes reported to you.",
         "title": "Establish sub-processor management"
       },
       "br1": {
-        "description": "Create a systematic process for handling access, rectification, erasure, restriction, objection and data portability requests under Art. 15-22 GDPR. The process must govern responsibilities, deadlines and documentation.",
+        "description": "Create a systematic process for handling access, rectification, erasure, restriction, objection and data portability requests under Art. 15-22 GDPR. The process should govern responsibilities, deadlines and documentation.",
         "firstStep": "Designate a central point of contact for data subject requests and define the workflow from receipt to response.",
         "title": "Establish a process for data subject requests"
       },
       "br2": {
-        "description": "Ensure that all data subject requests are answered within one month, as prescribed by Art. 12(3) GDPR. For complex requests the deadline can be extended by two months, but this must be justified.",
+        "description": "Ensure that all data subject requests are answered without undue delay and in any event within one month of receipt (Art. 12(3) GDPR). The period may be extended by two further months where necessary, taking into account the complexity and number of the requests; the data subject must be informed of this within one month, together with the reasons.",
         "firstStep": "Set up a ticket system or email inbox with automatic deadline monitoring for data subject requests.",
         "title": "Meet the one-month deadline for data subject requests"
       },
@@ -2620,8 +2620,8 @@
         "title": "Implement automated erasure and data portability"
       },
       "dsb1": {
-        "description": "Check whether your company is obliged to designate a data protection officer (Art. 37 GDPR, Section 38 BDSG). This applies in particular to core activities involving systematic monitoring, large-scale processing of sensitive data or from 20 persons with data access.",
-        "firstStep": "Count how many employees are permanently engaged in processing personal data (from 20: designation obligation under Section 38 BDSG).",
+        "description": "Check whether your company is obliged to designate a data protection officer (Art. 37 GDPR, Section 38 BDSG). This applies in particular where the core activities consist of regular and systematic monitoring of individuals on a large scale or of large-scale processing of special categories of data, and under Section 38(1) BDSG where as a rule at least 20 persons are permanently engaged in the automated processing of personal data.",
+        "firstStep": "Count how many persons are as a rule permanently engaged in the automated processing of personal data (from 20: designation obligation under Section 38(1) BDSG).",
         "title": "Check the obligation to designate a data protection officer"
       },
       "dsb2": {
@@ -2630,17 +2630,17 @@
         "title": "Ensure the DPO's independence and resources"
       },
       "dsb3": {
-        "description": "Define the specific tasks of the data protection officer under Art. 39 GDPR: informing, advising, monitoring compliance, cooperating with the supervisory authority and acting as contact for data subjects. Clarify reporting lines to management.",
+        "description": "Define the specific tasks of the data protection officer under Art. 39 GDPR: informing and advising, monitoring compliance with the GDPR, advising on the data protection impact assessment, cooperating with the supervisory authority and acting as its contact point. Data subjects may contact the data protection officer under Art. 38(4) GDPR. Clarify reporting lines to management.",
         "firstStep": "Create a written role description for the DPO with tasks, powers and reporting lines.",
         "title": "Define the DPO's tasks and reporting lines"
       },
       "dsfa1": {
-        "description": "Carry out a data protection impact assessment for all processing operations with a high risk to the rights and freedoms of natural persons. Under Art. 35(1) and (3) GDPR, this is mandatory for large-scale processing of sensitive data or systematic profiling.",
+        "description": "Carry out a data protection impact assessment for all processing operations with a high risk to the rights and freedoms of natural persons (Art. 35(1) GDPR). Under Art. 35(3) GDPR it is required in particular for a systematic and extensive evaluation of personal aspects (including profiling), for large-scale processing of special categories of personal data and for systematic monitoring of publicly accessible areas on a large scale.",
         "firstStep": "Create a list of all current processing operations and assess them against the DPIA criteria under Art. 35(3) GDPR.",
         "title": "Carry out a DPIA for high-risk processing"
       },
       "dsfa2": {
-        "description": "Compare your processing activities against the list of processing operations requiring a DPIA under Art. 35(4) GDPR (the German supervisory authorities’ mandatory list). A list of operations exempt from a DPIA under Art. 35(5) is optional and has not been published in Germany.",
+        "description": "Compare your processing activities against the list of processing operations requiring a DPIA under Art. 35(4) GDPR (the German supervisory authorities’ mandatory list). A list of operations exempt from a DPIA under Art. 35(5) GDPR is optional.",
         "firstStep": "Open the DPIA list of your state data protection authority (e.g. the DSK blacklist) and compare your processing operations.",
         "title": "Check the supervisory authority's DPIA blacklist and whitelist"
       },
@@ -2656,7 +2656,7 @@
         "title": "Identify and document all third-country transfers"
       },
       "dt2": {
-        "description": "Secure third-country transfers with appropriate safeguards: an EU Commission adequacy decision or Standard Contractual Clauses (SCCs) under Art. 46(2)(c) GDPR. Since Schrems II, an additional case-by-case assessment is required.",
+        "description": "Secure third-country transfers: through an EU Commission adequacy decision (Art. 45 GDPR) or through appropriate safeguards such as standard contractual clauses (Art. 46(2)(c) GDPR). When using standard contractual clauses, additionally assess case by case whether the level of protection can be maintained in the third country.",
         "firstStep": "Conclude the current EU Standard Contractual Clauses (2021) with all third-country providers or check for adequacy decisions.",
         "title": "Implement Standard Contractual Clauses or adequacy decisions"
       },
@@ -2667,7 +2667,7 @@
         "title": "Carry out a Transfer Impact Assessment"
       },
       "dv1": {
-        "description": "Implement a process that enables personal data breaches to be notified to the supervisory authority within 72 hours of becoming aware of them, as required by Art. 33(1) GDPR. Late notifications can result in fines.",
+        "description": "Implement a process that enables personal data breaches to be notified to the supervisory authority without undue delay and, where feasible, within 72 hours of becoming aware of them (Art. 33(1) GDPR). Infringements of the notification obligation can be subject to fines (Art. 83(4)(a) GDPR).",
         "firstStep": "Create a notification template with all mandatory details under Art. 33(3) GDPR and store the contact details of your supervisory authority.",
         "title": "Set up a 72-hour breach notification process"
       },
@@ -2683,7 +2683,7 @@
         "title": "Develop a comprehensive breach response plan"
       },
       "ew1": {
-        "description": "Check for every processing operation whether a valid legal basis under Art. 6(1) GDPR exists. Consents must meet the requirements of Art. 7 GDPR (freely given, informed, unambiguous, demonstrable).",
+        "description": "Check for every processing operation whether a valid legal basis under Art. 6(1) GDPR exists. Consent must be freely given, specific, informed and unambiguous (Art. 4(11) GDPR) and demonstrable (Art. 7(1) GDPR).",
         "firstStep": "Create a list of all data processing operations and enter the respective legal basis (contract, consent, legitimate interest etc.).",
         "title": "Review the legal bases of all processing activities"
       },
@@ -2704,7 +2704,7 @@
         "title": "Integrate data protection requirements into development processes"
       },
       "pbd2": {
-        "description": "Configure all systems by default so that only the data necessary for the specific processing purpose is processed (Art. 25(2) GDPR). Users must not be nudged into disclosing unnecessary data through pre-ticked boxes.",
+        "description": "Configure all systems by default so that only the data necessary for the specific processing purpose is processed (Art. 25(2) GDPR). Do not use pre-ticked boxes: under Recital 32 GDPR, pre-ticked boxes do not constitute consent.",
         "firstStep": "Check all forms and registration screens: are optional fields really optional and not pre-filled?",
         "title": "Implement privacy-friendly default settings"
       },
@@ -2714,34 +2714,34 @@
         "title": "Implement a privacy-by-design framework"
       },
       "tom1": {
-        "description": "Record and document all technical and organisational measures for protecting personal data under Art. 32(1) GDPR. This includes access control, encryption, pseudonymisation, availability and regular testing.",
+        "description": "Record and document all technical and organisational measures for protecting personal data under Art. 32(1) GDPR. The provision names, among others, pseudonymisation and encryption, confidentiality, integrity, availability and resilience of systems, timely restoration and a process for regular testing.",
         "firstStep": "Create a TOM register with categories such as physical access control, data backup and encryption, and assign concrete measures to each category.",
         "title": "Document technical and organisational measures"
       },
       "tom2": {
-        "description": "Implement encryption and pseudonymisation as central protective measures under Art. 32(1)(a) GDPR. This reduces the risk in the event of data breaches and can eliminate notification obligations.",
+        "description": "Implement encryption and pseudonymisation as central protective measures under Art. 32(1)(a) GDPR. This reduces the risk in the event of data breaches; where the data have been rendered unintelligible to unauthorised persons (for example through encryption), the communication to data subjects may not be required (Art. 34(3)(a) GDPR).",
         "firstStep": "Enable encryption on all mobile devices (BitLocker, FileVault) and check TLS for all data transfers.",
         "title": "Deploy encryption and pseudonymisation"
       },
       "tom3": {
         "checklist": "Inventory all technical and organizational measures\nAssess measures for adequacy per Art. 32 GDPR\nEstablish regular effectiveness reviews",
-        "description": "Carry out regular tests and reviews of your technical and organisational measures, as required by Art. 32(1)(d) GDPR. This includes penetration tests, backup restores and access logs.",
+        "description": "Carry out regular tests and reviews of your technical and organisational measures (process for regularly testing, assessing and evaluating under Art. 32(1)(d) GDPR). Suitable means include, for example, penetration tests, backup restores and the review of access logs.",
         "firstStep": "Schedule an annual audit at which all TOMs are checked for currency and effectiveness.",
         "title": "Establish regular effectiveness reviews of the TOMs"
       },
       "vv1": {
-        "description": "Create a complete record of all processing activities under Art. 30(1) GDPR. This record is required evidence for the accountability obligation under Art. 5(2) GDPR and the basis of every data protection audit.",
+        "description": "Create a complete record of all processing activities under Art. 30(1) GDPR. The record must be made available to the supervisory authority on request (Art. 30(4) GDPR) and helps demonstrate compliance under Art. 5(2) GDPR.",
         "firstStep": "Record all systems and applications in which personal data is processed (HR system, CRM, email, web shop etc.).",
         "title": "Create a record of processing activities under Art. 30 GDPR"
       },
       "vv2": {
         "checklist": "Record all processing activities\nCreate records of processing per Art. 30 GDPR\nDocument responsibilities and legal bases",
-        "description": "Ensure that your record of processing activities contains all mandatory details under Art. 30(1)(a)-(g) GDPR: name of the controller, purposes, categories of data subjects and data, recipients, third-country transfers, erasure deadlines and technical/organisational measures.",
+        "description": "Ensure that your record of processing activities contains all details under Art. 30(1)(a)-(g) GDPR: name and contact details of the controller, purposes, categories of data subjects and data, categories of recipients, third-country transfers and – where possible – erasure deadlines and a general description of the technical and organisational measures.",
         "firstStep": "Check your existing record of processing activities against the checklist in Art. 30(1) GDPR and identify missing entries.",
         "title": "Document all mandatory details in the record of processing activities"
       },
       "vv3": {
-        "description": "Establish a process for regularly reviewing and updating the record of processing activities under Art. 30(4) GDPR. New processing operations, changed purposes or decommissioned systems must be recorded promptly.",
+        "description": "Establish a process for regularly reviewing and updating the record of processing activities. New processing operations, changed purposes or decommissioned systems should be recorded promptly so that an up-to-date record can be made available to the supervisory authority on request (Art. 30(4) GDPR).",
         "firstStep": "Set a quarterly reminder for all departments to report changes to processing activities.",
         "title": "Regularly update and review the record of processing activities"
       }
@@ -3239,129 +3239,129 @@
     "recommendations": {
       "au1": {
         "description": "Prepare for the mandatory review of IT security measures under Section 39(1) BSIG. Every three years, operators of critical facilities must demonstrate compliance through security audits, reviews or certifications.",
-        "firstStep": "Find out about recognised audit bodies (e.g. via the BSI portal) and request offers for a Section 39 audit.",
+        "firstStep": "Check the BSI website for the requirements for the evidence and the auditing bodies (Section 39(2) BSIG) and request offers for the audit.",
         "title": "Prepare for the audit under Section 39 BSIG"
       },
       "au2": {
         "description": "Implement a regular internal audit programme to identify weaknesses early and support preparation for the external evidence submissions under Section 39(1) BSIG.",
-        "firstStep": "Schedule semi-annual internal IT security audits and train internal auditors in the requirements of the BSI-KritisV.",
+        "firstStep": "Schedule semi-annual internal IT security audits and train internal auditors in the requirements of Sections 30 and 31 BSIG.",
         "title": "Establish an internal audit programme"
       },
       "au3": {
         "checklist": "Create audit plan per §39 BSIG\nPlan internal and external audits\nPrepare evidence documentation",
-        "description": "Use technical tools for continuous monitoring of IT security compliance (e.g. SIEM, vulnerability scanners, configuration management) in line with Section 39(1) BSIG. This eases audits and reduces risks.",
+        "description": "Use technical tools for continuous monitoring of IT security (e.g. SIEM, vulnerability scanners, configuration management). Attack detection systems are mandatory for operators of critical facilities under Section 31(2) BSIG. This also eases the evidence required under Section 39 BSIG.",
         "firstStep": "Implement a Security Information and Event Management (SIEM) system for central logging and anomaly detection.",
         "title": "Build continuous compliance monitoring"
       },
       "bcm1": {
-        "description": "Identify all business-critical processes and IT systems and assess the impact of outages under Section 30(1) BSIG. This is the foundation for contingency and recovery plans.",
+        "description": "Identify all business-critical processes and IT systems and assess the impact of outages. This is the foundation for contingency and recovery plans (business continuity, Section 30(2) no. 3 BSIG).",
         "firstStep": "Create a list of all core processes and assess for each: maximum tolerable downtime (MTD) and Recovery Time Objective (RTO).",
         "title": "Carry out a business impact analysis for critical services"
       },
       "bcm2": {
-        "description": "Develop detailed plans for maintaining or rapidly restoring critical services under Section 30(1) BSIG. This includes technical redundancies, alternate sites and manual emergency procedures.",
+        "description": "Develop detailed plans for maintaining or rapidly restoring critical services (Section 30(2) no. 3 BSIG). Useful elements include, for example, technical redundancies, alternate sites and manual emergency procedures.",
         "firstStep": "Document a step-by-step recovery plan for your most critical IT system, including responsibilities and contacts.",
         "title": "Develop contingency and recovery plans"
       },
       "bcm3": {
         "checklist": "Conduct Business Impact Analysis\nDevelop and document BCM strategy\nTest and update emergency plans",
-        "description": "Test your contingency plans through regular exercises (tabletop exercises, technical tests, full-scale exercises) under Section 30(1) BSIG. Only tested plans work in a real emergency.",
+        "description": "Test your contingency plans through regular exercises (tabletop exercises, technical tests, full-scale exercises). Only tested plans work in a real emergency.",
         "firstStep": "Plan a tabletop exercise with a simulated ransomware attack and involve all relevant stakeholders (IT, management, communications).",
         "title": "Carry out regular BCM exercises and tests"
       },
       "bsi1": {
-        "description": "Register your organisation with the BSI and designate a dedicated contact point. Section 33 BSIG requires an address and current contact details; changes must be notified to the BSI.",
-        "firstStep": "Register your company on the BSI web portal and designate a contact person with name, role and availability (24/7).",
-        "title": "Set up registration and contact point under Section 33 BSIG"
+        "description": "Register as an operator of a critical facility and designate a contact point. For operators of critical facilities, Section 33(2) BSIG refers to registration under Section 8 KRITIS Umbrella Act; changes to the details must be notified without delay, at the latest within two weeks.",
+        "firstStep": "Register via the joint registration facility of BBK and BSI and designate a contact point that can be reached at any time (Section 8(1) no. 7 KRITIS Umbrella Act).",
+        "title": "Set up registration and contact point under Section 33 BSIG and Section 8 KRITIS Umbrella Act"
       },
       "bsi2": {
-        "description": "Regularly verify that the communication channels to the BSI (email, phone, web portal) are working, in line with Section 33 BSIG. In an emergency, disruptions and security incidents must be reportable without delay.",
-        "firstStep": "Carry out a test reporting procedure via the BSI web portal to verify credentials and the process.",
+        "description": "Regularly verify that the contact point given at registration can be reached and that the communication channels to the BSI are working. Significant security incidents must be reported within the deadlines of Section 32 BSIG.",
+        "firstStep": "Test internally whether the contact point can be reached outside business hours and check that the credentials for the reporting procedure are at hand.",
         "title": "Test and document the BSI reporting channels"
       },
       "bsi3": {
         "checklist": "Designate BSI contact point (§ 33 BSIG)\nDocument communication channels to BSI\nDefine reporting obligations and deadlines",
-        "description": "Create a structured communication plan for the exchange of information with the BSI under Section 33 BSIG (registration) and Section 32 BSIG (reporting obligations). This covers incident reporting duties, participation in situation reports and receiving warnings.",
+        "description": "Create a structured communication plan for the exchange with the BSI: registration (Section 33 BSIG, Section 8 KRITIS Umbrella Act), reporting of significant security incidents (Section 32 BSIG) and handling of BSI warnings.",
         "firstStep": "Subscribe to BSI warnings and CERT-Bund advisories and define internal escalation paths for BSI information.",
         "title": "Develop a communication plan with the BSI"
       },
       "lk1": {
-        "description": "Record all external service providers and suppliers necessary for operating your critical infrastructure (Section 30(1) BSIG). This includes IT service providers, cloud providers, maintenance firms and hardware suppliers.",
+        "description": "Record all external service providers and suppliers necessary for operating your critical infrastructure (supply chain security, Section 30(2) no. 4 BSIG). These include, for example, IT service providers, cloud providers, maintenance firms and hardware suppliers.",
         "firstStep": "Create a spreadsheet of all IT service providers and assess their criticality for your KRITIS service.",
         "title": "Inventory critical suppliers and service providers"
       },
       "lk2": {
-        "description": "Ensure that all contracts with critical suppliers contain security requirements, audit rights and reporting duties for security incidents (Section 30(1) BSIG).",
+        "description": "Include security requirements, audit rights and reporting duties for security incidents in all contracts with critical suppliers (supply chain security, Section 30(2) no. 4 BSIG).",
         "firstStep": "Develop a contract clause template with IT security requirements (e.g. ISO 27001 certification, patch management SLA).",
         "title": "Include security requirements in supplier contracts"
       },
       "lk3": {
         "checklist": "Define supplier assessment criteria\nInclude security requirements in contracts\nRegular review of suppliers",
-        "description": "Regularly assess the IT security of your critical suppliers through audits, questionnaires or certificate checks under Section 30(1) BSIG. Supply chain attacks are a growing threat.",
-        "firstStep": "Request current ISO 27001 or TISAX labels from your top 5 suppliers.",
+        "description": "Regularly assess the IT security of your critical suppliers through audits, questionnaires or certificate checks (supply chain security, Section 30(2) no. 4 BSIG). Supply chain attacks are a growing threat.",
+        "firstStep": "Request current ISO 27001 certificates or TISAX labels from your top 5 suppliers.",
         "title": "Carry out regular supplier security assessments"
       },
       "ps1": {
-        "description": "Secure all critical IT and OT rooms (server rooms, control centres, network equipment) with physical access controls such as chip cards, biometric systems or keys under Section 30(1) BSIG.",
+        "description": "Secure all critical IT and OT rooms (server rooms, control centres, network equipment) with physical access controls such as chip cards, biometric systems or keys.",
         "firstStep": "Walk through all technical rooms and check whether access controls are in place and working.",
         "title": "Implement physical access controls for critical infrastructure"
       },
       "ps2": {
-        "description": "Protect critical IT infrastructure against physical threats such as fire, flooding and power failure through appropriate measures (e.g. fire alarm system, UPS, air conditioning) under Section 30(1) BSIG.",
+        "description": "Protect critical IT infrastructure against physical threats such as fire, flooding and power failure through appropriate measures (e.g. fire alarm system, UPS, air conditioning).",
         "firstStep": "Check whether your data centre has an uninterruptible power supply (UPS) and an emergency generator.",
         "title": "Environmental security against fire, water and power failure"
       },
       "ps3": {
         "checklist": "Implement access controls for server rooms\nVideo surveillance for critical areas\nVisitor registration and escort policy",
-        "description": "Develop a holistic physical security concept under Section 30(1) BSIG covering perimeter protection, access controls, video surveillance, visitor management and alerting.",
+        "description": "Develop a holistic physical security concept covering perimeter protection, access controls, video surveillance, visitor management and alerting.",
         "firstStep": "Commission a security consultancy or use BSI standards (e.g. IT-Grundschutz module INF.1 or the data centre module).",
         "title": "Create a comprehensive physical security concept"
       },
       "rm1": {
-        "description": "Implement a systematic method for identifying and assessing IT risks to your critical services under Section 30(1) BSIG. The analysis must be updated regularly.",
+        "description": "Implement a systematic method for identifying and assessing IT risks to your critical services. Policies on risk analysis are among the measures under Section 30(2) no. 1 BSIG. The analysis should be updated regularly.",
         "firstStep": "Choose a recognised risk analysis method (e.g. BSI Standard 200-3, ISO 27005) and schedule a kick-off meeting.",
         "title": "Establish an IT risk analysis methodology under Section 30 BSIG"
       },
       "rm2": {
-        "description": "Assess all identified IT risks (likelihood × impact) and derive prioritised risk mitigation measures, as required by Section 30(1) BSIG.",
+        "description": "Assess all identified IT risks (for example likelihood × impact) and derive prioritised risk mitigation measures (Section 30(2) no. 1 BSIG).",
         "firstStep": "Create a risk register with all identified threats, their assessment and the status of countermeasures.",
         "title": "Develop a risk assessment and action plan"
       },
       "rm3": {
         "checklist": "Define risk assessment methodology\nIdentify critical business processes\nPrioritize risks and derive measures",
-        "description": "Establish a process for continuously monitoring and re-assessing IT risks under Section 30(1) BSIG. New threats (e.g. zero-day exploits) or changes in the IT landscape must be captured promptly.",
+        "description": "Establish a process for continuously monitoring and re-assessing IT risks (Section 30(2) no. 1 BSIG). New threats (e.g. zero-day exploits) or changes in the IT landscape should be captured promptly.",
         "firstStep": "Set up a quarterly risk review meeting in which the risk register is updated and new threats are assessed.",
         "title": "Introduce continuous risk monitoring"
       },
       "sh1": {
-        "description": "Harden all critical servers and endpoints by disabling unnecessary services, applying secure configuration and restrictive permissions under Section 30(1) BSIG. This considerably reduces the attack surface.",
-        "firstStep": "Use CIS Benchmarks or BSI SiSyPHuS guidelines to define a baseline hardening configuration for Windows/Linux servers.",
+        "description": "Harden all critical servers and endpoints by disabling unnecessary services, applying secure configuration and restrictive permissions. This considerably reduces the attack surface.",
+        "firstStep": "Use CIS Benchmarks, for example, to define a baseline hardening configuration for Windows/Linux servers.",
         "title": "Server and endpoint hardening according to the state of the art"
       },
       "sh2": {
-        "description": "Segment your network by criticality and protection needs (e.g. OT vs office IT) and enforce restrictive firewall rules (Section 30(1) BSIG). This limits the spread of attacks.",
+        "description": "Segment your network by criticality and protection needs (e.g. OT vs office IT) and enforce restrictive firewall rules. This limits the spread of attacks.",
         "firstStep": "Create a network zone architecture (e.g. DMZ, production network, office network) and document permitted data flows.",
         "title": "Implement network segmentation and firewall rules"
       },
       "sh3": {
         "checklist": "Define baseline hardening guidelines\nIntroduce configuration management\nEstablish patch management process",
-        "description": "Develop standardised hardening guidelines for all system types (servers, clients, network devices, OT components) under Section 30(1) BSIG and enforce them through configuration management.",
+        "description": "Develop standardised hardening guidelines for all system types (servers, clients, network devices, OT components) and enforce them through configuration management.",
         "firstStep": "Use tools such as the Microsoft Security Compliance Toolkit or Ansible/Puppet to roll out hardening configurations automatically.",
         "title": "Develop comprehensive hardening baselines"
       },
       "vm1": {
-        "description": "Develop a comprehensive contingency plan for IT security incidents in critical infrastructure under Section 32 BSIG. The plan must cover detection, assessment, containment, reporting to the BSI and recovery.",
+        "description": "Develop a comprehensive contingency plan for IT security incidents (incident handling, Section 30(2) no. 2 BSIG). The plan should cover detection, assessment, containment, reporting under Section 32 BSIG and recovery.",
         "firstStep": "Carry out a business impact analysis to identify the most critical IT systems and their maximum tolerable downtimes.",
         "title": "Create an IT emergency management plan for KRITIS services"
       },
       "vm2": {
-        "description": "Define clear criteria for assessing and classifying IT security incidents under Section 32 BSIG. This determines whether an incident is significant and must be reported to the BSI.",
+        "description": "Define clear criteria for assessing and classifying IT security incidents. The yardstick for the reporting obligation under Section 32 BSIG is whether there is a significant security incident within the meaning of Section 2 no. 11 BSIG.",
         "firstStep": "Create a table with severity levels (e.g. 1-5) and concrete examples for each level (e.g. 'outage >30 min = level 4').",
         "title": "Implement an incident classification system"
       },
       "vm3": {
         "checklist": "Create IT emergency management plan\nImplement reporting process per §32 BSIG\nConduct regular emergency exercises",
-        "description": "After every relevant IT security incident, hold a structured debrief to identify weaknesses and derive preventive measures (Section 32 BSIG).",
+        "description": "After every relevant IT security incident, hold a structured debrief to identify weaknesses and derive preventive measures.",
         "firstStep": "Create a template for post-incident reviews with questions such as: What happened? Why? What went well? What must be improved?",
         "title": "Establish a lessons-learned process after incidents"
       }
@@ -3832,7 +3832,7 @@
     },
     "recommendations": {
       "da1": {
-        "description": "Maintain a current register of all ICT third-party service providers with detailed information on the services provided, criticality and contractual arrangements under Art. 28 DORA. The register must be available to supervisors at all times.",
+        "description": "Maintain a current register of all ICT third-party service providers with detailed information on the services provided, criticality and contractual arrangements under Art. 28(3) DORA. The register must be made available to the competent authority on request.",
         "firstStep": "Systematically record all existing ICT third-party service providers and classify them by criticality (critical/important/non-critical).",
         "title": "Maintain a register of ICT third-party service providers"
       },
@@ -3843,7 +3843,7 @@
         "title": "Implement contractual clauses for ICT third-party service providers"
       },
       "da3": {
-        "description": "Identify concentration risks from critical ICT third-party service providers and develop exit strategies and alternative scenarios under Art. 29 DORA. Avoid single points of failure.",
+        "description": "Identify concentration risks from ICT third-party service providers (Art. 29 DORA) and develop exit strategies for ICT services supporting critical or important functions (Art. 28(8) DORA). Avoid single points of failure.",
         "firstStep": "Analyse dependencies on individual third-party service providers and identify critical concentration risks (e.g. cloud providers).",
         "title": "Manage concentration risks and exit strategies"
       },
@@ -3859,17 +3859,17 @@
       },
       "gov3": {
         "checklist": "Establish ICT governance structure\nEnsure management responsibility for digital resilience\nEstablish regular reporting to management body",
-        "description": "Implement risk-based, proportionate ICT risk management under Art. 4, 6 DORA. Establish structured internal reporting on ICT risks, incidents and third-party service providers to the management body.",
+        "description": "Implement risk-based, proportionate ICT risk management (Art. 4 DORA). Establish structured internal reporting on ICT risks, incidents and third-party service providers to the management body; under Art. 13(5) DORA, senior ICT staff report to the management body at least once a year.",
         "firstStep": "Define management dashboards with KPIs for ICT risk (e.g. incident numbers, vulnerabilities, third-party risks).",
         "title": "Ensure proportionality and internal reporting"
       },
       "ia1": {
-        "description": "Join industry-specific information-sharing platforms (e.g. FS-ISAC for the financial sector) and share cyber threat intelligence under Art. 45 DORA to benefit from collective knowledge.",
+        "description": "Consider joining industry-specific information-sharing platforms (e.g. FS-ISAC for the financial sector). Art. 45(1) DORA allows financial entities to exchange cyber threat information and intelligence among themselves; the exchange is voluntary.",
         "firstStep": "Identify relevant information-sharing initiatives for the financial sector and apply for membership.",
         "title": "Participate in cyber threat intelligence sharing"
       },
       "ia2": {
-        "description": "Implement clear policies for exchanging cyber threat intelligence using the Traffic Light Protocol (TLP) under Art. 45 DORA. Define release processes and confidentiality levels.",
+        "description": "Set clear policies for exchanging cyber threat information, for example using the Traffic Light Protocol (TLP); DORA does not prescribe a specific protocol. The exchange must take place within trusted communities and be implemented through arrangements that protect the potentially sensitive nature of the information (Art. 45(1)(b) and (c) DORA). Define release processes and confidentiality levels.",
         "firstStep": "Train employees in using the Traffic Light Protocol (TLP) and define internal release processes.",
         "title": "Establish governance for information sharing (TLP)"
       },
@@ -3879,8 +3879,8 @@
         "title": "Fulfil reporting duties towards supervisory authorities"
       },
       "irm1": {
-        "description": "Establish a comprehensive ICT risk management framework under Art. 6 DORA covering all business functions, ICT assets and processes. The framework must be integrated into the overall strategy.",
-        "firstStep": "Appoint an owner for ICT risk management and define the organisational structure under Art. 6 DORA.",
+        "description": "Establish a comprehensive ICT risk management framework under Art. 6 DORA covering all business functions, ICT assets and processes. Under Art. 6(1) DORA the framework is part of the overall risk management system.",
+        "firstStep": "Assign responsibility for managing and overseeing ICT risk to a control function (Art. 6(4) DORA; does not apply to microenterprises).",
         "title": "Establish an ICT risk management framework"
       },
       "irm2": {
@@ -3900,7 +3900,7 @@
         "title": "Set up a digital operational resilience testing programme"
       },
       "rt2": {
-        "description": "Carry out threat-led penetration testing (TLPT) at least every 3 years under Art. 26 DORA. Use external experts and simulate realistic attack scenarios.",
+        "description": "Check whether your company is among the financial entities identified by the competent authority under Art. 26(8) DORA for threat-led penetration testing (TLPT). These entities carry out TLPT at least every three years; internal testers are permitted, but every third test must be carried out by external testers (Art. 26(8), Art. 27 DORA).",
         "firstStep": "Check whether you are among the financial entities subject to TLPT and, if so, plan a TLPT in line with the TIBER-EU framework.",
         "title": "Carry out threat-led penetration testing (TLPT)"
       },
@@ -3916,7 +3916,7 @@
       },
       "vm2": {
         "description": "Implement a process for reporting major ICT incidents to the competent authorities on time under Art. 19 DORA. Observe the statutory reporting deadlines (initial notification, intermediate report, final report).",
-        "firstStep": "Identify the competent supervisory authorities and define internal reporting channels and deadlines (initial notification within 4h).",
+        "firstStep": "Identify the competent supervisory authorities and define internal reporting channels and deadlines (initial notification within four hours of classification as major, at the latest 24 hours after becoming aware; Art. 5 Delegated Regulation (EU) 2025/301).",
         "title": "Set up a reporting process to supervisory authorities"
       },
       "vm3": {
@@ -4966,50 +4966,50 @@
     },
     "recommendations": {
       "dok1": {
-        "description": "Draw up an EU declaration of conformity following the template in Annex V CRA (Art. 28) for each of your products with digital elements. It confirms compliance with all CRA requirements and is a prerequisite for the CE marking.",
-        "firstStep": "Download the template for EU declarations of conformity (BSI or EU Commission) and start filling it in for your main product.",
+        "description": "Draw up an EU declaration of conformity following the model in Annex V CRA (Art. 28) for each of your products with digital elements. It states that the fulfilment of the essential cybersecurity requirements in Annex I has been demonstrated (Art. 28(1) CRA).",
+        "firstStep": "Use the model EU declaration of conformity in Annex V CRA as a template and start filling it in for your main product.",
         "title": "Draw up the EU declaration of conformity"
       },
       "dok2": {
-        "description": "Create the technical documentation in accordance with Annex VII no. 2 CRA. It must contain the product description, security architecture, risk analysis and proof of conformity.",
+        "description": "Create the technical documentation in accordance with Art. 31 and Annex VII CRA. It must contain, among other things, a general description of the product, a description of the design, development and production and of the vulnerability handling processes, and the cybersecurity risk assessment.",
         "firstStep": "Create an outline for the technical documentation based on Annex VII CRA and start with the product description.",
         "title": "Create the technical documentation"
       },
       "dok3": {
         "checklist": "Create technical documentation per Annex VII\nMaintain risk assessment documentation\nCreate user documentation on cybersecurity",
-        "description": "Create understandable user information on cybersecurity and the secure operation of your products. Annex II CRA requires end users to be informed about security risks and protective measures.",
+        "description": "Create understandable user information on cybersecurity and the secure operation of your products. Under Art. 13(18) CRA, products must be accompanied by the information and instructions set out in Annex II; these must be clear, understandable, intelligible and legible and allow for the secure installation, operation and use of the product.",
         "firstStep": "Add a 'security notes' section to your product documentation with concrete recommendations for users.",
         "title": "Create user information on cybersecurity"
       },
       "konf1": {
-        "description": "Determine the conformity assessment procedure applicable to your product (module A, B+C or H). Art. 32 CRA in conjunction with Annex VIII distinguishes between self-assessment and third-party assessment depending on criticality.",
+        "description": "Determine the conformity assessment procedure applicable to your product (module A, B+C or H or a European cybersecurity certification scheme). Art. 32 CRA in conjunction with Annex VIII sets out when internal control is sufficient and when another procedure is required; what matters is the classification as an important (Annex III) or critical product (Annex IV).",
         "firstStep": "Check whether your product is listed in Annex III (important) or Annex IV (critical) of the CRA.",
         "title": "Determine the conformity assessment procedure"
       },
       "konf2": {
-        "description": "Prepare the CE marking and EU declaration of conformity in accordance with Art. 30 CRA. Products with digital elements may only be placed on the EU market after a successful conformity assessment.",
-        "firstStep": "Download the CE logo in the correct size and prepare its placement on your product/packaging.",
+        "description": "Prepare the EU declaration of conformity (Art. 28 CRA) and the CE marking (Art. 30 CRA). Under Art. 13(12) CRA the manufacturer draws up the declaration and affixes the CE marking once the conformity assessment procedure has demonstrated that the requirements are met.",
+        "firstStep": "Decide where the CE marking will be affixed: visibly, legibly and indelibly on the product, or alternatively on the packaging and the declaration of conformity; for software, on the declaration of conformity or on the accompanying website (Art. 30(1) CRA).",
         "title": "Prepare CE marking and declaration of conformity"
       },
       "konf3": {
         "checklist": "Determine applicable conformity procedure\nIdentify and apply harmonised standards\nPrepare declaration of conformity and CE marking",
-        "description": "Prepare for the conformity assessment by a notified body if your product is classified as critical (Annex IV) or important class II (Annex III). Art. 32 CRA in conjunction with Annex VIII requires an independent assessment for critical products.",
-        "firstStep": "Research notified bodies for CRA conformity assessment (the list is published by the EU Commission).",
+        "description": "Prepare for conformity assessment under module B+C or module H if your product is an important product of class II (Annex III) or if, for class I, you do not apply harmonised standards, common specifications or certification schemes, or apply them only in part (Art. 32(2) and (3) CRA); where available, a European cybersecurity certification scheme is also an option for class II. Critical products (Annex IV) are governed by Art. 32(4) CRA.",
+        "firstStep": "Research notified bodies for CRA conformity assessment (the EU Commission publishes a list).",
         "title": "Prepare for third-party assessment"
       },
       "sbd1": {
-        "description": "Integrate security requirements from the design phase of your products with digital elements. Art. 13(1) CRA requires cybersecurity to be considered from the outset.",
+        "description": "Integrate security requirements from the design phase of your products with digital elements. Under Art. 13(1) CRA, products must be designed, developed and produced in accordance with the requirements in Annex I Part I; under Art. 13(2) CRA the outcome of the risk assessment must be taken into account from the planning and design phases onwards.",
         "firstStep": "Create a threat model for your most important product with digital elements.",
         "title": "Integrate security requirements into product design"
       },
       "sbd2": {
-        "description": "Ship all products with secure default settings (secure by default). Art. 13(1) in conjunction with Annex I Part I CRA requires that no default passwords are used and only necessary services are enabled.",
+        "description": "Ship all products with secure default settings (secure by default). Annex I Part I point 2 CRA requires, among other things, a secure by default configuration including the possibility to reset the product to its original state (point (b)) and limited attack surfaces (point (j)). Therefore do without default passwords and enable only necessary services.",
         "firstStep": "Check the default configuration of your main product for insecure defaults (default passwords, open ports, unnecessary services).",
         "title": "Set up secure default configurations"
       },
       "sbd3": {
         "checklist": "Integrate security-by-design principles into development\nConduct threat modeling\nDefine secure default configurations",
-        "description": "Introduce a secure development process covering threat modelling, secure coding and security testing. Art. 13(1) in conjunction with Annex I Part I CRA requires the systematic integration of security into all development phases.",
+        "description": "Introduce a secure development process covering threat modelling, secure coding and security testing. Under Art. 13(2) CRA the outcome of the risk assessment must be taken into account during the planning, design, development, production, delivery and maintenance phases.",
         "firstStep": "Define security gates in your development process (e.g. threat model review before design, code review before release).",
         "title": "Establish a secure development lifecycle (SDL)"
       },
@@ -5019,77 +5019,77 @@
         "title": "Create a machine-readable SBOM"
       },
       "sbom2": {
-        "description": "Integrate SBOM generation automatically into your build pipeline. Art. 13(8) in conjunction with Annex I Part II point 1 CRA requires the SBOM to be always current and shipped with every product version.",
+        "description": "Integrate SBOM generation automatically into your build pipeline so that the SBOM is current for every product version. The software bill of materials under Annex I Part II point 1 CRA is part of the technical documentation (Annex VII point 2(b)). If the manufacturer makes it available to users, Annex II point 9 CRA requires information on where it can be accessed.",
         "firstStep": "Add an SBOM generation step to your CI/CD pipeline (e.g. as a post-build step).",
         "title": "Automate SBOM generation in the CI/CD pipeline"
       },
       "sbom3": {
         "checklist": "Establish toolchain for SBOM generation\nContinuously monitor dependencies\nStandardize SBOM format (SPDX/CycloneDX)",
-        "description": "Introduce lifecycle management for SBOMs and add Vulnerability Exploitability eXchange (VEX) statements. Art. 13(8) in conjunction with Annex I Part II point 1 CRA requires continuous maintenance and assessment of the SBOM components.",
+        "description": "Introduce lifecycle management for SBOMs and add Vulnerability Exploitability eXchange (VEX) statements where useful; the CRA does not mention VEX. Art. 13(8) CRA requires vulnerabilities of the product, including its components, to be handled effectively during the support period.",
         "firstStep": "Define a process for regular SBOM updates and vulnerability assessment (at least with every release).",
         "title": "Establish SBOM lifecycle management with VEX"
       },
       "sl1": {
-        "description": "Define a clear security support period for your products. Art. 13(8) CRA requires manufacturers to determine and communicate in advance how long security updates will be provided.",
+        "description": "Define a clear support period for your products. Under Art. 13(8) CRA the manufacturer determines it so that it reflects the expected use time; under Art. 13(19) CRA the end date must be clearly and understandably specified at the time of purchase, including at least the month and the year.",
         "firstStep": "Create a support lifecycle policy defining the minimum support period for each product category.",
         "title": "Define the product security support period"
       },
       "sl2": {
-        "description": "Set up a process to inform customers in good time about the end of security support. Art. 13(8) CRA requires users to be warned early when updates will no longer be provided.",
+        "description": "Set up a process to inform customers in good time about the end of security support. Under Art. 13(19) CRA the manufacturer displays, where technically feasible, a notification to users that the end of the support period has been reached.",
         "firstStep": "Define a lead time for end-of-support announcements (e.g. 12 months in advance).",
         "title": "Set up end-of-support communication"
       },
       "sl3": {
         "checklist": "Define security requirements for suppliers\nCheck third-party components for vulnerabilities\nConduct supply chain risk analysis",
-        "description": "Create a comprehensive lifecycle security policy covering all phases from development to end-of-life. Art. 13(8) CRA requires a consistent security concept across the entire product lifecycle.",
+        "description": "Create a comprehensive lifecycle security policy covering all phases from development to end-of-life. The CRA requires the outcome of the risk assessment to be taken into account in all phases from planning to maintenance (Art. 13(2)) and vulnerabilities to be handled effectively during the support period (Art. 13(8)).",
         "firstStep": "Document all lifecycle phases of your products (development, release, maintenance, end-of-life) with security requirements.",
         "title": "Create a lifecycle security policy"
       },
       "swm1": {
-        "description": "Implement a process for coordinated vulnerability disclosure. Art. 13(8) in conjunction with Annex I Part II point 5 CRA obliges manufacturers to provide security researchers with a secure reporting channel.",
+        "description": "Implement a process for coordinated vulnerability disclosure. Annex I Part II CRA requires a policy on coordinated vulnerability disclosure (point 5) and a contact address for reporting discovered vulnerabilities (point 6).",
         "firstStep": "Set up a central email address for vulnerability reports (e.g. security@yourcompany.com).",
         "title": "Set up coordinated vulnerability disclosure"
       },
       "swm2": {
-        "description": "Create a security.txt file per RFC 9116 and publish a security contact point. Art. 13(8) in conjunction with Annex I Part II point 5 CRA requires a publicly documented contact point for vulnerability reports.",
+        "description": "Publish a security contact point, for example via a security.txt file per RFC 9116. The CRA requires a contact address for vulnerability reports (Annex I Part II point 6) and a single point of contact for users (Art. 13(17)); it does not prescribe the security.txt format.",
         "firstStep": "Create a /.well-known/security.txt on your website with contact details and a PGP key.",
         "title": "Publish security.txt and a contact point"
       },
       "swm3": {
         "checklist": "Create SBOM (Software Bill of Materials)\nAutomate vulnerability scanning\nSet up coordinated disclosure process",
-        "description": "Continuously monitor known vulnerabilities in the components you use via CVE/NVD databases. Art. 13(8) in conjunction with Annex I Part II CRA requires manufacturers to stay actively informed about vulnerabilities in their products.",
+        "description": "Continuously monitor known vulnerabilities in the components you use, for example via CVE/NVD databases. Annex I Part II CRA requires manufacturers to identify and document vulnerabilities and components (point 1), to address and remediate vulnerabilities without delay (point 2) and to apply effective and regular tests and reviews of the security of the product (point 3).",
         "firstStep": "Set up an automated CVE feed for your software components (e.g. via the NIST NVD API).",
         "title": "Build vulnerability monitoring with CVE/NVD"
       },
       "um1": {
-        "description": "Implement a reliable mechanism for delivering security updates across the entire product lifecycle. Art. 13(8) CRA requires security updates to be available securely and promptly.",
+        "description": "Implement a reliable mechanism for delivering security updates during the support period. Annex I Part II CRA requires mechanisms to securely distribute updates (point 7) and the dissemination of security updates without delay and, as a rule, free of charge (point 8).",
         "firstStep": "Check whether your product has an automatic or manual update mechanism and document it.",
         "title": "Provide a security update mechanism"
       },
       "um2": {
-        "description": "Separate security updates from feature updates so that critical patches can be rolled out quickly. Art. 13(8) CRA requires security updates to be available independently of feature enhancements.",
+        "description": "Separate security updates from feature updates so that critical patches can be rolled out quickly. Under Annex I Part II point 2 CRA, new security updates must, where technically feasible, be provided separately from functionality updates.",
         "firstStep": "Define a versioning and release strategy with separate security patch versions (e.g. semantic versioning with a patch level for security).",
         "title": "Separate security updates from feature updates"
       },
       "um3": {
         "checklist": "Implement update mechanism for security updates\nPlan and document 5-year support period\nSet up automatic update notifications",
-        "description": "Set a security support period of at least 5 years and communicate it. Art. 13(8) CRA requires an appropriate support duration for security updates from placement on the market.",
+        "description": "Set a support period of at least five years and communicate it. Under Art. 13(8) CRA the support period is at least five years; where the product is expected to be in use for less than five years, it must correspond to the expected use time.",
         "firstStep": "Document the planned security support period for each of your products with digital elements.",
         "title": "Define the support period (at least 5 years)"
       },
       "vm1": {
-        "description": "Set up a process for reporting actively exploited vulnerabilities within 24 hours via the single reporting platform to the CSIRT (BSI) and ENISA. Art. 14(3) CRA additionally requires reporting of severe incidents.",
-        "firstStep": "Register in the ENISA reporting system and define internal escalation paths for vulnerability reports.",
+        "description": "Set up a process for reporting actively exploited vulnerabilities via the single reporting platform simultaneously to the CSIRT designated as coordinator and to ENISA: early warning within 24 hours, vulnerability notification within 72 hours (Art. 14(1) and (2) CRA). Severe incidents are subject to the reporting obligation under Art. 14(3) and (4) CRA.",
+        "firstStep": "Find out how to get access to the single reporting platform under Art. 16 CRA and define internal escalation paths for vulnerability reports.",
         "title": "Set up 24h vulnerability reporting to ENISA"
       },
       "vm2": {
-        "description": "Create standardised templates and processes for internal vulnerability reports. Art. 14(2) CRA requires manufacturers to have clearly defined procedures for assessing and reporting incidents.",
+        "description": "Create standardised templates and processes for internal vulnerability reports so that the deadlines of Art. 14(2) CRA can be met: early warning within 24 hours, vulnerability notification within 72 hours and final report no later than 14 days after a corrective or mitigating measure is available.",
         "firstStep": "Create a vulnerability reporting template with fields for CVE ID, severity, affected products and planned measures.",
         "title": "Establish internal reporting templates and processes"
       },
       "vm3": {
         "checklist": "Set up reporting process for actively exploited vulnerabilities (Art. 14 CRA)\nIntegrate ENISA reporting platform\nImplement 24h initial report and 72h detailed report",
-        "description": "Implement a process for informing your end users about vulnerabilities in your products. Art. 14(3) CRA requires users to be informed promptly and understandably about security risks.",
+        "description": "Implement a process for informing your end users about vulnerabilities in your products. Under Art. 14(8) CRA the manufacturer informs the impacted users about actively exploited vulnerabilities and severe incidents and, where necessary, about measures they can take.",
         "firstStep": "Set up a security newsletter or a security advisory section on your website.",
         "title": "Inform end users about vulnerabilities"
       }
@@ -5561,18 +5561,18 @@
     },
     "recommendations": {
       "app1": {
-        "description": "Harden standard software (Office, browsers, PDF readers) in line with IT-Grundschutz module APP.1.1. Disable macros, enable auto-updates, remove unnecessary features.",
+        "description": "Harden office products in line with IT-Grundschutz module APP.1.1. Disable macros, enable auto-updates, remove unnecessary features.",
         "firstStep": "Create a hardening guideline for Microsoft Office: macros only from trusted sources, Protected View active.",
         "title": "Use standard software securely"
       },
       "app2": {
-        "description": "Secure web browsers in line with IT-Grundschutz module APP.1.2: automate updates, restrict plugins, enable safe browsing, roll out central browser policies.",
+        "description": "Secure web browsers (IT-Grundschutz module APP.1.2). Useful measures include, for example: automate updates, restrict plugins, enable safe browsing, roll out central browser policies.",
         "firstStep": "Disable insecure browser plugins (Flash, Java) on all clients and enable automatic browser updates.",
         "title": "Secure web browsers"
       },
       "app3": {
         "checklist": "Integrate application security into development\nSecure web applications and APIs\nHarden databases and directory services",
-        "description": "Secure your web applications in line with IT-Grundschutz module APP.3.1: input validation, output encoding, secure session management, enforce HTTPS.",
+        "description": "Secure your web applications (IT-Grundschutz module APP.3.1). Useful measures include, for example: input validation, output encoding, secure session management, enforce HTTPS.",
         "firstStep": "Run an automated security scan of your most important web application (e.g. with OWASP ZAP).",
         "title": "Secure web applications"
       },
@@ -5588,12 +5588,12 @@
       },
       "con3": {
         "checklist": "Document concepts and procedures\nIntegrate data protection concept\nCreate and implement cryptographic concept",
-        "description": "Create a concept for securely deleting and destroying data and storage media. IT-Grundschutz module CON.6 requires defined procedures for data disposal.",
+        "description": "Create a concept for securely deleting and destroying data and storage media. IT-Grundschutz module CON.6 requires the deletion and destruction of information to be regulated (CON.6.A1).",
         "firstStep": "Document how decommissioned hard drives, USB sticks and waste paper containing confidential data are currently disposed of.",
         "title": "Create a deletion and destruction concept"
       },
       "der1": {
-        "description": "Establish mechanisms for detecting security incidents in line with IT-Grundschutz module DER.1: log monitoring, anomaly detection, intrusion detection.",
+        "description": "Establish mechanisms for detecting security incidents (IT-Grundschutz module DER.1). Useful measures include, for example: log monitoring, anomaly detection, intrusion detection.",
         "firstStep": "Enable logging on all critical systems (servers, firewalls, domain controllers) and define where logs are collected.",
         "title": "Build security event detection"
       },
@@ -5604,7 +5604,7 @@
       },
       "der3": {
         "checklist": "Build security incident detection\nImplement incident response process\nDevelop forensic capabilities",
-        "description": "Prepare your organisation for forensic investigations in line with IT-Grundschutz module DER.2.2 (IT forensics readiness): evidence preservation, chain of custody, analysis tools.",
+        "description": "Prepare your organisation for forensic investigations (IT-Grundschutz module DER.2.2, IT forensics readiness). Useful measures include, for example: evidence preservation, chain of custody, analysis tools.",
         "firstStep": "Define who is authorised to preserve systems for forensic purposes in an emergency, and procure a forensics USB toolkit.",
         "title": "Build IT forensics capability"
       },
@@ -5614,29 +5614,29 @@
         "title": "Establish an ICS/OT security strategy"
       },
       "ind2": {
-        "description": "Secure programmable logic controllers (PLCs) in line with IT-Grundschutz module IND.2.1: firmware updates, network segmentation, access protection, project file backups.",
+        "description": "Secure programmable logic controllers (PLCs; IT-Grundschutz modules IND.2.1 and IND.2.2). Useful measures include, for example: firmware updates, network segmentation, access protection, project file backups.",
         "firstStep": "Inventory all PLCs with manufacturer, model and firmware version and check for available updates.",
         "title": "Secure PLCs"
       },
       "ind3": {
         "checklist": "Secure industrial control systems (ICS/SCADA)\nSegment and monitor OT networks\nEnsure security of IoT devices",
-        "description": "Secure safety instrumented systems (SIS) in line with IT-Grundschutz module IND.2.7: strict separation of control and safety, redundant design, regular tests.",
+        "description": "Secure safety instrumented systems (SIS) (IT-Grundschutz module IND.2.7). Useful measures include, for example: strict separation of control and safety, redundant design, regular tests.",
         "firstStep": "Check whether your SIS systems are physically and logically separated from the production control system.",
         "title": "Secure safety instrumented systems"
       },
       "inf1": {
-        "description": "Establish physical security measures in line with IT-Grundschutz module INF.1: access control, alarm system, locking concept, visitor management.",
+        "description": "Establish physical security measures (IT-Grundschutz module INF.1). Useful measures include, for example: access control, alarm system, locking concept, visitor management.",
         "firstStep": "Create a locking concept: who has keys/access cards for which areas? Document access authorisations.",
         "title": "Ensure building security"
       },
       "inf2": {
-        "description": "Secure the data centre or server room in line with IT-Grundschutz module INF.2: air conditioning, UPS, fire protection, access control, monitoring.",
+        "description": "Secure the data centre or server room (IT-Grundschutz module INF.2). Useful measures include, for example: air conditioning, UPS, fire protection, access control, monitoring.",
         "firstStep": "Check whether your server room has an uninterruptible power supply (UPS) and run a load test.",
         "title": "Secure the data centre/server room"
       },
       "inf3": {
         "checklist": "Physically secure buildings and rooms\nImplement data center protection\nDocument cabling and infrastructure",
-        "description": "Protect technical rooms (network distribution, patch rooms) in line with IT-Grundschutz module INF.5: locked, air-conditioned, access control, documented cabling.",
+        "description": "Protect technical rooms (network distribution, patch rooms) (IT-Grundschutz module INF.5). Useful measures include, for example: locked, air-conditioned, access control, documented cabling.",
         "firstStep": "Ensure all network distribution points are locked and only authorised persons have access.",
         "title": "Protect technical rooms"
       },
@@ -5646,7 +5646,7 @@
         "title": "Build a policy and ISMS in line with BSI Standard 200-1"
       },
       "isms2": {
-        "description": "Appoint an information security officer (ISB) and anchor the responsibility at management level. BSI Standard 200-1 requires clear responsibilities and escalation paths for information security.",
+        "description": "Appoint an information security officer (ISB) and anchor the responsibility at management level. Under ISMS.1.A4, top management must appoint an ISB, provide adequate resources and allow the ISB to report directly to it when needed.",
         "firstStep": "Formally appoint an information security officer (ISO) and communicate their role to all employees.",
         "title": "Assign information security management responsibility"
       },
@@ -5657,18 +5657,18 @@
         "title": "Carry out a risk analysis in line with BSI Standard 200-3"
       },
       "net1": {
-        "description": "Segment your network in line with IT-Grundschutz module NET.1.1: VLANs for different security zones, a DMZ for external services, access controls between segments.",
+        "description": "Segment your network (IT-Grundschutz module NET.1.1). Useful measures include, for example: VLANs for different security zones, a DMZ for external services, access controls between segments.",
         "firstStep": "Draw your current network architecture and identify which systems belong in different security zones.",
         "title": "Implement network architecture and segmentation"
       },
       "net2": {
-        "description": "Harden network components in line with IT-Grundschutz module NET.3.1: change default passwords, disable unnecessary services, secure management access, enable logging.",
+        "description": "Harden network components (IT-Grundschutz module NET.3.1). Useful measures include, for example: change default passwords, disable unnecessary services, secure management access, enable logging.",
         "firstStep": "Change all default passwords on routers and switches and disable Telnet (use SSH only).",
         "title": "Harden routers and switches"
       },
       "net3": {
         "checklist": "Implement network segmentation\nReview and optimize firewall rules\nSecure VPN and WLAN",
-        "description": "Secure telecommunications systems in line with IT-Grundschutz module NET.4.1: firmware updates, strong authentication, network segmentation for VoIP, encryption.",
+        "description": "Secure telecommunications systems (IT-Grundschutz module NET.4.1). Useful measures include, for example: firmware updates, strong authentication, network segmentation for VoIP, encryption.",
         "firstStep": "Check whether your telephone system is reachable from the internet and restrict access to necessary IP addresses.",
         "title": "Secure telecommunications systems"
       },
@@ -5678,7 +5678,7 @@
         "title": "Establish patch and update management"
       },
       "ops2": {
-        "description": "Implement multi-layer malware protection in line with IT-Grundschutz module OPS.1.1.4: antivirus, application whitelisting, email filtering, behavioural analysis.",
+        "description": "Implement multi-layer malware protection (IT-Grundschutz module OPS.1.1.4). Useful measures include, for example: antivirus, application whitelisting, email filtering, behavioural analysis.",
         "firstStep": "Check whether a current antivirus scanner with automatic updates is active on all clients and servers.",
         "title": "Implement malware protection"
       },
@@ -5689,34 +5689,34 @@
         "title": "Establish archiving"
       },
       "orp1": {
-        "description": "Create binding security policies for all relevant areas (passwords, access, mobile devices etc.). IT-Grundschutz module ORP.1 requires documented and communicated rules.",
+        "description": "Create binding security policies for all relevant areas (passwords, access, mobile devices etc.). IT-Grundschutz module ORP.1 requires binding rules for information security; changes must be made known to all employees (ORP.1.A1).",
         "firstStep": "Create a password policy with a minimum length and rules for changing passwords when compromise is suspected – IT-Grundschutz no longer requires routine changes without cause.",
         "title": "Create security policies and rules"
       },
       "orp2": {
-        "description": "Establish security measures for personnel: commitment declarations, confidentiality agreements, structured onboarding and departure processes. IT-Grundschutz module ORP.2 requires structured personnel security processes.",
+        "description": "Establish security measures for personnel: commitment declarations, confidentiality agreements, structured onboarding and departure processes. IT-Grundschutz module ORP.2 requires, among other things, structured onboarding (ORP.2.A1), a regulated procedure when employees leave (ORP.2.A2) and confidentiality agreements with external personnel (ORP.2.A5).",
         "firstStep": "Create an information security commitment declaration that new employees sign upon joining.",
         "title": "Implement personnel security measures"
       },
       "orp3": {
         "checklist": "Define organizational framework for IS\nRegulations for employees and external service providers\nBuild training and awareness program",
-        "description": "Establish a continuous training and awareness programme for all employees. IT-Grundschutz module ORP.3 requires regular awareness measures on current threats.",
+        "description": "Establish a continuous training and awareness programme for all employees. IT-Grundschutz module ORP.3 requires all employees to be instructed in and made aware of the secure use of IT (ORP.3.A3).",
         "firstStep": "Plan a first security awareness training for all employees (e.g. phishing awareness).",
         "title": "Build a security awareness programme"
       },
       "sys1": {
-        "description": "Harden servers in line with IT-Grundschutz module SYS.1.1: minimal installation, disable unnecessary services, apply hardening benchmarks (CIS), automate updates.",
+        "description": "Harden servers (IT-Grundschutz module SYS.1.1). Useful measures include, for example: minimal installation, disable unnecessary services, apply hardening benchmarks (CIS), automate updates.",
         "firstStep": "Create a checklist of all running services on your most important server and check which are really needed.",
         "title": "Harden servers"
       },
       "sys2": {
-        "description": "Secure client systems in line with IT-Grundschutz module SYS.2.1: full encryption, a secure baseline configuration, automatic patching, remove local admin rights.",
+        "description": "Secure client systems (IT-Grundschutz module SYS.2.1). Useful measures include, for example: full encryption, a secure baseline configuration, automatic patching, remove local admin rights.",
         "firstStep": "Enable BitLocker disk encryption on all Windows laptops or FileVault on macOS.",
         "title": "Secure clients"
       },
       "sys3": {
         "checklist": "Harden servers and clients per Grundschutz\nSecure mobile devices (MDM)\nSecure virtualization and cloud usage",
-        "description": "Implement mobile device management (MDM) in line with IT-Grundschutz module SYS.3.2.2: device encryption, remote wipe, app whitelisting, compliance checks.",
+        "description": "Implement mobile device management (MDM) (IT-Grundschutz module SYS.3.2.2). Useful measures include, for example: device encryption, remote wipe, app whitelisting, compliance checks.",
         "firstStep": "Evaluate MDM solutions (e.g. Microsoft Intune, Jamf, MobileIron) and run a pilot with 10 devices.",
         "title": "Secure mobile devices (MDM)"
       }
@@ -14905,8 +14905,8 @@
     "recommendations": {
       "au1": {
         "title": "Implement modern password policy",
-        "description": "Adopt NIST-compliant password policies: minimum 12 characters, breach check, no forced rotation.",
-        "firstStep": "Review your current password policy against NIST SP 800-63B."
+        "description": "Align your password policies with OWASP ASVS V6.2: at least 8 characters, 15 recommended (V6.2.1), check against breached passwords (V6.2.12), no forced periodic rotation (V6.2.10).",
+        "firstStep": "Review your current password policy against ASVS 5.0.0, section V6.2."
       },
       "au2": {
         "title": "Enable MFA across the board",

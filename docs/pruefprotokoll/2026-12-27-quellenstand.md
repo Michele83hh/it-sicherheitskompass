@@ -128,3 +128,39 @@ Die Frage selbst nennt die 3-2-1-Regel nicht mehr; sie stand noch in der Empfehl
 Die 144 Stufentexte beschreiben Umsetzungsstände, die das Tool festlegt. Durchgesehen sind die 35 Stufentexte, die TISAX, den VDA ISA, OEMs oder Assessments nennen. Keiner schreibt dem Katalog eine Anforderung zu; geändert ist nichts.
 
 **Nicht geprüft:** die übrigen 109 Stufentexte; die Abstufung selbst (was Stufe 1, 2 oder 3 ist) stammt nicht aus dem Katalog. Die Texte „firstStep“ der Empfehlungen enthalten Zahlen des Tools (zum Beispiel „mindestens monatlich“, „quartalsweise“), die als Empfehlung stehen. Die Empfehlungsanzeige auf der Ergebnisseite ist im Browser nicht angesehen.
+
+## Nachtrag 3: Empfehlungstexte der übrigen neun Regelwerke gegen die Quellen gelegt
+
+Geprüft am 27.12.2026: alle 198 Empfehlungen von NIS2, KRITIS, DSGVO, DORA, CRA, NIST CSF, OWASP ASVS, BSI IT-Grundschutz und C5 (Titel, Text, erster Schritt, angezeigte Fundstelle und BSI-Bezug). Maßstab wie bei TISAX: „muss“, „verlangt“, „fordert“, „gemäß“ bleibt nur stehen, wo die Fundstelle es trägt; sonst steht die Aussage als Empfehlung („sollte“, „zum Beispiel“) oder ist gestrichen.
+
+Geändert sind 101 Empfehlungen im Text (de und en) und 93 Fundstellenfelder. Wortlaut vorher/jetzt je Stelle: `2026-12-27-empfehlungen-wortlaut-1.md` (NIS2, KRITIS, DSGVO) und `2026-12-27-empfehlungen-wortlaut-2.md` (DORA, CRA, NIST CSF, OWASP ASVS, IT-Grundschutz, C5).
+
+| Regelwerk | Texte geändert | Fundstellen geändert | Quelle (abgerufen 27.12.2026) |
+|---|---|---|---|
+| NIS2 | 4 von 30 | 8 | BSIG §§ 30, 32, 38 (gesetze-im-internet.de), RL (EU) 2022/2555 |
+| KRITIS | 24 von 24 | 24 | BSIG §§ 2, 30–33, 39; KRITIS-Dachgesetz § 8 |
+| DSGVO | 18 von 30 | 14 | VO (EU) 2016/679, BDSG |
+| DORA | 8 von 18 | 11 | VO (EU) 2022/2554, DelVO (EU) 2025/301 |
+| CRA | 23 von 24 | 23 | VO (EU) 2024/2847 |
+| NIST CSF 2.0 | 0 von 12 | 6 | NIST CSWP 29 |
+| OWASP ASVS | 1 von 12 | 1 | ASVS 5.0.0 (CSV des Projekts) |
+| IT-Grundschutz | 22 von 30 | 6 | Kompendium Edition 2023, BSI-Standards 200-1, 200-3 |
+| C5 | 1 von 18 | 0 | C5:2026, Auswertungsleitfaden |
+
+### Die wichtigsten Befunde
+
+- **NIS2 `ih3`:** Es standen „drei gesetzliche Meldestufen“ mit „Abschlussbericht (1 Monat)“. § 32 Abs. 1 BSIG nennt frühe Erstmeldung (24 Stunden), Meldung (72 Stunden), Zwischenmeldung auf Ersuchen des Bundesamtes und Abschlussmeldung spätestens einen Monat nach der Meldung. `ih2`: Die E-Mail-Adresse einer Meldestelle war nicht belegt und ist gestrichen. `ch3`, `ea3`: § 38 BSIG verlangt Umsetzen und Überwachen (Abs. 1) und Schulungen (Abs. 3), nicht „genehmigen“.
+- **KRITIS:** Für Betreiber kritischer Anlagen verweist § 33 Abs. 2 BSIG auf die Registrierung nach § 8 KRITIS-Dachgesetz; `bsi1`–`bsi3` nennen das jetzt. Unbelegt und gestrichen: „Test-Meldevorgang über das BSI-Webportal“, „Teilnahme an Lagebildern“, „anerkannte Prüfstellen (BSI-Portal)“, „BSI-Kritisverordnungen“, „BSI SiSyPHuS-Richtlinien“ für Linux-Server. Wo Einzelmaßnahmen „gemäß § 30 Abs. 1“ zugeschrieben waren, steht jetzt die passende Nummer des § 30 Abs. 2 oder keine Zuschreibung. § 32 ist die Meldepflicht, nicht die Vorfallbewältigung. `au3`: Angriffserkennung ist Pflicht nach § 31 Abs. 2, nicht nach § 39.
+- **DSGVO:** Sieben Fundstellen nannten §§ aus Teil 3 des BDSG (§§ 62, 64, 65, 67, 70, 71, 78–80). Teil 3 gilt nach § 45 BDSG nur für Behörden der Strafverfolgung und Gefahrenabwehr; die Angaben sind gestrichen. Im Text berichtigt unter anderem: Frist „unverzüglich und möglichst binnen 72 Stunden“ (`dv1`), Schwelle des § 38 Abs. 1 BDSG (`dsb1`), Angemessenheitsbeschluss ist Art. 45 und keine Garantie nach Art. 46 (`dt2`), Verschlüsselung lässt nur die Benachrichtigung der Betroffenen entfallen, nicht die Meldung (`tom2`), Art. 30 Abs. 4 regelt die Vorlage an die Behörde, nicht die Aktualisierung (`vv3`). Gestrichen: „in Deutschland nicht veröffentlicht“ (`dsfa2`).
+- **DORA:** Erstmeldung „binnen 4h“ ist jetzt mit beiden Fristen der DelVO (EU) 2025/301 angegeben. TLPT trifft nur die von der Behörde ermittelten Unternehmen (Art. 26 Abs. 8). TLP steht nicht in DORA. Der Informationsaustausch nach Art. 45 ist freiwillig. Falsche Fundstellen: Art. 23, Art. 24 Abs. 6, Art. 45 Abs. 3–4 (den Absatz 4 gibt es nicht), Art. 29 für Ausstiegsstrategien (richtig Art. 28 Abs. 8).
+- **CRA:** Die Fundstellenfelder folgten der Nummerierung des Entwurfs (Art. 10, 11, 24–28) und sind auf die verkündete Fassung umgestellt (Art. 13, 14, 28, 30–32). Im Text berichtigt unter anderem: Der CRA schreibt weder „keine Standardpasswörter“ noch security.txt noch VEX vor; die SBOM gehört zur technischen Dokumentation und muss nicht mitgeliefert werden; Fristen des Art. 14 Abs. 2; Unterstützungszeitraum mindestens fünf Jahre (Art. 13 Abs. 8). Unbelegt und gestrichen: „Vorlage … (BSI oder EU-Kommission)“, „Registrieren Sie sich im ENISA-Meldesystem“, „CSIRT (BSI)“, „CE-Logo herunterladen“.
+- **NIST CSF:** Alle zitierten Unterkategorien gibt es. Bei fünf Empfehlungen passten sie nicht zum Text (zum Beispiel PR.DS-01 bei Awareness, DE.CM-02 bei System-Monitoring) und sind ersetzt.
+- **OWASP ASVS `au1`:** „NIST-konform, Mindestlänge 12 Zeichen“ war nicht belegt. ASVS V6.2.1 verlangt 8 Zeichen und empfiehlt 15.
+- **IT-Grundschutz:** Alle zitierten Bausteine gibt es. APP.1.1.A1 ist entfallen (jetzt A2). SPS stehen in IND.2.2, nicht in IND.2.1. Bei 16 Empfehlungen war eine Maßnahmenliste dem Baustein zugeschrieben („nach Baustein X: …“); eine Stichwortsuche im Bausteintext fand mehrere Punkte nicht, die Listen stehen jetzt als Beispiele. Fünf Sätze „Der Baustein fordert …“ geben jetzt den Wortlaut der Basis-Anforderung wieder.
+- **C5:** Alle 33 zitierten Kriterien gibt es in C5:2026 und passen dem Titel nach. Die Texte schreiben dem Katalog nichts zu. Geändert ist nur `dev2` (de): „Wirtschaftsprüfer“ war nicht belegt, jetzt „unabhängiger Prüfer“.
+
+### Checks
+
+`npx tsc --noEmit -p .` ohne Ausgabe, `npx vitest run` 134 bestanden. Im Browser nach Neustart des Dev-Servers: KRITIS-Ergebnisseite deutsch und englisch mit Testantworten geladen, neue Texte sichtbar, alte nicht, kein `MISSING_MESSAGE`.
+
+**Nicht geprüft:** die nicht angezeigten Felder `rtaReference`, `dsbReference`, `standardReference`, `owaspReference`; die Aussagen zu Standardvertragsklauseln und Einzelfallprüfung (`dt2`, `dt3`) gegen EDSA-Empfehlungen 01/2020 und Beschluss (EU) 2021/914; BSI-Standard 200-4 und TR-02102 inhaltlich (nur ihre Existenz); die Grundschutz-Beispiellisten Punkt für Punkt; die C5-Kriterien im Volltext (nur ID und Titel); Zahlen des Tools in „Erster Schritt“ (zum Beispiel „halbjährlich“, „Top 5“); Ergebnisseiten der anderen acht Regelwerke im Browser. Die Empfehlungen zu ISO 27001, ISO 22301, PCI DSS, CIS und SOC 2 bleiben ungeprüft, weil die Normtexte fehlen.

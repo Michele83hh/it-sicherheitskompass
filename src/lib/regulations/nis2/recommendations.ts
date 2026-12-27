@@ -127,7 +127,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     descriptionKey: 'recommendations.sc1.description',
     firstStepKey: 'recommendations.sc1.firstStep',
     legalReference: 'Art. 21 Abs. 2 lit. d NIS2-RL, §30 Abs. 2 Nr. 4 BSIG',
-    bsiReference: 'ORP.1',
+    bsiReference: 'OPS.2.3',
   },
   {
     id: 'rec-sc-2',
@@ -138,7 +138,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     descriptionKey: 'recommendations.sc2.description',
     firstStepKey: 'recommendations.sc2.firstStep',
     legalReference: 'Art. 21 Abs. 2 lit. d NIS2-RL, §30 Abs. 2 Nr. 4 BSIG',
-    bsiReference: 'ORP.1, OPS.1.1.3',
+    bsiReference: 'OPS.2.3',
   },
   {
     id: 'rec-sc-3',
@@ -149,7 +149,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     descriptionKey: 'recommendations.sc3.description',
     firstStepKey: 'recommendations.sc3.firstStep',
     legalReference: 'Art. 21 Abs. 2 lit. d NIS2-RL, §30 Abs. 2 Nr. 4 BSIG',
-    bsiReference: 'ORP.1, OPS.1.1.3',
+    bsiReference: 'OPS.2.3',
     checklistKey: 'recommendations.sc3.checklist',
   },
   // Category 5: Erwerb/Entwicklung
@@ -253,7 +253,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     titleKey: 'recommendations.ch3.title',
     descriptionKey: 'recommendations.ch3.description',
     firstStepKey: 'recommendations.ch3.firstStep',
-    legalReference: 'Art. 21 Abs. 2 lit. g NIS2-RL, §30 Abs. 2 Nr. 7 BSIG, §38 BSIG',
+    legalReference: 'Art. 20, Art. 21 Abs. 2 lit. g NIS2-RL, §30 Abs. 2 Nr. 7 BSIG, §38 BSIG',
     bsiReference: 'ORP.3, ISMS.1',
     checklistKey: 'recommendations.ch3.checklist',
   },
@@ -267,7 +267,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     descriptionKey: 'recommendations.cr1.description',
     firstStepKey: 'recommendations.cr1.firstStep',
     legalReference: 'Art. 21 Abs. 2 lit. h NIS2-RL, §30 Abs. 2 Nr. 8 BSIG',
-    bsiReference: 'CON.1, NET.4.1',
+    bsiReference: 'CON.1',
   },
   {
     id: 'rec-cr-2',
@@ -289,7 +289,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     descriptionKey: 'recommendations.cr3.description',
     firstStepKey: 'recommendations.cr3.firstStep',
     legalReference: 'Art. 21 Abs. 2 lit. h NIS2-RL, §30 Abs. 2 Nr. 8 BSIG',
-    bsiReference: 'CON.1, NET.4.1',
+    bsiReference: 'CON.1',
     checklistKey: 'recommendations.cr3.checklist',
   },
   // Category 9: Zugriffskontrolle
@@ -337,7 +337,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     descriptionKey: 'recommendations.mc1.description',
     firstStepKey: 'recommendations.mc1.firstStep',
     legalReference: 'Art. 21 Abs. 2 lit. j NIS2-RL, §30 Abs. 2 Nr. 10 BSIG',
-    bsiReference: 'ORP.4, NET.4.1',
+    bsiReference: 'ORP.4',
   },
   {
     id: 'rec-mc-2',
@@ -359,7 +359,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     descriptionKey: 'recommendations.mc3.description',
     firstStepKey: 'recommendations.mc3.firstStep',
     legalReference: 'Art. 21 Abs. 2 lit. j NIS2-RL, §30 Abs. 2 Nr. 10 BSIG',
-    bsiReference: 'NET.4.1, NET.4.2',
+    bsiReference: 'NET.3.3',
     checklistKey: 'recommendations.mc3.checklist',
   },
 ];

@@ -22,7 +22,7 @@ export const RECOMMENDATIONS: DoraRecommendation[] = [
     titleKey: 'dora.recommendations.irm1.title',
     descriptionKey: 'dora.recommendations.irm1.description',
     firstStepKey: 'dora.recommendations.irm1.firstStep',
-    legalReference: 'Art. 6 Abs. 1-8 DORA',
+    legalReference: 'Art. 6 Abs. 1, 4 DORA',
     rtaReference: 'RTS Art. 15 DORA (IKT-Risikomanagementrahmen)',
   },
   {
@@ -71,7 +71,7 @@ export const RECOMMENDATIONS: DoraRecommendation[] = [
     titleKey: 'dora.recommendations.vm2.title',
     descriptionKey: 'dora.recommendations.vm2.description',
     firstStepKey: 'dora.recommendations.vm2.firstStep',
-    legalReference: 'Art. 19 Abs. 1-4 DORA',
+    legalReference: 'Art. 19 Abs. 1-4 DORA, Art. 5 DelVO (EU) 2025/301',
     rtaReference: 'ITS Art. 20 DORA (Standardmeldeformulare)',
   },
   {
@@ -82,7 +82,7 @@ export const RECOMMENDATIONS: DoraRecommendation[] = [
     titleKey: 'dora.recommendations.vm3.title',
     descriptionKey: 'dora.recommendations.vm3.description',
     firstStepKey: 'dora.recommendations.vm3.firstStep',
-    legalReference: 'Art. 17 Abs. 3, Art. 23 DORA',
+    legalReference: 'Art. 13, Art. 17 DORA',
     rtaReference: 'Art. 23 DORA (Lessons Learned und Cyberbedrohungen)',
     checklistKey: 'dora.recommendations.vm3.checklist',
   },
@@ -109,7 +109,7 @@ export const RECOMMENDATIONS: DoraRecommendation[] = [
     titleKey: 'dora.recommendations.rt2.title',
     descriptionKey: 'dora.recommendations.rt2.description',
     firstStepKey: 'dora.recommendations.rt2.firstStep',
-    legalReference: 'Art. 26 Abs. 1-8 DORA',
+    legalReference: 'Art. 26, Art. 27 DORA',
     rtaReference: 'RTS Art. 26 DORA (TLPT-Anforderungen und -Durchfuehrung)',
   },
   {
@@ -120,7 +120,7 @@ export const RECOMMENDATIONS: DoraRecommendation[] = [
     titleKey: 'dora.recommendations.rt3.title',
     descriptionKey: 'dora.recommendations.rt3.description',
     firstStepKey: 'dora.recommendations.rt3.firstStep',
-    legalReference: 'Art. 24 Abs. 6 DORA',
+    legalReference: 'Art. 24 Abs. 5 DORA',
     rtaReference: 'Art. 24 DORA (Nachverfolgung von Testergebnissen)',
   },
 
@@ -135,7 +135,7 @@ export const RECOMMENDATIONS: DoraRecommendation[] = [
     titleKey: 'dora.recommendations.da1.title',
     descriptionKey: 'dora.recommendations.da1.description',
     firstStepKey: 'dora.recommendations.da1.firstStep',
-    legalReference: 'Art. 28 Abs. 1-3 DORA',
+    legalReference: 'Art. 28 Abs. 3 DORA',
     rtaReference: 'RTS Art. 28 Abs. 9 DORA (Informationsregister)',
   },
   {
@@ -158,7 +158,7 @@ export const RECOMMENDATIONS: DoraRecommendation[] = [
     titleKey: 'dora.recommendations.da3.title',
     descriptionKey: 'dora.recommendations.da3.description',
     firstStepKey: 'dora.recommendations.da3.firstStep',
-    legalReference: 'Art. 29 Abs. 1-2 DORA',
+    legalReference: 'Art. 28 Abs. 8, Art. 29 DORA',
     rtaReference: 'Art. 29 DORA (Konzentrationsrisiko und Ausstiegsstrategien)',
   },
 
@@ -173,7 +173,7 @@ export const RECOMMENDATIONS: DoraRecommendation[] = [
     titleKey: 'dora.recommendations.ia1.title',
     descriptionKey: 'dora.recommendations.ia1.description',
     firstStepKey: 'dora.recommendations.ia1.firstStep',
-    legalReference: 'Art. 45 Abs. 1-2 DORA',
+    legalReference: 'Art. 45 Abs. 1 DORA',
     rtaReference: 'Leitlinien Art. 45 DORA (Teilnahme am Informationsaustausch)',
   },
   {
@@ -184,7 +184,7 @@ export const RECOMMENDATIONS: DoraRecommendation[] = [
     titleKey: 'dora.recommendations.ia2.title',
     descriptionKey: 'dora.recommendations.ia2.description',
     firstStepKey: 'dora.recommendations.ia2.firstStep',
-    legalReference: 'Art. 45 Abs. 3-4 DORA',
+    legalReference: 'Art. 45 Abs. 1 lit. b, c, Abs. 2 DORA',
     rtaReference: 'Leitlinien Art. 45 DORA (Vertraulichkeit und TLP)',
   },
   {
@@ -195,7 +195,7 @@ export const RECOMMENDATIONS: DoraRecommendation[] = [
     titleKey: 'dora.recommendations.ia3.title',
     descriptionKey: 'dora.recommendations.ia3.description',
     firstStepKey: 'dora.recommendations.ia3.firstStep',
-    legalReference: 'Art. 45 Abs. 2 DORA',
+    legalReference: 'Art. 45 Abs. 3 DORA',
     rtaReference: 'Leitlinien Art. 45 DORA (Meldung an Aufsichtsbehoerden)',
   },
 
@@ -232,7 +232,7 @@ export const RECOMMENDATIONS: DoraRecommendation[] = [
     titleKey: 'dora.recommendations.gov3.title',
     descriptionKey: 'dora.recommendations.gov3.description',
     firstStepKey: 'dora.recommendations.gov3.firstStep',
-    legalReference: 'Art. 4 Abs. 1-2, Art. 6 Abs. 5 DORA',
+    legalReference: 'Art. 4, Art. 13 Abs. 5 DORA',
     rtaReference: 'Art. 4/6 DORA (Proportionalitaet und interne Berichterstattung)',
     checklistKey: 'dora.recommendations.gov3.checklist',
   },

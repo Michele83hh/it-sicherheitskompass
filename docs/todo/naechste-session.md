@@ -75,7 +75,9 @@ Einzelheiten in `docs/pruefprotokoll/2026-11-14-wortlautpruefung.md`.
 - [x] VDA ISA: am 14.11. auf 2027.1 umgestellt (Grundlage für ab 1.1.2027 beauftragte Assessments; 30 von 36 verwendeten Controls unverändert).
 - [ ] Selbst gegenlesen: die drei neu zugeordneten Prototypenschutz-Fragen im Nachtrag des Protokolls.
 - [ ] Nicht geprüft, weil kein Normtext vorlag: ISO 27001, ISO 22301, PCI DSS, CIS Controls, SOC 2 (120 Fragen). Mit den Normtexten nachholen.
-- [ ] Empfehlungen (`recommendations.ts` aller Regelwerke) sind nicht am Wortlaut geprüft. Bei OWASP ASVS und C5 sind die Kennungen der Empfehlungen am 14.11. mit umgestellt, die Texte nicht geprüft. Die 24 TISAX-Empfehlungen sind am 14.11. auf Controls des VDA ISA 2027.1 umgestellt, die Texte nicht geprüft.
+- [x] Empfehlungen von NIS2, KRITIS, DSGVO, DORA, CRA, NIST CSF, OWASP ASVS, IT-Grundschutz und C5 am 27.12.2026 gegen die Quellen gelegt: 101 Texte und 93 Fundstellenfelder geändert (Nachtrag 3 im Protokoll vom 27.12.2026, Wortlaut in `2026-12-27-empfehlungen-wortlaut-1.md` und `-2.md`).
+- [ ] Selbst gegenlesen: Nachtrag 3 und die beiden Wortlautdateien.
+- [ ] Nicht geprüft bei den Empfehlungen: ISO 27001, ISO 22301, PCI DSS, CIS, SOC 2 (Normtexte fehlen); `dt2`/`dt3` gegen EDSA 01/2020 und Beschluss (EU) 2021/914; Grundschutz-Beispiellisten Punkt für Punkt; C5-Kriterien im Volltext; Ergebnisseiten außer KRITIS im Browser.
 - [x] TISAX-Hilfetexte: Erfahrungsaussagen ohne Quelle am 27.12.2026 durch Wortlaut aus VDA ISA 2027.1 und Teilnehmerhandbuch 2.8 ersetzt oder gestrichen (18 Fragen).
 - [ ] Selbst gegenlesen: die Tabelle dazu im Protokoll vom 27.12.2026.
 - [x] TISAX am 27.12.2026 ganz gegen den VDA ISA 2027.1 gelegt: alle 36 Hilfetexte, alle 24 Empfehlungen, 35 Stufentexte mit Normbezug (Nachtrag 2 im Protokoll vom 27.12.2026).

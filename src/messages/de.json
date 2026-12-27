@@ -1218,7 +1218,7 @@
     "ih2": {
       "title": "Notfallkontakte zusammenstellen",
       "description": "Erstellen Sie eine aktuelle Kontaktliste mit internen Ansprechpartnern, externen IT-Dienstleistern und BSI-Meldewegen.",
-      "firstStep": "Sammeln Sie die Kontaktdaten Ihres IT-Dienstleisters und informieren Sie sich über die BSI-Meldepflicht (meldestelle@bsi.bund.de)."
+      "firstStep": "Sammeln Sie die Kontaktdaten Ihres IT-Dienstleisters und informieren Sie sich über die Meldepflicht nach §32 BSIG und die gemeinsame Meldestelle von BSI und BBK."
     },
     "bc1": {
       "title": "Backup-Strategie einführen",
@@ -1315,8 +1315,8 @@
     },
     "ih3": {
       "title": "NIS2-konformen Meldeprozess nach §32 BSIG etablieren",
-      "description": "Etablieren Sie einen dokumentierten Meldeprozess für erhebliche Sicherheitsvorfälle mit den drei gesetzlichen Meldestufen: Erstmeldung (24h), Folgemeldung (72h) und Abschlussbericht (1 Monat).",
-      "firstStep": "Erstellen Sie ein Meldepflicht-Flowchart: Vorfall erkannt → Erheblich? → 24h-Erstmeldung an BSI → 72h-Update → Abschlussbericht innerhalb eines Monats.",
+      "description": "Etablieren Sie einen dokumentierten Meldeprozess für erhebliche Sicherheitsvorfälle nach §32 Abs. 1 BSIG: frühe Erstmeldung (innerhalb von 24 Stunden nach Kenntnis), Meldung (innerhalb von 72 Stunden nach Kenntnis), Zwischenmeldung auf Ersuchen des BSI und Abschlussmeldung (spätestens einen Monat nach der Meldung).",
+      "firstStep": "Erstellen Sie ein Meldepflicht-Flowchart: Vorfall erkannt → Erheblich? → frühe Erstmeldung binnen 24 Stunden → Meldung binnen 72 Stunden → Abschlussmeldung spätestens einen Monat nach der Meldung.",
       "checklist": [
         "Kriterien für 'erheblichen Sicherheitsvorfall' definieren",
         "24h-Erstmeldung-Vorlage erstellen",
@@ -1367,7 +1367,7 @@
     },
     "ea3": {
       "title": "Security-KPIs und Management-Reporting einführen",
-      "description": "Definieren Sie messbare Sicherheitskennzahlen und berichten Sie diese regelmäßig an die Geschäftsleitung. Dies erfüllt gleichzeitig die Geschäftsleitungspflichten nach §38 BSIG.",
+      "description": "Definieren Sie messbare Sicherheitskennzahlen und berichten Sie diese regelmäßig an die Geschäftsleitung. Das unterstützt die Geschäftsleitung dabei, die Umsetzung der Risikomanagementmaßnahmen zu überwachen (§38 Abs. 1 BSIG).",
       "firstStep": "Starten Sie mit 5 Basis-KPIs: Anzahl offene Schwachstellen, Patch-Compliance-Rate, Schulungsquote, Backup-Erfolgsrate, Anzahl Sicherheitsvorfälle/Monat.",
       "checklist": [
         "KPI-Set definieren (5-10 Kennzahlen)",
@@ -1380,8 +1380,8 @@
     },
     "ch3": {
       "title": "Geschäftsleitungs-Schulungsprogramm nach §38 BSIG einrichten",
-      "description": "Richten Sie ein regelmäßiges Schulungsprogramm für die Geschäftsleitung ein. Nach §38 BSIG sind Geschäftsleiter persönlich verpflichtet, Risikomanagementmaßnahmen zu genehmigen und deren Umsetzung zu überwachen.",
-      "firstStep": "Organisieren Sie ein erstes NIS2-Briefing für die Geschäftsleitung: Betroffenheit, persönliche Haftung (§38 BSIG), Bußgeldrisiko und nächste Schritte.",
+      "description": "Richten Sie ein regelmäßiges Schulungsprogramm für die Geschäftsleitung ein. Nach §38 Abs. 1 BSIG müssen Geschäftsleitungen die Risikomanagementmaßnahmen umsetzen und ihre Umsetzung überwachen; nach §38 Abs. 3 BSIG müssen sie regelmäßig an Schulungen teilnehmen.",
+      "firstStep": "Organisieren Sie ein erstes NIS2-Briefing für die Geschäftsleitung: Betroffenheit, Pflichten und Haftung der Geschäftsleitung (§38 BSIG), Bußgeldrisiko und nächste Schritte.",
       "checklist": [
         "NIS2-Überblick-Briefing für Geschäftsleitung durchführen",
         "Persönliche Haftungsrisiken nach §38 BSIG erläutern",
@@ -2595,23 +2595,23 @@
       },
       "av2": {
         "title": "Due Diligence bei Auftragsverarbeitern durchführen",
-        "description": "Prüfen Sie vor der Beauftragung, ob der Auftragsverarbeiter hinreichende Garantien für Datenschutz und Datensicherheit bietet (Art. 28 Abs. 1 DSGVO). Dies umfasst Zertifizierungen, Sicherheitskonzepte und Audit-Berichte.",
+        "description": "Prüfen Sie vor der Beauftragung, ob der Auftragsverarbeiter hinreichende Garantien für Datenschutz und Datensicherheit bietet (Art. 28 Abs. 1 DSGVO). Hilfreich sind dafür zum Beispiel Zertifizierungen, Sicherheitskonzepte und Audit-Berichte.",
         "firstStep": "Fordern Sie von allen Cloud- und SaaS-Anbietern aktuelle ISO 27001-Zertifikate, SOC 2-Reports oder vergleichbare Nachweise an."
       },
       "av3": {
         "title": "Unterauftragnehmer-Management etablieren",
-        "description": "Stellen Sie sicher, dass Auftragsverarbeiter keine Unterauftragnehmer ohne Ihre Zustimmung einsetzen (Art. 28 Abs. 2 und 4 DSGVO). Sie müssen über Sub-Prozessoren informiert werden und Widerspruchsrecht haben.",
+        "description": "Stellen Sie sicher, dass Auftragsverarbeiter weitere Auftragsverarbeiter nur mit Ihrer vorherigen gesonderten oder allgemeinen schriftlichen Genehmigung einsetzen (Art. 28 Abs. 2 DSGVO). Bei einer allgemeinen Genehmigung muss der Auftragsverarbeiter Sie über beabsichtigte Änderungen informieren, damit Sie Einspruch erheben können.",
         "firstStep": "Fordern Sie von allen Hauptdienstleistern eine aktuelle Liste ihrer Unterauftragnehmer an und lassen Sie sich Änderungen melden.",
         "checklist": "Auftragsverarbeitungsverträge nach Art. 28 DSGVO prüfen und aktualisieren\nUnterauftragnehmer dokumentieren und genehmigen\nTechnische und organisatorische Maßnahmen des Auftragsverarbeiters verifizieren"
       },
       "br1": {
         "title": "Prozess für Betroffenenanfragen etablieren",
-        "description": "Schaffen Sie einen systematischen Prozess zur Bearbeitung von Auskunfts-, Berichtigungs-, Lösch-, Einschränkungs-, Widerspruchs- und Datenübertragbarkeitsanfragen gemäß Art. 15-22 DSGVO. Der Prozess muss Zuständigkeiten, Fristen und Dokumentation regeln.",
+        "description": "Schaffen Sie einen systematischen Prozess zur Bearbeitung von Auskunfts-, Berichtigungs-, Lösch-, Einschränkungs-, Widerspruchs- und Datenübertragbarkeitsanfragen gemäß Art. 15-22 DSGVO. Der Prozess sollte Zuständigkeiten, Fristen und Dokumentation regeln.",
         "firstStep": "Benennen Sie eine zentrale Anlaufstelle für Betroffenenanfragen und definieren Sie den Workflow von Eingang bis Beantwortung."
       },
       "br2": {
         "title": "Ein-Monats-Frist für Betroffenenanfragen einhalten",
-        "description": "Stellen Sie sicher, dass alle Anfragen betroffener Personen innerhalb eines Monats beantwortet werden, wie in Art. 12 Abs. 3 DSGVO vorgeschrieben. Bei komplexen Anfragen kann die Frist um zwei Monate verlängert werden, dies muss jedoch begründet werden.",
+        "description": "Stellen Sie sicher, dass alle Anfragen betroffener Personen unverzüglich, in jedem Fall aber innerhalb eines Monats nach Eingang beantwortet werden (Art. 12 Abs. 3 DSGVO). Die Frist kann um weitere zwei Monate verlängert werden, wenn dies wegen der Komplexität und der Anzahl der Anträge erforderlich ist; die betroffene Person ist darüber innerhalb eines Monats mit Gründen zu unterrichten.",
         "firstStep": "Richten Sie ein Ticketsystem oder E-Mail-Postfach mit automatischer Fristüberwachung für Betroffenenanfragen ein."
       },
       "br3": {
@@ -2621,8 +2621,8 @@
       },
       "dsb1": {
         "title": "Benennungspflicht für Datenschutzbeauftragten prüfen",
-        "description": "Prüfen Sie, ob Ihr Unternehmen verpflichtet ist, einen Datenschutzbeauftragten zu benennen (Art. 37 DSGVO, §38 BDSG). Dies gilt insbesondere bei Kerntätigkeit in systematischer Überwachung, umfangreicher Verarbeitung sensibler Daten oder ab 20 Personen mit Datenzugriff.",
-        "firstStep": "Zählen Sie, wie viele Mitarbeiter ständig mit der Verarbeitung personenbezogener Daten beschäftigt sind (ab 20: Benennungspflicht nach §38 BDSG)."
+        "description": "Prüfen Sie, ob Ihr Unternehmen verpflichtet ist, einen Datenschutzbeauftragten zu benennen (Art. 37 DSGVO, §38 BDSG). Das gilt insbesondere, wenn die Kerntätigkeit in der umfangreichen regelmäßigen und systematischen Überwachung von Personen oder in der umfangreichen Verarbeitung besonderer Kategorien von Daten besteht, sowie nach §38 Abs. 1 BDSG, wenn in der Regel mindestens 20 Personen ständig mit der automatisierten Verarbeitung personenbezogener Daten beschäftigt sind.",
+        "firstStep": "Zählen Sie, wie viele Personen in der Regel ständig mit der automatisierten Verarbeitung personenbezogener Daten beschäftigt sind (ab 20: Benennungspflicht nach §38 Abs. 1 BDSG)."
       },
       "dsb2": {
         "title": "Unabhängigkeit und Ressourcen des DSB sicherstellen",
@@ -2631,17 +2631,17 @@
       },
       "dsb3": {
         "title": "Aufgaben und Berichtswege des DSB definieren",
-        "description": "Legen Sie die konkreten Aufgaben des Datenschutzbeauftragten gemäß Art. 39 DSGVO fest: Unterrichtung, Beratung, Überwachung der Compliance, Zusammenarbeit mit Aufsichtsbehörde und Ansprechpartner für Betroffene. Klären Sie Berichtswege an die Geschäftsleitung.",
+        "description": "Legen Sie die konkreten Aufgaben des Datenschutzbeauftragten gemäß Art. 39 DSGVO fest: Unterrichtung und Beratung, Überwachung der Einhaltung der DSGVO, Beratung zur Datenschutz-Folgenabschätzung, Zusammenarbeit mit der Aufsichtsbehörde und Anlaufstelle für sie. Betroffene Personen können den Datenschutzbeauftragten nach Art. 38 Abs. 4 DSGVO zu Rate ziehen. Klären Sie Berichtswege an die Geschäftsleitung.",
         "firstStep": "Erstellen Sie eine schriftliche Funktionsbeschreibung für den DSB mit Aufgaben, Kompetenzen und Berichtswegen."
       },
       "dsfa1": {
         "title": "Datenschutz-Folgenabschätzung für Hochrisiko-Verarbeitungen durchführen",
-        "description": "Führen Sie für alle Verarbeitungsvorgänge mit hohem Risiko für die Rechte und Freiheiten natürlicher Personen eine Datenschutz-Folgenabschätzung durch. Dies ist nach Art. 35 Abs. 1 und 3 DSGVO verpflichtend bei umfangreicher Verarbeitung sensibler Daten oder systematischem Profiling.",
+        "description": "Führen Sie für alle Verarbeitungsvorgänge mit hohem Risiko für die Rechte und Freiheiten natürlicher Personen eine Datenschutz-Folgenabschätzung durch (Art. 35 Abs. 1 DSGVO). Nach Art. 35 Abs. 3 DSGVO ist sie insbesondere erforderlich bei systematischer und umfassender Bewertung persönlicher Aspekte (einschließlich Profiling), bei umfangreicher Verarbeitung besonderer Kategorien personenbezogener Daten und bei systematischer umfangreicher Überwachung öffentlich zugänglicher Bereiche.",
         "firstStep": "Erstellen Sie eine Liste aller aktuellen Verarbeitungsvorgänge und prüfen Sie diese anhand der DSFA-Kriterien nach Art. 35 Abs. 3 DSGVO."
       },
       "dsfa2": {
         "title": "DSFA-Positiv- und Negativliste der Aufsichtsbehörde prüfen",
-        "description": "Gleichen Sie Ihre Verarbeitungstätigkeiten mit der Liste der Verarbeitungsvorgänge ab, für die nach Art. 35 Abs. 4 DSGVO eine DSFA durchzuführen ist (Muss-Liste der deutschen Aufsichtsbehörden). Eine Liste DSFA-freier Vorgänge nach Art. 35 Abs. 5 ist freiwillig und in Deutschland nicht veröffentlicht.",
+        "description": "Gleichen Sie Ihre Verarbeitungstätigkeiten mit der Liste der Verarbeitungsvorgänge ab, für die nach Art. 35 Abs. 4 DSGVO eine DSFA durchzuführen ist (Muss-Liste der deutschen Aufsichtsbehörden). Eine Liste DSFA-freier Vorgänge nach Art. 35 Abs. 5 DSGVO ist freiwillig.",
         "firstStep": "Rufen Sie die DSFA-Liste Ihrer Landesdatenschutzbehörde auf (z.B. DSK-Positivliste) und gleichen Sie Ihre Verarbeitungen ab."
       },
       "dsfa3": {
@@ -2657,7 +2657,7 @@
       },
       "dt2": {
         "title": "Standardvertragsklauseln oder Angemessenheitsbeschlüsse implementieren",
-        "description": "Sichern Sie Drittlandtransfers durch geeignete Garantien ab: Angemessenheitsbeschluss der EU-Kommission oder Standardvertragsklauseln (SCCs) nach Art. 46 Abs. 2 lit. c DSGVO. Seit Schrems II ist zusätzlich eine Einzelfallprüfung notwendig.",
+        "description": "Sichern Sie Drittlandtransfers ab: durch einen Angemessenheitsbeschluss der EU-Kommission (Art. 45 DSGVO) oder durch geeignete Garantien wie Standardvertragsklauseln (Art. 46 Abs. 2 lit. c DSGVO). Prüfen Sie bei Standardvertragsklauseln zusätzlich im Einzelfall, ob das Schutzniveau im Drittland eingehalten werden kann.",
         "firstStep": "Schließen Sie mit allen Drittland-Dienstleistern die aktuellen EU-Standardvertragsklauseln (2021) ab oder prüfen Sie Angemessenheitsbeschlüsse."
       },
       "dt3": {
@@ -2668,7 +2668,7 @@
       },
       "dv1": {
         "title": "Meldeprozess für Datenschutzverletzungen innerhalb 72h aufsetzen",
-        "description": "Implementieren Sie einen Prozess, der es ermöglicht, Verletzungen des Schutzes personenbezogener Daten binnen 72 Stunden nach Bekanntwerden an die Aufsichtsbehörde zu melden, wie Art. 33 Abs. 1 DSGVO es verlangt. Verspätete Meldungen können Bußgelder zur Folge haben.",
+        "description": "Implementieren Sie einen Prozess, der es ermöglicht, Verletzungen des Schutzes personenbezogener Daten unverzüglich und möglichst binnen 72 Stunden nach Bekanntwerden an die Aufsichtsbehörde zu melden (Art. 33 Abs. 1 DSGVO). Verstöße gegen die Meldepflicht können mit Geldbußen geahndet werden (Art. 83 Abs. 4 lit. a DSGVO).",
         "firstStep": "Erstellen Sie eine Meldevorlage mit allen Pflichtangaben nach Art. 33 Abs. 3 DSGVO und hinterlegen Sie die Kontaktdaten Ihrer Aufsichtsbehörde."
       },
       "dv2": {
@@ -2684,7 +2684,7 @@
       },
       "ew1": {
         "title": "Rechtsgrundlagen aller Verarbeitungen prüfen",
-        "description": "Überprüfen Sie für jede Verarbeitung, ob eine valide Rechtsgrundlage nach Art. 6 Abs. 1 DSGVO vorliegt. Einwilligungen müssen den Anforderungen des Art. 7 DSGVO genügen (freiwillig, informiert, eindeutig, nachweisbar).",
+        "description": "Überprüfen Sie für jede Verarbeitung, ob eine valide Rechtsgrundlage nach Art. 6 Abs. 1 DSGVO vorliegt. Einwilligungen müssen freiwillig, für den bestimmten Fall, in informierter Weise und unmissverständlich abgegeben werden (Art. 4 Nr. 11 DSGVO) und nachweisbar sein (Art. 7 Abs. 1 DSGVO).",
         "firstStep": "Erstellen Sie eine Liste aller Datenverarbeitungen und tragen Sie die jeweilige Rechtsgrundlage ein (Vertrag, Einwilligung, berechtigtes Interesse etc.)."
       },
       "ew2": {
@@ -2705,7 +2705,7 @@
       },
       "pbd2": {
         "title": "Datenschutzfreundliche Voreinstellungen umsetzen",
-        "description": "Konfigurieren Sie alle Systeme standardmäßig so, dass nur die für den jeweiligen Verarbeitungszweck notwendigen Daten verarbeitet werden (Art. 25 Abs. 2 DSGVO). Nutzer dürfen nicht durch vorausgewählte Häkchen zur Preisgabe nicht notwendiger Daten gedrängt werden.",
+        "description": "Konfigurieren Sie alle Systeme standardmäßig so, dass nur die für den jeweiligen Verarbeitungszweck notwendigen Daten verarbeitet werden (Art. 25 Abs. 2 DSGVO). Verzichten Sie auf vorausgewählte Häkchen: Bereits angekreuzte Kästchen sind nach Erwägungsgrund 32 DSGVO keine Einwilligung.",
         "firstStep": "Prüfen Sie alle Formulare und Anmeldemasken: Sind optionale Felder wirklich optional und nicht vorausgefüllt?"
       },
       "pbd3": {
@@ -2715,34 +2715,34 @@
       },
       "tom1": {
         "title": "Technische und organisatorische Maßnahmen dokumentieren",
-        "description": "Erfassen und dokumentieren Sie alle technischen und organisatorischen Maßnahmen zum Schutz personenbezogener Daten gemäß Art. 32 Abs. 1 DSGVO. Dies umfasst Zugriffskontrolle, Verschlüsselung, Pseudonymisierung, Verfügbarkeit und regelmäßige Tests.",
+        "description": "Erfassen und dokumentieren Sie alle technischen und organisatorischen Maßnahmen zum Schutz personenbezogener Daten gemäß Art. 32 Abs. 1 DSGVO. Die Vorschrift nennt unter anderem Pseudonymisierung und Verschlüsselung, Vertraulichkeit, Integrität, Verfügbarkeit und Belastbarkeit der Systeme, rasche Wiederherstellbarkeit sowie ein Verfahren zur regelmäßigen Überprüfung.",
         "firstStep": "Erstellen Sie ein TOM-Verzeichnis mit Kategorien wie Zutrittskontrolle, Datensicherung, Verschlüsselung und weisen Sie jeder Kategorie konkrete Maßnahmen zu."
       },
       "tom2": {
         "title": "Verschlüsselung und Pseudonymisierung einsetzen",
-        "description": "Implementieren Sie Verschlüsselung und Pseudonymisierung als zentrale Schutzmaßnahmen gemäß Art. 32 Abs. 1 lit. a DSGVO. Dies reduziert das Risiko bei Datenpannen und kann Meldepflichten entfallen lassen.",
+        "description": "Implementieren Sie Verschlüsselung und Pseudonymisierung als zentrale Schutzmaßnahmen gemäß Art. 32 Abs. 1 lit. a DSGVO. Das reduziert das Risiko bei Datenpannen; sind die Daten für Unbefugte unzugänglich gemacht (etwa durch Verschlüsselung), kann die Benachrichtigung der betroffenen Personen entfallen (Art. 34 Abs. 3 lit. a DSGVO).",
         "firstStep": "Aktivieren Sie Verschlüsselung für alle mobilen Geräte (Bitlocker, FileVault) und prüfen Sie TLS für alle Datenübertragungen."
       },
       "tom3": {
         "title": "Regelmäßige Wirksamkeitsprüfung der TOMs etablieren",
-        "description": "Führen Sie regelmäßige Tests und Überprüfungen Ihrer technischen und organisatorischen Maßnahmen durch, wie Art. 32 Abs. 1 lit. d DSGVO es verlangt. Dies umfasst Penetrationstests, Backup-Restores und Zugriffsprotokolle.",
+        "description": "Führen Sie regelmäßige Tests und Überprüfungen Ihrer technischen und organisatorischen Maßnahmen durch (Verfahren zur regelmäßigen Überprüfung, Bewertung und Evaluierung nach Art. 32 Abs. 1 lit. d DSGVO). Geeignet sind zum Beispiel Penetrationstests, Backup-Restores und die Auswertung von Zugriffsprotokollen.",
         "firstStep": "Planen Sie einen jährlichen Audit-Termin ein, bei dem alle TOMs auf Aktualität und Wirksamkeit geprüft werden.",
         "checklist": "Bestandsaufnahme aller technischen und organisatorischen Maßnahmen\nMaßnahmen nach Art. 32 DSGVO auf Angemessenheit bewerten\nRegelmäßige Wirksamkeitsprüfung etablieren"
       },
       "vv1": {
         "title": "Verarbeitungsverzeichnis nach Art. 30 DSGVO anlegen",
-        "description": "Erstellen Sie ein vollständiges Verzeichnis aller Verarbeitungstätigkeiten gemäß Art. 30 Abs. 1 DSGVO. Dieses Verzeichnis ist Nachweispflicht für die Rechenschaftspflicht nach Art. 5 Abs. 2 DSGVO und Grundlage jeder Datenschutzprüfung.",
+        "description": "Erstellen Sie ein vollständiges Verzeichnis aller Verarbeitungstätigkeiten gemäß Art. 30 Abs. 1 DSGVO. Das Verzeichnis ist der Aufsichtsbehörde auf Anfrage zur Verfügung zu stellen (Art. 30 Abs. 4 DSGVO) und hilft beim Nachweis nach Art. 5 Abs. 2 DSGVO.",
         "firstStep": "Erfassen Sie alle Systeme und Anwendungen, in denen personenbezogene Daten verarbeitet werden (HR-System, CRM, E-Mail, Webshop etc.)."
       },
       "vv2": {
         "title": "Alle Pflichtangaben im Verarbeitungsverzeichnis dokumentieren",
-        "description": "Stellen Sie sicher, dass Ihr Verarbeitungsverzeichnis alle Pflichtangaben nach Art. 30 Abs. 1 lit. a-g DSGVO enthält: Name des Verantwortlichen, Zwecke, Kategorien betroffener Personen und Daten, Empfänger, Drittlandtransfers, Löschfristen und technische/organisatorische Maßnahmen.",
+        "description": "Stellen Sie sicher, dass Ihr Verarbeitungsverzeichnis alle Angaben nach Art. 30 Abs. 1 lit. a-g DSGVO enthält: Name und Kontaktdaten des Verantwortlichen, Zwecke, Kategorien betroffener Personen und Daten, Kategorien von Empfängern, Drittlandübermittlungen sowie – wenn möglich – Löschfristen und eine allgemeine Beschreibung der technischen und organisatorischen Maßnahmen.",
         "firstStep": "Prüfen Sie Ihr bestehendes Verarbeitungsverzeichnis gegen die Checkliste in Art. 30 Abs. 1 DSGVO und identifizieren Sie fehlende Angaben.",
         "checklist": "Alle Verarbeitungstätigkeiten erfassen\nVerarbeitungsverzeichnis nach Art. 30 DSGVO anlegen\nVerantwortlichkeiten und Rechtsgrundlagen dokumentieren"
       },
       "vv3": {
         "title": "Regelmäßige Aktualisierung und Prüfung des Verarbeitungsverzeichnisses",
-        "description": "Etablieren Sie einen Prozess zur regelmäßigen Überprüfung und Aktualisierung des Verarbeitungsverzeichnisses gemäß Art. 30 Abs. 4 DSGVO. Neue Verarbeitungen, geänderte Zwecke oder eingestellte Systeme müssen zeitnah erfasst werden.",
+        "description": "Etablieren Sie einen Prozess zur regelmäßigen Überprüfung und Aktualisierung des Verarbeitungsverzeichnisses. Neue Verarbeitungen, geänderte Zwecke oder eingestellte Systeme sollten zeitnah erfasst werden, damit das Verzeichnis der Aufsichtsbehörde auf Anfrage aktuell vorgelegt werden kann (Art. 30 Abs. 4 DSGVO).",
         "firstStep": "Legen Sie eine quartalsweise Erinnerung fest, bei der alle Fachbereiche Änderungen an Verarbeitungstätigkeiten melden."
       }
     }
@@ -3240,128 +3240,128 @@
       "au1": {
         "title": "Vorbereitung auf §39-Audit nach BSI-Gesetz",
         "description": "Bereiten Sie die verpflichtende Überprüfung der IT-Sicherheitsmaßnahmen nach §39 Abs. 1 BSI-Gesetz vor. Betreiber kritischer Anlagen müssen alle drei Jahre durch Sicherheitsaudits, Prüfungen oder Zertifizierungen nachweisen, dass die Anforderungen eingehalten werden.",
-        "firstStep": "Informieren Sie sich über anerkannte Prüfstellen (z.B. über das BSI-Portal) und fordern Sie Angebote für ein §39-Audit an."
+        "firstStep": "Informieren Sie sich auf der Internetseite des BSI über die Anforderungen an die Nachweise und die prüfenden Stellen (§39 Abs. 2 BSI-Gesetz) und fordern Sie Angebote für die Nachweisprüfung an."
       },
       "au2": {
         "title": "Internes Audit-Programm etablieren",
         "description": "Implementieren Sie ein regelmäßiges internes Audit-Programm, um Schwachstellen frühzeitig zu identifizieren und die Vorbereitung auf die externen Nachweise nach §39 Abs. 1 BSI-Gesetz zu unterstützen.",
-        "firstStep": "Planen Sie halbjährliche interne IT-Sicherheits-Audits und schulen Sie interne Auditoren in den Anforderungen des BSI-Kritisverordnungen."
+        "firstStep": "Planen Sie halbjährliche interne IT-Sicherheits-Audits und schulen Sie interne Auditoren in den Anforderungen der §§30 und 31 BSI-Gesetz."
       },
       "au3": {
         "title": "Kontinuierliches Compliance-Monitoring aufbauen",
-        "description": "Nutzen Sie technische Tools zur kontinuierlichen Überwachung der IT-Sicherheitskonformität (z.B. SIEM, Vulnerability Scanner, Configuration Management) gemäß §39 Abs. 1 BSI-Gesetz. Dies erleichtert Audits und reduziert Risiken.",
+        "description": "Nutzen Sie technische Werkzeuge zur kontinuierlichen Überwachung der IT-Sicherheit (z.B. SIEM, Vulnerability Scanner, Configuration Management). Systeme zur Angriffserkennung sind für Betreiber kritischer Anlagen nach §31 Abs. 2 BSI-Gesetz Pflicht. Das erleichtert zudem die Nachweise nach §39 BSI-Gesetz.",
         "firstStep": "Implementieren Sie ein Security Information and Event Management (SIEM) System zur zentralen Protokollierung und Anomalieerkennung.",
         "checklist": "Prüfplan gemäß §39 BSIG erstellen\nInterne und externe Audits planen\nNachweisdokumentation vorbereiten"
       },
       "bcm1": {
         "title": "Business Impact Analyse für kritische Dienstleistungen durchführen",
-        "description": "Identifizieren Sie alle geschäftskritischen Prozesse und IT-Systeme und bewerten Sie die Auswirkungen von Ausfällen gemäß §30 Abs. 1 BSI-Gesetz. Dies ist die Grundlage für Notfall- und Wiederherstellungspläne.",
+        "description": "Identifizieren Sie alle geschäftskritischen Prozesse und IT-Systeme und bewerten Sie die Auswirkungen von Ausfällen. Dies ist die Grundlage für Notfall- und Wiederherstellungspläne (Aufrechterhaltung des Betriebs, §30 Abs. 2 Nr. 3 BSI-Gesetz).",
         "firstStep": "Erstellen Sie eine Liste aller Kernprozesse und bewerten Sie für jeden: Maximale tolerierbare Ausfallzeit (MTA) und Recovery Time Objective (RTO)."
       },
       "bcm2": {
         "title": "Notfall- und Wiederherstellungspläne entwickeln",
-        "description": "Erarbeiten Sie detaillierte Pläne zur Aufrechterhaltung oder schnellen Wiederherstellung kritischer Dienstleistungen nach §30 Abs. 1 BSI-Gesetz. Dies umfasst technische Redundanzen, Ausweichstandorte und manuelle Notfallverfahren.",
+        "description": "Erarbeiten Sie detaillierte Pläne zur Aufrechterhaltung oder schnellen Wiederherstellung kritischer Dienstleistungen (§30 Abs. 2 Nr. 3 BSI-Gesetz). Sinnvoll sind zum Beispiel technische Redundanzen, Ausweichstandorte und manuelle Notfallverfahren.",
         "firstStep": "Dokumentieren Sie für Ihr kritischstes IT-System einen Schritt-für-Schritt-Wiederherstellungsplan mit Verantwortlichkeiten und Kontakten."
       },
       "bcm3": {
         "title": "Regelmäßige BCM-Übungen und Tests durchführen",
-        "description": "Testen Sie Ihre Notfallpläne durch regelmäßige Übungen (Tabletop-Übungen, technische Tests, Vollübungen) gemäß §30 Abs. 1 BSI-Gesetz. Nur getestete Pläne funktionieren im Ernstfall.",
+        "description": "Testen Sie Ihre Notfallpläne durch regelmäßige Übungen (Tabletop-Übungen, technische Tests, Vollübungen). Nur getestete Pläne funktionieren im Ernstfall.",
         "firstStep": "Planen Sie eine Tabletop-Übung mit einem simulierten Ransomware-Angriff und involvieren Sie alle relevanten Stakeholder (IT, Geschäftsleitung, Kommunikation).",
         "checklist": "Business Impact Analyse durchführen\nBCM-Strategie entwickeln und dokumentieren\nNotfallpläne testen und aktualisieren"
       },
       "bsi1": {
-        "title": "Registrierung und Kontaktstelle nach §33 BSI-Gesetz einrichten",
-        "description": "Registrieren Sie Ihre Einrichtung beim BSI und benennen Sie eine dedizierte Kontaktstelle. §33 BSI-Gesetz verlangt Anschrift und aktuelle Kontaktdaten; Änderungen sind dem BSI mitzuteilen.",
-        "firstStep": "Registrieren Sie Ihr Unternehmen beim BSI-Webportal und benennen Sie einen Ansprechpartner mit Name, Funktion und Erreichbarkeit (24/7)."
+        "title": "Registrierung und Kontaktstelle nach §33 BSI-Gesetz und §8 KRITIS-Dachgesetz einrichten",
+        "description": "Registrieren Sie sich als Betreiber einer kritischen Anlage und benennen Sie eine Kontaktstelle. Für Betreiber kritischer Anlagen verweist §33 Abs. 2 BSI-Gesetz auf die Registrierung nach §8 KRITIS-Dachgesetz; Änderungen der Angaben sind unverzüglich, spätestens innerhalb von zwei Wochen, mitzuteilen.",
+        "firstStep": "Registrieren Sie sich über die gemeinsame Registrierungsmöglichkeit von BBK und BSI und benennen Sie eine Kontaktstelle, die jederzeit erreichbar ist (§8 Abs. 1 Nr. 7 KRITIS-Dachgesetz)."
       },
       "bsi2": {
         "title": "BSI-Meldewege testen und dokumentieren",
-        "description": "Überprüfen Sie regelmäßig die Funktionsfähigkeit der Kommunikationswege zum BSI (E-Mail, Telefon, Webportal) gemäß §33 BSI-Gesetz. Im Ernstfall müssen Störungen und Sicherheitsvorfälle unverzüglich gemeldet werden können.",
-        "firstStep": "Führen Sie einen Test-Meldevorgang über das BSI-Webportal durch, um Zugangsdaten und Prozess zu verifizieren."
+        "description": "Überprüfen Sie regelmäßig, ob die bei der Registrierung angegebene Kontaktstelle erreichbar ist und die Kommunikationswege zum BSI funktionieren. Erhebliche Sicherheitsvorfälle sind nach §32 BSI-Gesetz fristgebunden zu melden.",
+        "firstStep": "Testen Sie intern die Erreichbarkeit der Kontaktstelle außerhalb der Geschäftszeiten und prüfen Sie, ob die Zugangsdaten für das Meldeverfahren vorliegen."
       },
       "bsi3": {
         "title": "Kommunikationsplan mit BSI entwickeln",
-        "description": "Erstellen Sie einen strukturierten Kommunikationsplan für den Informationsaustausch mit dem BSI nach §33 BSI-Gesetz (Registrierung) und §32 BSI-Gesetz (Meldepflichten). Dies umfasst Meldepflichten bei Störungen, Teilnahme an Lagebildern und Empfang von Warnmeldungen.",
+        "description": "Erstellen Sie einen strukturierten Kommunikationsplan für den Austausch mit dem BSI: Registrierung (§33 BSI-Gesetz, §8 KRITIS-Dachgesetz), Meldung erheblicher Sicherheitsvorfälle (§32 BSI-Gesetz) und Umgang mit Warnmeldungen des BSI.",
         "firstStep": "Abonnieren Sie die BSI-Warnmeldungen und CERT-Bund-Advisories und definieren Sie interne Eskalationswege für BSI-Informationen.",
         "checklist": "Kontaktstelle zum BSI benennen (§33 BSIG)\nKommunikationswege zum BSI dokumentieren\nMeldepflichten und Fristen definieren"
       },
       "lk1": {
         "title": "Kritische Lieferanten und Dienstleister inventarisieren",
-        "description": "Erfassen Sie alle externen Dienstleister und Lieferanten, die für den Betrieb Ihrer kritischen Infrastruktur notwendig sind (§30 Abs. 1 BSI-Gesetz). Dies umfasst IT-Dienstleister, Cloud-Provider, Wartungsfirmen und Hardware-Lieferanten.",
+        "description": "Erfassen Sie alle externen Dienstleister und Lieferanten, die für den Betrieb Ihrer kritischen Infrastruktur notwendig sind (Sicherheit der Lieferkette, §30 Abs. 2 Nr. 4 BSI-Gesetz). Dazu zählen zum Beispiel IT-Dienstleister, Cloud-Provider, Wartungsfirmen und Hardware-Lieferanten.",
         "firstStep": "Erstellen Sie eine Excel-Liste mit allen IT-Dienstleistern und bewerten Sie deren Kritikalität für Ihre KRITIS-Dienstleistung."
       },
       "lk2": {
         "title": "Sicherheitsanforderungen in Lieferantenverträge aufnehmen",
-        "description": "Stellen Sie sicher, dass alle Verträge mit kritischen Lieferanten Sicherheitsanforderungen, Audit-Rechte und Meldepflichten bei Sicherheitsvorfällen enthalten (§30 Abs. 1 BSI-Gesetz).",
+        "description": "Nehmen Sie in alle Verträge mit kritischen Lieferanten Sicherheitsanforderungen, Audit-Rechte und Meldepflichten bei Sicherheitsvorfällen auf (Sicherheit der Lieferkette, §30 Abs. 2 Nr. 4 BSI-Gesetz).",
         "firstStep": "Entwickeln Sie eine Vertragsklausel-Vorlage mit IT-Sicherheitsanforderungen (z.B. ISO 27001-Zertifizierung, Patch-Management-SLA)."
       },
       "lk3": {
         "title": "Regelmäßige Lieferanten-Sicherheitsbewertungen durchführen",
-        "description": "Bewerten Sie die IT-Sicherheit Ihrer kritischen Lieferanten regelmäßig durch Audits, Fragebögen oder Zertifikatsprüfungen gemäß §30 Abs. 1 BSI-Gesetz. Supply-Chain-Angriffe sind eine wachsende Bedrohung.",
-        "firstStep": "Fordern Sie von Ihren Top-5-Lieferanten aktuelle ISO 27001- oder TISAX-Labels an.",
+        "description": "Bewerten Sie die IT-Sicherheit Ihrer kritischen Lieferanten regelmäßig durch Audits, Fragebögen oder Zertifikatsprüfungen (Sicherheit der Lieferkette, §30 Abs. 2 Nr. 4 BSI-Gesetz). Supply-Chain-Angriffe sind eine wachsende Bedrohung.",
+        "firstStep": "Fordern Sie von Ihren Top-5-Lieferanten aktuelle ISO-27001-Zertifikate oder TISAX-Labels an.",
         "checklist": "Lieferantenbewertungskriterien festlegen\nSicherheitsanforderungen in Verträge aufnehmen\nRegelmäßige Überprüfung der Lieferanten"
       },
       "ps1": {
         "title": "Physische Zugangskontrollen für kritische Infrastruktur implementieren",
-        "description": "Sichern Sie alle kritischen IT- und OT-Räume (Serverräume, Leitstellen, Netzwerktechnik) durch physische Zugangskontrollen wie Chipkarten, biometrische Systeme oder Schlüssel gemäß §30 Abs. 1 BSI-Gesetz.",
+        "description": "Sichern Sie alle kritischen IT- und OT-Räume (Serverräume, Leitstellen, Netzwerktechnik) durch physische Zugangskontrollen wie Chipkarten, biometrische Systeme oder Schlüssel.",
         "firstStep": "Führen Sie eine Begehung aller technischen Räume durch und prüfen Sie, ob Zutrittskontrollen vorhanden und funktionsfähig sind."
       },
       "ps2": {
         "title": "Umgebungssicherheit gegen Feuer, Wasser und Stromausfall",
-        "description": "Schützen Sie kritische IT-Infrastruktur vor physischen Bedrohungen wie Brand, Überschwemmung und Stromausfall durch entsprechende Maßnahmen (z.B. Brandmeldeanlage, USV, Klimatisierung) nach §30 Abs. 1 BSI-Gesetz.",
+        "description": "Schützen Sie kritische IT-Infrastruktur vor physischen Bedrohungen wie Brand, Überschwemmung und Stromausfall durch entsprechende Maßnahmen (z.B. Brandmeldeanlage, USV, Klimatisierung).",
         "firstStep": "Prüfen Sie, ob Ihr Rechenzentrum über eine unterbrechungsfreie Stromversorgung (USV) und Notstromaggregat verfügt."
       },
       "ps3": {
         "title": "Umfassendes physisches Sicherheitskonzept erstellen",
-        "description": "Entwickeln Sie ein ganzheitliches Konzept für physische Sicherheit gemäß §30 Abs. 1 BSI-Gesetz, das Perimeterschutz, Zutrittskontrollen, Videoüberwachung, Besuchermanagement und Alarmierung umfasst.",
+        "description": "Entwickeln Sie ein ganzheitliches Konzept für physische Sicherheit, das Perimeterschutz, Zutrittskontrollen, Videoüberwachung, Besuchermanagement und Alarmierung umfasst.",
         "firstStep": "Beauftragen Sie eine Sicherheitsberatung oder nutzen Sie BSI-Standards (z.B. IT-Grundschutz Baustein INF.1 Rechenzentrum).",
         "checklist": "Zutrittskontrollen für Serverräume implementieren\nVideoüberwachung für kritische Bereiche\nBesucherregistrierung und Begleitpflicht"
       },
       "rm1": {
         "title": "IT-Risikoanalyse-Methodik nach §30 BSI-Gesetz etablieren",
-        "description": "Implementieren Sie eine systematische Methode zur Identifikation und Bewertung von IT-Risiken für Ihre kritischen Dienstleistungen gemäß §30 Abs. 1 BSI-Gesetz. Die Analyse muss regelmäßig aktualisiert werden.",
+        "description": "Implementieren Sie eine systematische Methode zur Identifikation und Bewertung von IT-Risiken für Ihre kritischen Dienstleistungen. Konzepte in Bezug auf die Risikoanalyse gehören zu den Maßnahmen nach §30 Abs. 2 Nr. 1 BSI-Gesetz. Die Analyse sollte regelmäßig aktualisiert werden.",
         "firstStep": "Wählen Sie eine anerkannte Risikoanalyse-Methode (z.B. BSI-Standard 200-3, ISO 27005) und terminieren Sie ein Kickoff-Meeting."
       },
       "rm2": {
         "title": "Risikobewertung und Maßnahmenplan entwickeln",
-        "description": "Führen Sie für alle identifizierten IT-Risiken eine Bewertung durch (Eintrittswahrscheinlichkeit × Schadenshöhe) und leiten Sie priorisierte Maßnahmen zur Risikominimierung ab, wie §30 Abs. 1 BSI-Gesetz es verlangt.",
+        "description": "Führen Sie für alle identifizierten IT-Risiken eine Bewertung durch (zum Beispiel Eintrittswahrscheinlichkeit × Schadenshöhe) und leiten Sie priorisierte Maßnahmen zur Risikominimierung ab (§30 Abs. 2 Nr. 1 BSI-Gesetz).",
         "firstStep": "Erstellen Sie ein Risikoregister mit allen identifizierten Bedrohungen, Bewertung und Status der Gegenmaßnahmen."
       },
       "rm3": {
         "title": "Kontinuierliches Risiko-Monitoring einführen",
-        "description": "Etablieren Sie einen Prozess zur fortlaufenden Überwachung und Neubewertung von IT-Risiken gemäß §30 Abs. 1 BSI-Gesetz. Neue Bedrohungen (z.B. Zero-Day-Exploits) oder Änderungen in der IT-Landschaft müssen zeitnah erfasst werden.",
+        "description": "Etablieren Sie einen Prozess zur fortlaufenden Überwachung und Neubewertung von IT-Risiken (§30 Abs. 2 Nr. 1 BSI-Gesetz). Neue Bedrohungen (z.B. Zero-Day-Exploits) oder Änderungen in der IT-Landschaft sollten zeitnah erfasst werden.",
         "firstStep": "Richten Sie ein quartalsweises Risiko-Review-Meeting ein, in dem das Risikoregister aktualisiert und neue Bedrohungen bewertet werden.",
         "checklist": "Risikobewertungsmethodik festlegen\nKritische Geschäftsprozesse identifizieren\nRisiken priorisieren und Maßnahmen ableiten"
       },
       "sh1": {
         "title": "Server- und Endpoint-Härtung nach Stand der Technik",
-        "description": "Härten Sie alle kritischen Server und Endgeräte durch Deaktivierung unnötiger Dienste, sichere Konfiguration und restriktive Berechtigungen gemäß §30 Abs. 1 BSI-Gesetz. Dies reduziert die Angriffsfläche erheblich.",
-        "firstStep": "Verwenden Sie CIS Benchmarks oder BSI SiSyPHuS-Richtlinien, um eine Baseline-Härtungskonfiguration für Windows/Linux-Server zu definieren."
+        "description": "Härten Sie alle kritischen Server und Endgeräte durch Deaktivierung unnötiger Dienste, sichere Konfiguration und restriktive Berechtigungen. Dies reduziert die Angriffsfläche erheblich.",
+        "firstStep": "Verwenden Sie zum Beispiel CIS Benchmarks, um eine Baseline-Härtungskonfiguration für Windows/Linux-Server zu definieren."
       },
       "sh2": {
         "title": "Netzwerksegmentierung und Firewall-Regeln implementieren",
-        "description": "Segmentieren Sie Ihr Netzwerk nach Kritikalität und Schutzbedarf (z.B. OT vs. Office-IT) und setzen Sie restriktive Firewall-Regeln durch (§30 Abs. 1 BSI-Gesetz). Dies begrenzt die Ausbreitung von Angriffen.",
+        "description": "Segmentieren Sie Ihr Netzwerk nach Kritikalität und Schutzbedarf (z.B. OT vs. Office-IT) und setzen Sie restriktive Firewall-Regeln durch. Dies begrenzt die Ausbreitung von Angriffen.",
         "firstStep": "Erstellen Sie eine Netzwerk-Zonen-Architektur (z.B. DMZ, Produktionsnetz, Office-Netz) und dokumentieren Sie erlaubte Datenflüsse."
       },
       "sh3": {
         "title": "Umfassende Härtungsbaselines entwickeln",
-        "description": "Entwickeln Sie für alle Systemtypen (Server, Clients, Netzwerkgeräte, OT-Komponenten) standardisierte Härtungsrichtlinien gemäß §30 Abs. 1 BSI-Gesetz und setzen Sie diese durch Configuration Management durch.",
+        "description": "Entwickeln Sie für alle Systemtypen (Server, Clients, Netzwerkgeräte, OT-Komponenten) standardisierte Härtungsrichtlinien und setzen Sie diese durch Configuration Management durch.",
         "firstStep": "Nutzen Sie Tools wie Microsoft Security Compliance Toolkit oder Ansible/Puppet, um Härtungskonfigurationen automatisiert zu verteilen.",
         "checklist": "Baseline-Härtungsrichtlinien definieren\nKonfigurationsmanagement einführen\nPatch-Management-Prozess etablieren"
       },
       "vm1": {
         "title": "IT-Notfallmanagement-Plan für KRITIS-Dienste erstellen",
-        "description": "Entwickeln Sie einen umfassenden Notfallplan für IT-Sicherheitsvorfälle in kritischen Infrastrukturen gemäß §32 BSI-Gesetz. Der Plan muss Erkennung, Bewertung, Eindämmung, Meldung an BSI und Wiederherstellung abdecken.",
+        "description": "Entwickeln Sie einen umfassenden Notfallplan für IT-Sicherheitsvorfälle (Bewältigung von Sicherheitsvorfällen, §30 Abs. 2 Nr. 2 BSI-Gesetz). Der Plan sollte Erkennung, Bewertung, Eindämmung, Meldung nach §32 BSI-Gesetz und Wiederherstellung abdecken.",
         "firstStep": "Führen Sie eine Business Impact Analyse durch, um die kritischsten IT-Systeme und ihre maximalen Ausfallzeiten zu identifizieren."
       },
       "vm2": {
         "title": "Vorfallklassifizierungs-System implementieren",
-        "description": "Definieren Sie klare Kriterien zur Bewertung und Klassifizierung von IT-Sicherheitsvorfällen nach §32 BSI-Gesetz. Dies bestimmt, ob ein Vorfall erheblich ist und an das BSI gemeldet werden muss.",
+        "description": "Definieren Sie klare Kriterien zur Bewertung und Klassifizierung von IT-Sicherheitsvorfällen. Maßstab für die Meldepflicht nach §32 BSI-Gesetz ist, ob ein erheblicher Sicherheitsvorfall im Sinne von §2 Nr. 11 BSI-Gesetz vorliegt.",
         "firstStep": "Erstellen Sie eine Tabelle mit Schweregrad-Stufen (z.B. 1-5) und konkreten Beispielen für jeden Level (z.B. 'Ausfall >30 Min = Stufe 4')."
       },
       "vm3": {
         "title": "Lessons-Learned-Prozess nach Vorfällen etablieren",
-        "description": "Führen Sie nach jedem relevanten IT-Sicherheitsvorfall eine strukturierte Nachbesprechung durch, um Schwachstellen zu identifizieren und präventive Maßnahmen abzuleiten (§32 BSI-Gesetz).",
+        "description": "Führen Sie nach jedem relevanten IT-Sicherheitsvorfall eine strukturierte Nachbesprechung durch, um Schwachstellen zu identifizieren und präventive Maßnahmen abzuleiten.",
         "firstStep": "Legen Sie eine Vorlage für Post-Incident-Reviews an mit Fragen wie: Was ist passiert? Warum? Was wurde gut gemacht? Was muss verbessert werden?",
         "checklist": "IT-Notfallmanagementplan erstellen\nMeldeprozess nach §32 BSIG implementieren\nRegelmäßige Notfallübungen durchführen"
       }
@@ -3832,7 +3832,7 @@
     },
     "recommendations": {
       "da1": {
-        "description": "Führen Sie ein aktuelles Register aller IKT-Drittdienstleister mit detaillierten Informationen zu erbrachten Dienstleistungen, Kritikalität und vertraglichen Vereinbarungen gemäß Art. 28 DORA. Das Register muss jederzeit aufsichtsrechtlich verfügbar sein.",
+        "description": "Führen Sie ein aktuelles Register aller IKT-Drittdienstleister mit detaillierten Informationen zu erbrachten Dienstleistungen, Kritikalität und vertraglichen Vereinbarungen gemäß Art. 28 Abs. 3 DORA. Das Register ist der zuständigen Behörde auf Verlangen zur Verfügung zu stellen.",
         "firstStep": "Erfassen Sie alle bestehenden IKT-Drittdienstleister systematisch und klassifizieren Sie diese nach Kritikalität (kritisch/wichtig/nicht-kritisch).",
         "title": "Register für IKT-Drittdienstleister führen"
       },
@@ -3843,7 +3843,7 @@
         "title": "Vertragsklauseln für IKT-Drittdienstleister implementieren"
       },
       "da3": {
-        "description": "Identifizieren Sie Konzentrationsrisiken durch kritische IKT-Drittdienstleister und entwickeln Sie Ausstiegsstrategien sowie alternative Szenarien gemäß Art. 29 DORA. Vermeiden Sie Single-Points-of-Failure.",
+        "description": "Identifizieren Sie Konzentrationsrisiken durch IKT-Drittdienstleister (Art. 29 DORA) und entwickeln Sie Ausstiegsstrategien für IKT-Dienstleistungen, die kritische oder wichtige Funktionen unterstützen (Art. 28 Abs. 8 DORA). Vermeiden Sie Single-Points-of-Failure.",
         "firstStep": "Analysieren Sie Abhängigkeiten von einzelnen Drittdienstleistern und identifizieren Sie kritische Konzentrationsrisiken (z.B. Cloud-Provider).",
         "title": "Konzentrationsrisiken und Ausstiegsstrategien managen"
       },
@@ -3859,17 +3859,17 @@
       },
       "gov3": {
         "checklist": "IKT-Governance-Struktur etablieren\nVerantwortung der Geschäftsleitung für digitale Resilienz sicherstellen\nRegelmäßige Berichterstattung an Leitungsorgan etablieren",
-        "description": "Implementieren Sie ein risikobasiertes, proportionales IKT-Risikomanagement gemäß Art. 4, 6 DORA. Etablieren Sie strukturiertes internes Reporting zu IKT-Risiken, Vorfällen und Drittdienstleistern ans Leitungsorgan.",
+        "description": "Implementieren Sie ein risikobasiertes, proportionales IKT-Risikomanagement (Art. 4 DORA). Etablieren Sie strukturiertes internes Reporting zu IKT-Risiken, Vorfällen und Drittdienstleistern ans Leitungsorgan; nach Art. 13 Abs. 5 DORA erstatten leitende IKT-Mitarbeiter dem Leitungsorgan mindestens einmal jährlich Bericht.",
         "firstStep": "Definieren Sie Management-Dashboards mit KPIs für IKT-Risiken (z.B. Vorfallzahlen, Schwachstellen, Drittparteienrisiken).",
         "title": "Proportionalität und internes Reporting sicherstellen"
       },
       "ia1": {
-        "description": "Treten Sie branchenspezifischen Informationsaustausch-Plattformen bei (z.B. FS-ISAC für Finanzsektor) und teilen Sie Cyber-Threat-Intelligence gemäß Art. 45 DORA, um von kollektivem Wissen zu profitieren.",
+        "description": "Prüfen Sie den Beitritt zu branchenspezifischen Plattformen für den Informationsaustausch (z.B. FS-ISAC für den Finanzsektor). Art. 45 Abs. 1 DORA erlaubt Finanzunternehmen, untereinander Informationen und Erkenntnisse über Cyberbedrohungen auszutauschen; der Austausch ist freiwillig.",
         "firstStep": "Identifizieren Sie relevante Informationsaustausch-Initiativen für den Finanzsektor und beantragen Sie die Mitgliedschaft.",
         "title": "An Cyber-Threat-Intelligence-Sharing teilnehmen"
       },
       "ia2": {
-        "description": "Implementieren Sie klare Richtlinien für den Austausch von Cyber-Threat-Intelligence unter Nutzung des Traffic Light Protocol (TLP) gemäß Art. 45 DORA. Definieren Sie Freigabeprozesse und Vertraulichkeitsstufen.",
+        "description": "Legen Sie klare Richtlinien für den Austausch von Informationen über Cyberbedrohungen fest, zum Beispiel mit dem Traffic Light Protocol (TLP); DORA schreibt kein bestimmtes Protokoll vor. Der Austausch muss innerhalb vertrauenswürdiger Gemeinschaften erfolgen und durch Vereinbarungen umgesetzt werden, die den potenziell sensiblen Charakter der Informationen schützen (Art. 45 Abs. 1 lit. b und c DORA). Definieren Sie Freigabeprozesse und Vertraulichkeitsstufen.",
         "firstStep": "Schulen Sie Mitarbeiter im Umgang mit dem Traffic Light Protocol (TLP) und definieren Sie interne Freigabeprozesse.",
         "title": "Governance für Informationsaustausch etablieren (TLP)"
       },
@@ -3879,8 +3879,8 @@
         "title": "Berichtspflichten gegenüber Aufsichtsbehörden erfüllen"
       },
       "irm1": {
-        "description": "Etablieren Sie ein umfassendes IKT-Risikomanagement-Rahmenwerk gemäß Art. 6 DORA, das alle Geschäftsfunktionen, IKT-Assets und Prozesse abdeckt. Das Rahmenwerk muss in die Gesamtstrategie integriert werden.",
-        "firstStep": "Benennen Sie einen Verantwortlichen für das IKT-Risikomanagement und definieren Sie die organisatorische Struktur gemäß Art. 6 DORA.",
+        "description": "Etablieren Sie einen umfassenden IKT-Risikomanagementrahmen gemäß Art. 6 DORA, der alle Geschäftsfunktionen, IKT-Assets und Prozesse abdeckt. Der Rahmen ist nach Art. 6 Abs. 1 DORA Teil des Gesamtrisikomanagementsystems.",
+        "firstStep": "Weisen Sie die Zuständigkeit für das Management und die Überwachung des IKT-Risikos einer Kontrollfunktion zu (Art. 6 Abs. 4 DORA; gilt nicht für Kleinstunternehmen).",
         "title": "IKT-Risikomanagement-Rahmenwerk etablieren"
       },
       "irm2": {
@@ -3900,7 +3900,7 @@
         "title": "Testprogramm für digitale operationale Resilienz aufsetzen"
       },
       "rt2": {
-        "description": "Führen Sie mindestens alle 3 Jahre bedrohungsorientierte Penetrationstests (Threat-Led Penetration Testing, TLPT) gemäß Art. 26 DORA durch. Nutzen Sie externe Experten und simulieren Sie realistische Angriffsszenarien.",
+        "description": "Prüfen Sie, ob Ihr Unternehmen zu den Finanzunternehmen gehört, die die zuständige Behörde nach Art. 26 Abs. 8 DORA für bedrohungsorientierte Penetrationstests (Threat-Led Penetration Testing, TLPT) ermittelt hat. Diese Unternehmen führen TLPT mindestens alle drei Jahre durch; interne Tester sind zulässig, jeder dritte Test ist aber von externen Testern durchzuführen (Art. 26 Abs. 8, Art. 27 DORA).",
         "firstStep": "Prüfen Sie, ob Sie zu den TLPT-pflichtigen Finanzentitäten gehören, und planen Sie bei Bedarf einen TLPT gemäß TIBER-EU-Framework.",
         "title": "Bedrohungsorientierte Penetrationstests (TLPT) durchführen"
       },
@@ -3916,7 +3916,7 @@
       },
       "vm2": {
         "description": "Implementieren Sie einen Prozess zur fristgerechten Meldung schwerwiegender IKT-Vorfälle an zuständige Behörden gemäß Art. 19 DORA. Beachten Sie die gesetzlichen Meldefristen (Erstmeldung, Zwischenbericht, Abschlussbericht).",
-        "firstStep": "Identifizieren Sie die zuständigen Aufsichtsbehörden und legen Sie interne Meldewege sowie Fristen fest (Erstmeldung binnen 4h).",
+        "firstStep": "Identifizieren Sie die zuständigen Aufsichtsbehörden und legen Sie interne Meldewege sowie Fristen fest (Erstmeldung innerhalb von vier Stunden nach Einstufung als schwerwiegend, spätestens 24 Stunden nach Kenntnis; Art. 5 DelVO (EU) 2025/301).",
         "title": "Meldeprozess an Aufsichtsbehörden einrichten"
       },
       "vm3": {
@@ -4966,50 +4966,50 @@
     },
     "recommendations": {
       "dok1": {
-        "description": "Erstellen Sie eine EU-Konformitätserklärung nach dem Muster in Anhang V CRA (Art. 28) für jedes Ihrer Produkte mit digitalen Elementen. Diese bestätigt die Einhaltung aller CRA-Anforderungen und ist Voraussetzung für die CE-Kennzeichnung.",
-        "firstStep": "Laden Sie die Vorlage für EU-Konformitätserklärungen herunter (BSI oder EU-Kommission) und beginnen Sie mit der Befüllung für Ihr Hauptprodukt.",
+        "description": "Erstellen Sie eine EU-Konformitätserklärung nach dem Muster in Anhang V CRA (Art. 28) für jedes Ihrer Produkte mit digitalen Elementen. Sie besagt, dass die Erfüllung der grundlegenden Cybersicherheitsanforderungen in Anhang I nachgewiesen worden ist (Art. 28 Abs. 1 CRA).",
+        "firstStep": "Nehmen Sie das Muster der EU-Konformitätserklärung in Anhang V CRA als Vorlage und beginnen Sie mit der Befüllung für Ihr Hauptprodukt.",
         "title": "EU-Konformitätserklärung erstellen"
       },
       "dok2": {
-        "description": "Erstellen Sie die technische Dokumentation gemäß Anhang VII Nr. 2 CRA. Sie muss Produktbeschreibung, Sicherheitsarchitektur, Risikoanalyse und Konformitätsnachweis enthalten.",
+        "description": "Erstellen Sie die technische Dokumentation gemäß Art. 31 und Anhang VII CRA. Sie muss unter anderem eine allgemeine Beschreibung des Produkts, eine Beschreibung von Konzeption, Entwicklung, Herstellung und der Verfahren zur Behandlung von Schwachstellen sowie die Bewertung der Cybersicherheitsrisiken enthalten.",
         "firstStep": "Erstellen Sie eine Gliederung für die technische Dokumentation basierend auf Anhang VII CRA und beginnen Sie mit der Produktbeschreibung.",
         "title": "Technische Dokumentation erstellen"
       },
       "dok3": {
         "checklist": "Technische Dokumentation nach Anhang VII erstellen\nRisikobewertungsdokumentation pflegen\nNutzerdokumentation zu Cybersicherheit erstellen",
-        "description": "Erstellen Sie verständliche Benutzerinformationen zu Cybersicherheit und sicherem Betrieb Ihrer Produkte. Anhang II CRA fordert, dass Endanwender über Sicherheitsrisiken und Schutzmaßnahmen informiert werden.",
+        "description": "Erstellen Sie verständliche Benutzerinformationen zu Cybersicherheit und sicherem Betrieb Ihrer Produkte. Nach Art. 13 Abs. 18 CRA müssen dem Produkt die Informationen und Anleitungen nach Anhang II beigefügt sein; sie müssen klar, verständlich, deutlich und lesbar sein und die sichere Installation, den sicheren Betrieb und die sichere Verwendung ermöglichen.",
         "firstStep": "Ergänzen Sie Ihre Produktdokumentation um einen Abschnitt \"Sicherheitshinweise\" mit konkreten Handlungsempfehlungen für Nutzer.",
         "title": "Benutzerinformation zur Cybersicherheit erstellen"
       },
       "konf1": {
-        "description": "Bestimmen Sie das für Ihr Produkt zutreffende Konformitätsbewertungsverfahren (Modul A, B+C oder H). Art. 32 CRA i.V.m. Anhang VIII unterscheiden nach Kritikalität zwischen Selbstbewertung und Drittanbieterbewertung.",
+        "description": "Bestimmen Sie das für Ihr Produkt zutreffende Konformitätsbewertungsverfahren (Modul A, B+C oder H oder ein europäisches Schema für die Cybersicherheitszertifizierung). Art. 32 CRA i.V.m. Anhang VIII legt fest, wann die interne Kontrolle genügt und wann ein anderes Verfahren nötig ist; maßgeblich ist die Einstufung als wichtiges (Anhang III) oder kritisches Produkt (Anhang IV).",
         "firstStep": "Prüfen Sie, ob Ihr Produkt in Anhang III (wichtig) oder Anhang IV (kritisch) des CRA gelistet ist.",
         "title": "Konformitätsbewertungsverfahren bestimmen"
       },
       "konf2": {
-        "description": "Bereiten Sie CE-Kennzeichnung und EU-Konformitätserklärung gemäß Art. 30 CRA vor. Erst nach erfolgreicher Konformitätsbewertung dürfen Produkte mit digitalen Elementen in der EU in Verkehr gebracht werden.",
-        "firstStep": "Laden Sie das CE-Logo in korrekter Größe herunter und bereiten Sie die Anbringung auf Ihrem Produkt/Verpackung vor.",
+        "description": "Bereiten Sie EU-Konformitätserklärung (Art. 28 CRA) und CE-Kennzeichnung (Art. 30 CRA) vor. Nach Art. 13 Abs. 12 CRA stellt der Hersteller die Erklärung aus und bringt die CE-Kennzeichnung an, wenn das Konformitätsbewertungsverfahren die Erfüllung der Anforderungen nachgewiesen hat.",
+        "firstStep": "Legen Sie fest, wo die CE-Kennzeichnung angebracht wird: gut sichtbar, leserlich und dauerhaft auf dem Produkt, ersatzweise auf Verpackung und Konformitätserklärung; bei Software auf der Konformitätserklärung oder der begleitenden Website (Art. 30 Abs. 1 CRA).",
         "title": "CE-Kennzeichnung und Konformitätserklärung vorbereiten"
       },
       "konf3": {
         "checklist": "Anwendbares Konformitätsverfahren bestimmen\nHarmonisierte Normen identifizieren und anwenden\nKonformitätserklärung und CE-Kennzeichnung vorbereiten",
-        "description": "Bereiten Sie die Konformitätsbewertung durch eine benannte Stelle vor, falls Ihr Produkt als kritisch (Anhang IV) oder wichtig Klasse II (Anhang III) eingestuft ist. Art. 32 CRA i.V.m. Anhang VIII fordert für kritische Produkte eine unabhängige Zertifizierung.",
-        "firstStep": "Recherchieren Sie benannte Stellen für CRA-Konformitätsbewertung (Liste wird von EU-Kommission veröffentlicht).",
+        "description": "Bereiten Sie die Konformitätsbewertung nach Modul B+C oder Modul H vor, falls Ihr Produkt ein wichtiges Produkt der Klasse II (Anhang III) ist oder Sie bei Klasse I harmonisierte Normen, gemeinsame Spezifikationen oder Zertifizierungsschemata nicht oder nur teilweise anwenden (Art. 32 Abs. 2 und 3 CRA); sofern verfügbar, kommt bei Klasse II auch ein europäisches Schema für die Cybersicherheitszertifizierung in Betracht. Für kritische Produkte (Anhang IV) gilt Art. 32 Abs. 4 CRA.",
+        "firstStep": "Recherchieren Sie notifizierte Stellen für die CRA-Konformitätsbewertung (die EU-Kommission veröffentlicht ein Verzeichnis).",
         "title": "Drittanbieterbewertung vorbereiten"
       },
       "sbd1": {
-        "description": "Integrieren Sie Sicherheitsanforderungen bereits in der Designphase Ihrer Produkte mit digitalen Elementen. Art. 13 Abs. 1 CRA fordert, dass Cybersicherheit von Anfang an berücksichtigt wird.",
+        "description": "Integrieren Sie Sicherheitsanforderungen bereits in der Designphase Ihrer Produkte mit digitalen Elementen. Nach Art. 13 Abs. 1 CRA müssen Produkte gemäß den Anforderungen in Anhang I Teil I konzipiert, entwickelt und hergestellt werden; das Ergebnis der Risikobewertung ist nach Art. 13 Abs. 2 CRA schon in der Planungs- und Konzeptionsphase zu berücksichtigen.",
         "firstStep": "Erstellen Sie eine Bedrohungsmodellierung für Ihr wichtigstes Produkt mit digitalen Elementen.",
         "title": "Security-Anforderungen in Produktdesign integrieren"
       },
       "sbd2": {
-        "description": "Liefern Sie alle Produkte mit sicheren Standardeinstellungen aus (Secure by Default). Art. 13 Abs. 1 i.V.m. Anhang I Teil I CRA verlangt, dass keine Standardpasswörter verwendet und nur notwendige Dienste aktiviert werden.",
+        "description": "Liefern Sie alle Produkte mit sicheren Standardeinstellungen aus (Secure by Default). Anhang I Teil I Nr. 2 CRA verlangt unter anderem eine sichere Standardkonfiguration mit der Möglichkeit, das Produkt in den ursprünglichen Zustand zurückzusetzen (lit. b), und möglichst geringe Angriffsflächen (lit. j). Verzichten Sie deshalb auf Standardpasswörter und aktivieren Sie nur notwendige Dienste.",
         "firstStep": "Prüfen Sie die Standardkonfiguration Ihres Hauptprodukts auf unsichere Defaults (Standardpasswörter, offene Ports, unnötige Dienste).",
         "title": "Sichere Standardkonfigurationen einrichten"
       },
       "sbd3": {
         "checklist": "Security-by-Design-Prinzipien in Entwicklung integrieren\nBedrohungsmodellierung durchführen\nSichere Standardkonfigurationen definieren",
-        "description": "Führen Sie einen sicheren Entwicklungsprozess ein, der Bedrohungsmodellierung, Secure Coding und Security-Testing umfasst. Art. 13 Abs. 1 i.V.m. Anhang I Teil I CRA fordert die systematische Integration von Sicherheit in alle Entwicklungsphasen.",
+        "description": "Führen Sie einen sicheren Entwicklungsprozess ein, der Bedrohungsmodellierung, Secure Coding und Security-Testing umfasst. Nach Art. 13 Abs. 2 CRA ist das Ergebnis der Risikobewertung in der Planungs-, Konzeptions-, Entwicklungs-, Herstellungs-, Liefer- und Wartungsphase zu berücksichtigen.",
         "firstStep": "Definieren Sie Security Gates in Ihrem Entwicklungsprozess (z.B. Threat Model Review vor Design, Code Review vor Release).",
         "title": "Secure Development Lifecycle (SDL) etablieren"
       },
@@ -5019,77 +5019,77 @@
         "title": "Maschinenlesbare SBOM erstellen"
       },
       "sbom2": {
-        "description": "Integrieren Sie die SBOM-Erzeugung automatisch in Ihre Build-Pipeline. Art. 13 Abs. 8 i.V.m. Anhang I Teil II Nr. 1 CRA verlangt, dass die SBOM stets aktuell ist und bei jeder Produktversion mitgeliefert wird.",
+        "description": "Integrieren Sie die SBOM-Erzeugung automatisch in Ihre Build-Pipeline, damit die SBOM zu jeder Produktversion aktuell ist. Die Software-Stückliste nach Anhang I Teil II Nr. 1 CRA gehört zur technischen Dokumentation (Anhang VII Nr. 2 lit. b). Stellt der Hersteller sie den Nutzern bereit, nennt er nach Anhang II Nr. 9 CRA, wo sie abrufbar ist.",
         "firstStep": "Fügen Sie einen SBOM-Generierungsschritt in Ihre CI/CD-Pipeline ein (z.B. als Post-Build-Step).",
         "title": "SBOM-Generierung in CI/CD-Pipeline automatisieren"
       },
       "sbom3": {
         "checklist": "Toolchain für SBOM-Generierung etablieren\nAbhängigkeiten laufend überwachen\nSBOM-Format standardisieren (SPDX/CycloneDX)",
-        "description": "Führen Sie ein Lifecycle-Management für SBOMs ein und ergänzen Sie Vulnerability Exploitability eXchange (VEX)-Statements. Art. 13 Abs. 8 i.V.m. Anhang I Teil II Nr. 1 CRA fordert kontinuierliche Pflege und Bewertung der SBOM-Komponenten.",
+        "description": "Führen Sie ein Lifecycle-Management für SBOMs ein und ergänzen Sie bei Bedarf Vulnerability Exploitability eXchange (VEX)-Statements; VEX nennt der CRA nicht. Art. 13 Abs. 8 CRA verlangt, Schwachstellen des Produkts einschließlich seiner Komponenten während des Unterstützungszeitraums wirksam zu behandeln.",
         "firstStep": "Definieren Sie einen Prozess zur regelmäßigen SBOM-Aktualisierung und Schwachstellenbewertung (mindestens bei jedem Release).",
         "title": "SBOM-Lebenszyklusmanagement mit VEX etablieren"
       },
       "sl1": {
-        "description": "Definieren Sie einen klaren Sicherheits-Support-Zeitraum für Ihre Produkte. Art. 13 Abs. 8 CRA fordert, dass Hersteller vorab festlegen und kommunizieren, wie lange Sicherheitsupdates bereitgestellt werden.",
+        "description": "Definieren Sie einen klaren Unterstützungszeitraum für Ihre Produkte. Nach Art. 13 Abs. 8 CRA legt der Hersteller ihn so fest, dass er die voraussichtliche Nutzungsdauer widerspiegelt; das Enddatum ist nach Art. 13 Abs. 19 CRA beim Kauf klar und verständlich anzugeben, mindestens mit Monat und Jahr.",
         "firstStep": "Erstellen Sie eine Support-Lifecycle-Policy, die für jede Produktkategorie den Mindest-Support-Zeitraum festlegt.",
         "title": "Produktsicherheits-Support-Zeitraum definieren"
       },
       "sl2": {
-        "description": "Richten Sie einen Prozess ein, um Kunden rechtzeitig über das Ende des Sicherheits-Supports zu informieren. Art. 13 Abs. 8 CRA verlangt, dass Nutzer frühzeitig gewarnt werden, wenn keine Updates mehr bereitgestellt werden.",
+        "description": "Richten Sie einen Prozess ein, um Kunden rechtzeitig über das Ende des Sicherheits-Supports zu informieren. Nach Art. 13 Abs. 19 CRA zeigt der Hersteller den Nutzern, sofern technisch machbar, eine Mitteilung an, dass das Ende des Unterstützungszeitraums erreicht ist.",
         "firstStep": "Definieren Sie eine Vorlaufzeit für End-of-Support-Ankündigungen (z.B. 12 Monate im Voraus).",
         "title": "End-of-Support-Kommunikation einrichten"
       },
       "sl3": {
         "checklist": "Sicherheitsanforderungen an Zulieferer definieren\nThird-Party-Komponenten auf Schwachstellen prüfen\nLieferketten-Risikoanalyse durchführen",
-        "description": "Erstellen Sie eine umfassende Lifecycle-Sicherheitsrichtlinie, die alle Phasen von der Entwicklung bis zum End-of-Life abdeckt. Art. 13 Abs. 8 CRA fordert ein durchgängiges Sicherheitskonzept über den gesamten Produktlebenszyklus.",
+        "description": "Erstellen Sie eine umfassende Lifecycle-Sicherheitsrichtlinie, die alle Phasen von der Entwicklung bis zum End-of-Life abdeckt. Der CRA verlangt, das Ergebnis der Risikobewertung in allen Phasen von der Planung bis zur Wartung zu berücksichtigen (Art. 13 Abs. 2) und Schwachstellen während des Unterstützungszeitraums wirksam zu behandeln (Art. 13 Abs. 8).",
         "firstStep": "Dokumentieren Sie alle Lifecycle-Phasen Ihrer Produkte (Development, Release, Maintenance, End-of-Life) mit Sicherheitsanforderungen.",
         "title": "Lifecycle-Sicherheitsrichtlinie erstellen"
       },
       "swm1": {
-        "description": "Implementieren Sie einen Prozess für koordinierte Schwachstellenoffenlegung (Coordinated Vulnerability Disclosure). Art. 13 Abs. 8 i.V.m. Anhang I Teil II Nr. 5 CRA verpflichtet Hersteller, Sicherheitsforschern einen sicheren Meldeweg bereitzustellen.",
+        "description": "Implementieren Sie einen Prozess für koordinierte Schwachstellenoffenlegung (Coordinated Vulnerability Disclosure). Anhang I Teil II CRA verlangt eine Strategie für die koordinierte Offenlegung von Schwachstellen (Nr. 5) und eine Kontaktadresse für die Meldung entdeckter Schwachstellen (Nr. 6).",
         "firstStep": "Legen Sie eine zentrale E-Mail-Adresse für Schwachstellenmeldungen fest (z.B. security@ihrefirma.de).",
         "title": "Koordinierte Schwachstellenoffenlegung einrichten"
       },
       "swm2": {
-        "description": "Erstellen Sie eine security.txt-Datei gemäß RFC 9116 und veröffentlichen Sie einen Sicherheitskontaktpunkt. Art. 13 Abs. 8 i.V.m. Anhang I Teil II Nr. 5 CRA fordert eine öffentlich dokumentierte Anlaufstelle für Schwachstellenmeldungen.",
+        "description": "Veröffentlichen Sie einen Sicherheitskontaktpunkt, zum Beispiel über eine security.txt-Datei nach RFC 9116. Der CRA verlangt eine Kontaktadresse für Schwachstellenmeldungen (Anhang I Teil II Nr. 6) und eine zentrale Anlaufstelle für Nutzer (Art. 13 Abs. 17); das Format security.txt schreibt er nicht vor.",
         "firstStep": "Erstellen Sie eine /.well-known/security.txt auf Ihrer Website mit Kontaktdaten und PGP-Key.",
         "title": "security.txt und Kontaktpunkt veröffentlichen"
       },
       "swm3": {
         "checklist": "SBOM (Software Bill of Materials) erstellen\nSchwachstellen-Scanning automatisieren\nKoordinierten Offenlegungsprozess einrichten",
-        "description": "Überwachen Sie kontinuierlich bekannte Schwachstellen in verwendeten Komponenten über CVE/NVD-Datenbanken. Art. 13 Abs. 8 i.V.m. Anhang I Teil II CRA verlangt, dass Hersteller aktiv über Schwachstellen in ihren Produkten informiert bleiben.",
+        "description": "Überwachen Sie kontinuierlich bekannte Schwachstellen in verwendeten Komponenten, zum Beispiel über CVE/NVD-Datenbanken. Anhang I Teil II CRA verlangt, Schwachstellen und Komponenten zu ermitteln und zu dokumentieren (Nr. 1), Schwachstellen unverzüglich zu behandeln und zu beheben (Nr. 2) und die Sicherheit des Produkts regelmäßig und wirksam zu testen und zu überprüfen (Nr. 3).",
         "firstStep": "Richten Sie einen automatisierten CVE-Feed für Ihre verwendeten Software-Komponenten ein (z.B. via NIST NVD API).",
         "title": "Schwachstellenüberwachung mit CVE/NVD aufbauen"
       },
       "um1": {
-        "description": "Implementieren Sie einen zuverlässigen Mechanismus zur Bereitstellung von Sicherheitsupdates über den gesamten Produktlebenszyklus. Art. 13 Abs. 8 CRA fordert, dass Sicherheitsupdates sicher und zeitnah verfügbar sind.",
+        "description": "Implementieren Sie einen zuverlässigen Mechanismus zur Bereitstellung von Sicherheitsupdates während des Unterstützungszeitraums. Anhang I Teil II CRA verlangt Mechanismen für die sichere Verbreitung von Aktualisierungen (Nr. 7) und die unverzügliche, grundsätzlich kostenlose Verbreitung von Sicherheitsaktualisierungen (Nr. 8).",
         "firstStep": "Prüfen Sie, ob Ihr Produkt einen automatischen oder manuellen Update-Mechanismus besitzt und dokumentieren Sie diesen.",
         "title": "Sicherheitsupdate-Mechanismus bereitstellen"
       },
       "um2": {
-        "description": "Trennen Sie Sicherheitsupdates von Funktionsupdates, damit kritische Patches schnell ausgerollt werden können. Art. 13 Abs. 8 CRA verlangt, dass Sicherheitsupdates unabhängig von Funktionserweiterungen verfügbar sind.",
+        "description": "Trennen Sie Sicherheitsupdates von Funktionsupdates, damit kritische Patches schnell ausgerollt werden können. Nach Anhang I Teil II Nr. 2 CRA müssen neue Sicherheitsaktualisierungen, soweit technisch machbar, getrennt von Funktionsaktualisierungen bereitgestellt werden.",
         "firstStep": "Definieren Sie eine Versionierungs- und Release-Strategie mit separaten Security-Patch-Versionen (z.B. Semantic Versioning mit Patch-Level für Security).",
         "title": "Sicherheitsupdates von Feature-Updates trennen"
       },
       "um3": {
         "checklist": "Update-Mechanismus für Sicherheitsupdates implementieren\n5-Jahre-Support-Zeitraum planen und dokumentieren\nAutomatische Update-Benachrichtigungen einrichten",
-        "description": "Legen Sie einen Sicherheits-Support-Zeitraum von mindestens 5 Jahren fest und kommunizieren Sie diesen. Art. 13 Abs. 8 CRA fordert eine angemessene Supportdauer für Sicherheitsupdates ab Inverkehrbringen.",
+        "description": "Legen Sie einen Unterstützungszeitraum von mindestens fünf Jahren fest und kommunizieren Sie diesen. Nach Art. 13 Abs. 8 CRA beträgt der Unterstützungszeitraum mindestens fünf Jahre; ist das Produkt voraussichtlich kürzer in Betrieb, muss er der voraussichtlichen Nutzungsdauer entsprechen.",
         "firstStep": "Dokumentieren Sie für jedes Ihrer Produkte mit digitalen Elementen den geplanten Sicherheits-Support-Zeitraum.",
         "title": "Support-Zeitraum definieren (mind. 5 Jahre)"
       },
       "vm1": {
-        "description": "Richten Sie einen Prozess ein, um aktiv ausgenutzte Schwachstellen innerhalb von 24 Stunden über die zentrale Meldeplattform an CSIRT (BSI) und ENISA zu melden. Art. 14 Abs. 3 CRA verpflichtet zusätzlich zur Meldung schwerwiegender Sicherheitsvorfälle.",
-        "firstStep": "Registrieren Sie sich im ENISA-Meldesystem und definieren Sie interne Eskalationswege für Schwachstellenmeldungen.",
+        "description": "Richten Sie einen Prozess ein, um aktiv ausgenutzte Schwachstellen über die einheitliche Meldeplattform gleichzeitig dem als Koordinator benannten CSIRT und der ENISA zu melden: Frühwarnung innerhalb von 24 Stunden, Meldung innerhalb von 72 Stunden (Art. 14 Abs. 1 und 2 CRA). Für schwerwiegende Sicherheitsvorfälle gilt die Meldepflicht nach Art. 14 Abs. 3 und 4 CRA.",
+        "firstStep": "Klären Sie, wie Sie Zugang zur einheitlichen Meldeplattform nach Art. 16 CRA erhalten, und definieren Sie interne Eskalationswege für Schwachstellenmeldungen.",
         "title": "Schwachstellenmeldung an CSIRT/ENISA innerhalb 24h einrichten"
       },
       "vm2": {
-        "description": "Erstellen Sie standardisierte Vorlagen und Prozesse für interne Schwachstellenmeldungen. Art. 14 Abs. 2 CRA fordert, dass Hersteller klar definierte Abläufe zur Bewertung und Meldung von Vorfällen haben.",
+        "description": "Erstellen Sie standardisierte Vorlagen und Prozesse für interne Schwachstellenmeldungen, damit die Fristen des Art. 14 Abs. 2 CRA eingehalten werden können: Frühwarnung innerhalb von 24 Stunden, Meldung innerhalb von 72 Stunden und Abschlussbericht spätestens 14 Tage, nachdem eine Korrektur- oder Risikominderungsmaßnahme zur Verfügung steht.",
         "firstStep": "Erstellen Sie eine Meldevorlage für Schwachstellen mit Feldern für CVE-ID, Schweregrad, Betroffene Produkte und geplante Maßnahmen.",
         "title": "Interne Meldevorlagen und -prozesse etablieren"
       },
       "vm3": {
         "checklist": "Meldeprozess für aktiv ausgenutzte Schwachstellen einrichten (Art. 14 CRA)\nENISA-Meldeplattform integrieren\n24h-Erstmeldung und 72h-Detailmeldung implementieren",
-        "description": "Implementieren Sie einen Prozess zur Information Ihrer Endnutzer über Schwachstellen in Ihren Produkten. Art. 14 Abs. 3 CRA fordert, dass Anwender zeitnah und verständlich über Sicherheitsrisiken informiert werden.",
+        "description": "Implementieren Sie einen Prozess zur Information Ihrer Endnutzer über Schwachstellen in Ihren Produkten. Nach Art. 14 Abs. 8 CRA informiert der Hersteller die betroffenen Nutzer über aktiv ausgenutzte Schwachstellen und schwerwiegende Sicherheitsvorfälle und erforderlichenfalls über Maßnahmen, die sie ergreifen können.",
         "firstStep": "Richten Sie einen Security-Newsletter oder Security-Advisory-Bereich auf Ihrer Website ein.",
         "title": "Endnutzer über Schwachstellen informieren"
       }
@@ -5561,18 +5561,18 @@
     },
     "recommendations": {
       "app1": {
-        "description": "Härten Sie Standardsoftware (Office, Browser, PDF-Reader) nach IT-Grundschutz-Baustein APP.1.1. Deaktivieren Sie Makros, aktivieren Sie Auto-Updates, entfernen Sie unnötige Features.",
+        "description": "Härten Sie Office-Produkte nach IT-Grundschutz-Baustein APP.1.1. Deaktivieren Sie Makros, aktivieren Sie Auto-Updates, entfernen Sie unnötige Features.",
         "firstStep": "Erstellen Sie eine Härtungsrichtlinie für Microsoft Office: Makros nur aus vertrauenswürdigen Quellen, Protected View aktiv.",
         "title": "Standardsoftware sicher einsetzen"
       },
       "app2": {
-        "description": "Sichern Sie Webbrowser nach IT-Grundschutz-Baustein APP.1.2: Updates automatisieren, Plugins einschränken, Safe Browsing aktivieren, zentrale Browser-Policies ausrollen.",
+        "description": "Sichern Sie Webbrowser (IT-Grundschutz-Baustein APP.1.2). Sinnvoll sind zum Beispiel: Updates automatisieren, Plugins einschränken, Safe Browsing aktivieren, zentrale Browser-Policies ausrollen.",
         "firstStep": "Deaktivieren Sie unsichere Browser-Plugins (Flash, Java) auf allen Clients und aktivieren Sie automatische Browser-Updates.",
         "title": "Webbrowser absichern"
       },
       "app3": {
         "checklist": "Anwendungssicherheit in Entwicklung integrieren\nWebanwendungen und APIs absichern\nDatenbanken und Verzeichnisdienste härten",
-        "description": "Sichern Sie Ihre Webanwendungen nach IT-Grundschutz-Baustein APP.3.1: Input-Validierung, Output-Encoding, sichere Session-Verwaltung, HTTPS erzwingen.",
+        "description": "Sichern Sie Ihre Webanwendungen (IT-Grundschutz-Baustein APP.3.1). Sinnvoll sind zum Beispiel: Input-Validierung, Output-Encoding, sichere Session-Verwaltung, HTTPS erzwingen.",
         "firstStep": "Führen Sie einen automatisierten Sicherheitsscan Ihrer wichtigsten Webanwendung durch (z.B. mit OWASP ZAP).",
         "title": "Webanwendungen absichern"
       },
@@ -5588,12 +5588,12 @@
       },
       "con3": {
         "checklist": "Konzepte und Vorgehensweisen dokumentieren\nDatenschutzkonzept integrieren\nKryptokonzept erstellen und umsetzen",
-        "description": "Erstellen Sie ein Konzept zur sicheren Löschung und Vernichtung von Daten und Datenträgern. Der IT-Grundschutz-Baustein CON.6 fordert definierte Verfahren zur Datenentsorgung.",
+        "description": "Erstellen Sie ein Konzept zur sicheren Löschung und Vernichtung von Daten und Datenträgern. Der IT-Grundschutz-Baustein CON.6 fordert, das Löschen und Vernichten von Informationen zu regeln (CON.6.A1).",
         "firstStep": "Dokumentieren Sie, wie ausgemusterte Festplatten, USB-Sticks und Altpapier mit vertraulichen Daten aktuell entsorgt werden.",
         "title": "Lösch- und Vernichtungskonzept erstellen"
       },
       "der1": {
-        "description": "Etablieren Sie Mechanismen zur Erkennung von Sicherheitsvorfällen nach IT-Grundschutz-Baustein DER.1: Log-Monitoring, Anomalieerkennung, Intrusion Detection.",
+        "description": "Etablieren Sie Mechanismen zur Erkennung von Sicherheitsvorfällen (IT-Grundschutz-Baustein DER.1). Sinnvoll sind zum Beispiel: Log-Monitoring, Anomalieerkennung, Intrusion Detection.",
         "firstStep": "Aktivieren Sie Logging auf allen kritischen Systemen (Server, Firewalls, Domain Controller) und definieren Sie, wo Logs gesammelt werden.",
         "title": "Sicherheitsereignis-Detektion aufbauen"
       },
@@ -5604,7 +5604,7 @@
       },
       "der3": {
         "checklist": "Detektion von Sicherheitsvorfällen aufbauen\nIncident-Response-Prozess implementieren\nForensische Fähigkeiten entwickeln",
-        "description": "Bereiten Sie Ihre Organisation auf forensische Untersuchungen vor nach IT-Grundschutz-Baustein DER.2.2 (Vorsorge für die IT-Forensik): Beweissicherung, Chain of Custody, Analyse-Tools.",
+        "description": "Bereiten Sie Ihre Organisation auf forensische Untersuchungen vor (IT-Grundschutz-Baustein DER.2.2, Vorsorge für die IT-Forensik). Sinnvoll sind zum Beispiel: Beweissicherung, Chain of Custody, Analyse-Tools.",
         "firstStep": "Definieren Sie, wer im Ernstfall befugt ist, Systeme für forensische Zwecke zu sichern, und beschaffen Sie ein Forensik-USB-Toolkit.",
         "title": "IT-Forensik-Fähigkeit aufbauen"
       },
@@ -5614,29 +5614,29 @@
         "title": "ICS/OT-Sicherheitsstrategie etablieren"
       },
       "ind2": {
-        "description": "Sichern Sie speicherprogrammierbare Steuerungen (SPS/PLC) nach IT-Grundschutz-Baustein IND.2.1: Firmware-Updates, Netzwerksegmentierung, Zugriffsschutz, Projektdatei-Backup.",
+        "description": "Sichern Sie speicherprogrammierbare Steuerungen (SPS/PLC; IT-Grundschutz-Bausteine IND.2.1 und IND.2.2). Sinnvoll sind zum Beispiel: Firmware-Updates, Netzwerksegmentierung, Zugriffsschutz, Projektdatei-Backup.",
         "firstStep": "Inventarisieren Sie alle SPS/PLC mit Hersteller, Modell und Firmware-Version und prüfen Sie verfügbare Updates.",
         "title": "SPS/PLC absichern"
       },
       "ind3": {
         "checklist": "Industrielle Steuerungssysteme (ICS/SCADA) absichern\nOT-Netzwerke segmentieren und überwachen\nSicherheit von IoT-Geräten gewährleisten",
-        "description": "Sichern Sie sicherheitsgerichtete Systeme (Safety Instrumented Systems, SIS) nach IT-Grundschutz-Baustein IND.2.7: Strikte Trennung von Steuerung und Safety, redundante Auslegung, regelmäßige Tests.",
+        "description": "Sichern Sie sicherheitsgerichtete Systeme (Safety Instrumented Systems, SIS) (IT-Grundschutz-Baustein IND.2.7). Sinnvoll sind zum Beispiel: Strikte Trennung von Steuerung und Safety, redundante Auslegung, regelmäßige Tests.",
         "firstStep": "Prüfen Sie, ob Ihre SIS-Systeme physisch und logisch von der Produktionssteuerung getrennt sind.",
         "title": "Safety Instrumented Systems absichern"
       },
       "inf1": {
-        "description": "Etablieren Sie physische Sicherheitsmaßnahmen nach IT-Grundschutz-Baustein INF.1: Zutrittskontrolle, Alarmanlage, Schließkonzept, Besuchermanagement.",
+        "description": "Etablieren Sie physische Sicherheitsmaßnahmen (IT-Grundschutz-Baustein INF.1). Sinnvoll sind zum Beispiel: Zutrittskontrolle, Alarmanlage, Schließkonzept, Besuchermanagement.",
         "firstStep": "Erstellen Sie ein Schließkonzept: Wer hat Schlüssel/Zutrittskarten für welche Bereiche? Dokumentieren Sie Zugangsberechtigungen.",
         "title": "Gebäudesicherheit gewährleisten"
       },
       "inf2": {
-        "description": "Sichern Sie Rechenzentrum oder Serverraum nach IT-Grundschutz-Baustein INF.2: Klimatisierung, USV, Brandschutz, Zugangskontrolle, Überwachung.",
+        "description": "Sichern Sie Rechenzentrum oder Serverraum (IT-Grundschutz-Baustein INF.2). Sinnvoll sind zum Beispiel: Klimatisierung, USV, Brandschutz, Zugangskontrolle, Überwachung.",
         "firstStep": "Prüfen Sie, ob Ihr Serverraum über eine unterbrechungsfreie Stromversorgung (USV) verfügt und führen Sie einen Belastungstest durch.",
         "title": "Rechenzentrum/Serverraum absichern"
       },
       "inf3": {
         "checklist": "Gebäude und Räume physisch absichern\nRechenzentrum-Schutz umsetzen\nVerkabelung und Infrastruktur dokumentieren",
-        "description": "Schützen Sie technische Räume (Netzwerkverteiler, Patchräume) nach IT-Grundschutz-Baustein INF.5: Verschlossen, klimatisiert, Zutrittskontrolle, dokumentierte Verkabelung.",
+        "description": "Schützen Sie technische Räume (Netzwerkverteiler, Patchräume) (IT-Grundschutz-Baustein INF.5). Sinnvoll sind zum Beispiel: Verschlossen, klimatisiert, Zutrittskontrolle, dokumentierte Verkabelung.",
         "firstStep": "Stellen Sie sicher, dass alle Netzwerkverteiler verschlossen sind und nur autorisierte Personen Zugang haben.",
         "title": "Technische Räume schützen"
       },
@@ -5646,7 +5646,7 @@
         "title": "Leitlinie und ISMS nach BSI-Standard 200-1 aufbauen"
       },
       "isms2": {
-        "description": "Benennen Sie einen Informationssicherheitsbeauftragten (ISB) und verankern Sie die Verantwortung auf Managementebene. BSI-Standard 200-1 fordert klare Zuständigkeiten und Eskalationswege für Informationssicherheit.",
+        "description": "Benennen Sie einen Informationssicherheitsbeauftragten (ISB) und verankern Sie die Verantwortung auf Managementebene. Nach ISMS.1.A4 muss die Institutionsleitung einen oder eine ISB benennen, mit angemessenen Ressourcen ausstatten und ihm oder ihr die Möglichkeit einräumen, bei Bedarf direkt an sie zu berichten.",
         "firstStep": "Benennen Sie formal einen Informationssicherheitsbeauftragten (ISB) und kommunizieren Sie dessen Rolle an alle Mitarbeitenden.",
         "title": "IS-Managementverantwortung zuweisen"
       },
@@ -5657,18 +5657,18 @@
         "title": "Risikoanalyse nach BSI-Standard 200-3 durchführen"
       },
       "net1": {
-        "description": "Segmentieren Sie Ihr Netzwerk nach IT-Grundschutz-Baustein NET.1.1: VLANs für verschiedene Sicherheitszonen, DMZ für externe Dienste, Zugriffskontrollen zwischen Segmenten.",
+        "description": "Segmentieren Sie Ihr Netzwerk (IT-Grundschutz-Baustein NET.1.1). Sinnvoll sind zum Beispiel: VLANs für verschiedene Sicherheitszonen, DMZ für externe Dienste, Zugriffskontrollen zwischen Segmenten.",
         "firstStep": "Zeichnen Sie Ihre aktuelle Netzwerkarchitektur auf und identifizieren Sie, welche Systeme in unterschiedliche Sicherheitszonen gehören.",
         "title": "Netzwerkarchitektur und Segmentierung umsetzen"
       },
       "net2": {
-        "description": "Härten Sie Netzwerkkomponenten nach IT-Grundschutz-Baustein NET.3.1: Standardpasswörter ändern, unnötige Dienste deaktivieren, Management-Zugriff absichern, Logging aktivieren.",
+        "description": "Härten Sie Netzwerkkomponenten (IT-Grundschutz-Baustein NET.3.1). Sinnvoll sind zum Beispiel: Standardpasswörter ändern, unnötige Dienste deaktivieren, Management-Zugriff absichern, Logging aktivieren.",
         "firstStep": "Ändern Sie alle Standardpasswörter auf Routern und Switches und deaktivieren Sie Telnet (nur SSH verwenden).",
         "title": "Router und Switches härten"
       },
       "net3": {
         "checklist": "Netzwerksegmentierung umsetzen\nFirewall-Regelwerke prüfen und optimieren\nVPN und WLAN absichern",
-        "description": "Sichern Sie Telekommunikationsanlagen nach IT-Grundschutz-Baustein NET.4.1: Firmware-Updates, starke Authentifizierung, Netzwerksegmentierung für VoIP, Verschlüsselung.",
+        "description": "Sichern Sie Telekommunikationsanlagen (IT-Grundschutz-Baustein NET.4.1). Sinnvoll sind zum Beispiel: Firmware-Updates, starke Authentifizierung, Netzwerksegmentierung für VoIP, Verschlüsselung.",
         "firstStep": "Prüfen Sie, ob Ihre TK-Anlage über das Internet erreichbar ist, und beschränken Sie den Zugriff auf notwendige IP-Adressen.",
         "title": "TK-Anlagen absichern"
       },
@@ -5678,7 +5678,7 @@
         "title": "Patch- und Update-Management etablieren"
       },
       "ops2": {
-        "description": "Implementieren Sie mehrstufigen Malware-Schutz nach IT-Grundschutz-Baustein OPS.1.1.4: Virenscanner, Application Whitelisting, E-Mail-Filterung, Verhaltensanalyse.",
+        "description": "Implementieren Sie mehrstufigen Malware-Schutz (IT-Grundschutz-Baustein OPS.1.1.4). Sinnvoll sind zum Beispiel: Virenscanner, Application Whitelisting, E-Mail-Filterung, Verhaltensanalyse.",
         "firstStep": "Prüfen Sie, ob auf allen Clients und Servern ein aktueller Virenscanner mit automatischen Updates aktiv ist.",
         "title": "Malware-Schutz implementieren"
       },
@@ -5689,34 +5689,34 @@
         "title": "Archivierung etablieren"
       },
       "orp1": {
-        "description": "Erstellen Sie verbindliche Sicherheitsrichtlinien für alle relevanten Bereiche (Passwörter, Zugriffe, mobile Geräte etc.). Der IT-Grundschutz-Baustein ORP.1 fordert dokumentierte und kommunizierte Regelungen.",
+        "description": "Erstellen Sie verbindliche Sicherheitsrichtlinien für alle relevanten Bereiche (Passwörter, Zugriffe, mobile Geräte etc.). Der IT-Grundschutz-Baustein ORP.1 fordert verbindliche Regelungen für die Informationssicherheit; Änderungen müssen allen Mitarbeitenden bekannt gegeben werden (ORP.1.A1).",
         "firstStep": "Erstellen Sie eine Passwort-Richtlinie mit Mindestlänge und Regeln für den Passwortwechsel bei Verdacht auf Kompromittierung – ein regelmäßiger Wechsel ohne Anlass wird im IT-Grundschutz nicht mehr gefordert.",
         "title": "Sicherheitsrichtlinien und Regelungen erstellen"
       },
       "orp2": {
-        "description": "Etablieren Sie Sicherheitsmaßnahmen für Personal: Verpflichtungserklärungen, Vertraulichkeitsvereinbarungen, geregelte Einarbeitung und Austrittsprozesse. Der IT-Grundschutz-Baustein ORP.2 fordert strukturierte Personal-Sicherheitsprozesse.",
+        "description": "Etablieren Sie Sicherheitsmaßnahmen für Personal: Verpflichtungserklärungen, Vertraulichkeitsvereinbarungen, geregelte Einarbeitung und Austrittsprozesse. Der IT-Grundschutz-Baustein ORP.2 fordert unter anderem eine geregelte Einarbeitung (ORP.2.A1), eine geregelte Verfahrensweise beim Weggang (ORP.2.A2) und Vertraulichkeitsvereinbarungen mit Fremdpersonal (ORP.2.A5).",
         "firstStep": "Erstellen Sie eine Verpflichtungserklärung zur Informationssicherheit, die neue Mitarbeitende bei Eintritt unterschreiben.",
         "title": "Personalsicherheitsmaßnahmen implementieren"
       },
       "orp3": {
         "checklist": "Organisatorische Rahmenbedingungen für IS definieren\nRegelungen für Mitarbeiter und externe Dienstleister\nSchulungs- und Sensibilisierungsprogramm aufbauen",
-        "description": "Etablieren Sie ein kontinuierliches Schulungs- und Sensibilisierungsprogramm für alle Mitarbeitenden. Der IT-Grundschutz-Baustein ORP.3 fordert regelmäßige Awareness-Maßnahmen zu aktuellen Bedrohungen.",
+        "description": "Etablieren Sie ein kontinuierliches Schulungs- und Sensibilisierungsprogramm für alle Mitarbeitenden. Der IT-Grundschutz-Baustein ORP.3 fordert, dass alle Mitarbeitenden in den sicheren Umgang mit IT eingewiesen und sensibilisiert werden (ORP.3.A3).",
         "firstStep": "Planen Sie eine erste Security-Awareness-Schulung für alle Mitarbeitenden (z.B. Phishing-Awareness).",
         "title": "Security-Awareness-Programm aufbauen"
       },
       "sys1": {
-        "description": "Härten Sie Server nach IT-Grundschutz-Baustein SYS.1.1: Minimale Installation, unnötige Dienste deaktivieren, Härtungsbenchmarks (CIS) anwenden, Updates automatisieren.",
+        "description": "Härten Sie Server (IT-Grundschutz-Baustein SYS.1.1). Sinnvoll sind zum Beispiel: Minimale Installation, unnötige Dienste deaktivieren, Härtungsbenchmarks (CIS) anwenden, Updates automatisieren.",
         "firstStep": "Erstellen Sie eine Checkliste mit allen laufenden Diensten auf Ihrem wichtigsten Server und prüfen Sie, welche wirklich benötigt werden.",
         "title": "Server härten"
       },
       "sys2": {
-        "description": "Sichern Sie Client-Systeme nach IT-Grundschutz-Baustein SYS.2.1: Vollverschlüsselung, sichere Baseline-Konfiguration, automatisches Patching, lokale Admin-Rechte entfernen.",
+        "description": "Sichern Sie Client-Systeme (IT-Grundschutz-Baustein SYS.2.1). Sinnvoll sind zum Beispiel: Vollverschlüsselung, sichere Baseline-Konfiguration, automatisches Patching, lokale Admin-Rechte entfernen.",
         "firstStep": "Aktivieren Sie BitLocker-Festplattenverschlüsselung auf allen Windows-Laptops oder FileVault auf macOS.",
         "title": "Clients absichern"
       },
       "sys3": {
         "checklist": "Server und Clients nach Grundschutz härten\nMobile Endgeräte absichern (MDM)\nVirtualisierung und Cloud-Nutzung absichern",
-        "description": "Implementieren Sie Mobile Device Management (MDM) nach IT-Grundschutz-Baustein SYS.3.2.2: Geräteverschlüsselung, Remote Wipe, App-Whitelisting, Compliance-Checks.",
+        "description": "Implementieren Sie Mobile Device Management (MDM) (IT-Grundschutz-Baustein SYS.3.2.2). Sinnvoll sind zum Beispiel: Geräteverschlüsselung, Remote Wipe, App-Whitelisting, Compliance-Checks.",
         "firstStep": "Evaluieren Sie MDM-Lösungen (z.B. Microsoft Intune, Jamf, MobileIron) und führen Sie einen Piloten mit 10 Geräten durch.",
         "title": "Mobile Geräte absichern (MDM)"
       }
@@ -9611,7 +9611,7 @@
       },
       "dev2": {
         "title": "C5-Audit-Programm mit unabhängiger Prüfung vorbereiten",
-        "description": "Bereiten Sie sich auf eine formale C5-Attestierung durch einen unabhängigen Wirtschaftsprüfer vor. Führen Sie regelmäßig interne Audits und Penetrationstests durch. Etablieren Sie einen Prozess zur Nachverfolgung und zeitnahen Behebung von Findings.",
+        "description": "Bereiten Sie sich auf eine formale C5-Prüfung durch einen unabhängigen Prüfer vor. Führen Sie regelmäßig interne Audits und Penetrationstests durch. Etablieren Sie einen Prozess zur Nachverfolgung und zeitnahen Behebung von Findings.",
         "firstStep": "Führen Sie eine C5-Self-Assessment-Gap-Analyse durch, um die größten Lücken vor einem formalen Audit zu identifizieren und zu priorisieren.",
         "checklist": "- C5-Self-Assessment durchgeführt\n- Gap-Analyse dokumentiert\n- Remediation-Plan erstellt\n- Penetrationstest beauftragt\n- Schwachstellenscans regelmäßig\n- Finding-Tracking-Prozess\n- Wirtschaftsprüfer für C5-Audit ausgewählt\n- Typ-1-Bericht geplant"
       }
@@ -14905,8 +14905,8 @@
     "recommendations": {
       "au1": {
         "title": "Moderne Passwort-Policy einführen",
-        "description": "Implementieren Sie NIST-konforme Passwort-Richtlinien: Mindestlänge 12 Zeichen, Leak-Check, kein erzwungener Wechsel.",
-        "firstStep": "Prüfen Sie Ihre aktuelle Passwort-Policy gegen NIST SP 800-63B."
+        "description": "Richten Sie Ihre Passwort-Richtlinien an OWASP ASVS V6.2 aus: mindestens 8 Zeichen, empfohlen 15 (V6.2.1), Abgleich mit kompromittierten Passwörtern (V6.2.12), kein erzwungener regelmäßiger Wechsel (V6.2.10).",
+        "firstStep": "Prüfen Sie Ihre aktuelle Passwort-Policy gegen ASVS 5.0.0, Abschnitt V6.2."
       },
       "au2": {
         "title": "MFA flächendeckend aktivieren",
