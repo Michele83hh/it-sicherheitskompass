@@ -105,7 +105,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     descriptionKey: 'owasp-asvs.recommendations.iv2.description',
     firstStepKey: 'owasp-asvs.recommendations.iv2.firstStep',
     legalReference: 'ASVS 5.0.0 V1.2.4',
-    owaspReference: 'OWASP Top 10 A03:2021, CWE-116',
+    owaspReference: 'OWASP Top 10 A03:2021, CWE-89',
   },
 
   // ============================================================
@@ -131,7 +131,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     descriptionKey: 'owasp-asvs.recommendations.cr2.description',
     firstStepKey: 'owasp-asvs.recommendations.cr2.firstStep',
     legalReference: 'ASVS 5.0.0 V11.4.2',
-    owaspReference: 'OWASP Top 10 A02:2021, CWE-320',
+    owaspReference: 'OWASP Top 10 A02:2021, CWE-916',
   },
 
   // ============================================================
@@ -146,7 +146,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     descriptionKey: 'owasp-asvs.recommendations.el1.description',
     firstStepKey: 'owasp-asvs.recommendations.el1.firstStep',
     legalReference: 'ASVS 5.0.0 V16.5.1',
-    owaspReference: 'OWASP Top 10 A09:2021, CWE-532',
+    owaspReference: 'OWASP Top 10 A04:2021, CWE-209',
   },
   {
     id: 'owasp-rec-el-2',

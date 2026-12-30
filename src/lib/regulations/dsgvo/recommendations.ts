@@ -35,7 +35,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     descriptionKey: 'dsgvo.recommendations.dsfa2.description',
     firstStepKey: 'dsgvo.recommendations.dsfa2.firstStep',
     legalReference: 'Art. 35 Abs. 4 DSGVO',
-    dsbReference: 'BfDI DSFA-Muss-Liste',
+    dsbReference: 'DSK DSFA-Muss-Liste (Version 1.1)',
   },
   {
     id: 'rec-dsfa-3',
@@ -160,7 +160,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     descriptionKey: 'dsgvo.recommendations.br3.description',
     firstStepKey: 'dsgvo.recommendations.br3.firstStep',
     legalReference: 'Art. 17, 20 DSGVO, §35 BDSG',
-    dsbReference: 'DSK-Kurzpapier Nr. 11 (Loeschung)',
+    dsbReference: 'DSK-Kurzpapier Nr. 11 (Recht auf Löschung)',
   },
 
   // ============================================================
@@ -175,7 +175,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     descriptionKey: 'dsgvo.recommendations.dv1.description',
     firstStepKey: 'dsgvo.recommendations.dv1.firstStep',
     legalReference: 'Art. 33 Abs. 1, Art. 83 Abs. 4 lit. a DSGVO',
-    dsbReference: 'DSK-Kurzpapier Nr. 18 (Datenpannenmeldung)',
+    dsbReference: 'EDSA Leitlinien 9/2022 (Meldung von Verletzungen des Schutzes personenbezogener Daten)',
   },
   {
     id: 'rec-dv-2',
@@ -186,7 +186,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     descriptionKey: 'dsgvo.recommendations.dv2.description',
     firstStepKey: 'dsgvo.recommendations.dv2.firstStep',
     legalReference: 'Art. 33 Abs. 5 DSGVO',
-    dsbReference: 'DSK-Kurzpapier Nr. 18',
+    dsbReference: 'EDSA Leitlinien 9/2022 (Meldung von Verletzungen des Schutzes personenbezogener Daten)',
   },
   {
     id: 'rec-dv-3',
@@ -197,7 +197,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     descriptionKey: 'dsgvo.recommendations.dv3.description',
     firstStepKey: 'dsgvo.recommendations.dv3.firstStep',
     legalReference: 'Art. 33-34 DSGVO',
-    dsbReference: 'DSK-Kurzpapier Nr. 18',
+    dsbReference: 'EDSA Leitlinien 9/2022 (Meldung von Verletzungen des Schutzes personenbezogener Daten)',
     checklistKey: 'dsgvo.recommendations.dv3.checklist',
   },
 
@@ -261,7 +261,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     descriptionKey: 'dsgvo.recommendations.dt2.description',
     firstStepKey: 'dsgvo.recommendations.dt2.firstStep',
     legalReference: 'Art. 45, Art. 46 Abs. 2 lit. c DSGVO',
-    dsbReference: 'EDSA Empfehlungen 01/2020 (Schrems II)',
+    dsbReference: 'EDSA Empfehlungen 01/2020, Durchführungsbeschluss (EU) 2021/914',
   },
   {
     id: 'rec-dt-3',
@@ -288,7 +288,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     descriptionKey: 'dsgvo.recommendations.tom1.description',
     firstStepKey: 'dsgvo.recommendations.tom1.firstStep',
     legalReference: 'Art. 32 Abs. 1 DSGVO',
-    dsbReference: 'SDM-Methodik V3.0 (Standard-Datenschutzmodell)',
+    dsbReference: 'Standard-Datenschutzmodell (SDM) Version 3.1',
   },
   {
     id: 'rec-tom-2',
@@ -299,7 +299,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     descriptionKey: 'dsgvo.recommendations.tom2.description',
     firstStepKey: 'dsgvo.recommendations.tom2.firstStep',
     legalReference: 'Art. 32 Abs. 1 lit. a, Art. 34 Abs. 3 lit. a DSGVO',
-    dsbReference: 'SDM-Methodik V3.0',
+    dsbReference: 'Standard-Datenschutzmodell (SDM) Version 3.1',
   },
   {
     id: 'rec-tom-3',
@@ -310,7 +310,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     descriptionKey: 'dsgvo.recommendations.tom3.description',
     firstStepKey: 'dsgvo.recommendations.tom3.firstStep',
     legalReference: 'Art. 32 Abs. 1 lit. d DSGVO',
-    dsbReference: 'SDM-Methodik V3.0',
+    dsbReference: 'Standard-Datenschutzmodell (SDM) Version 3.1',
     checklistKey: 'dsgvo.recommendations.tom3.checklist',
   },
 

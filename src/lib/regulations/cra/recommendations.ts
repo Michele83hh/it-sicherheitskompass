@@ -58,7 +58,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     descriptionKey: 'cra.recommendations.swm1.description',
     firstStepKey: 'cra.recommendations.swm1.firstStep',
     legalReference: 'Art. 13 Abs. 8 CRA, Anhang I Teil II Nr. 5, 6',
-    standardReference: 'ISO/IEC 30111, ISO/IEC 29147',
+    standardReference: 'ISO/IEC 29147',
   },
   {
     id: 'rec-swm-2',
@@ -80,7 +80,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     descriptionKey: 'cra.recommendations.swm3.description',
     firstStepKey: 'cra.recommendations.swm3.firstStep',
     legalReference: 'Art. 13 Abs. 8 CRA, Anhang I Teil II Nr. 1-3',
-    standardReference: 'CVE/NVD',
+    standardReference: 'Anhang I Teil II CRA',
     checklistKey: 'cra.recommendations.swm3.checklist',
   },
 
@@ -116,7 +116,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     descriptionKey: 'cra.recommendations.sbom3.description',
     firstStepKey: 'cra.recommendations.sbom3.firstStep',
     legalReference: 'Art. 13 Abs. 8 CRA, Anhang I Teil II Nr. 1',
-    standardReference: 'NTIA SBOM, VEX (Vulnerability Exploitability eXchange)',
+    standardReference: 'NTIA SBOM Minimum Elements',
     checklistKey: 'cra.recommendations.sbom3.checklist',
   },
 
@@ -166,7 +166,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     descriptionKey: 'cra.recommendations.dok1.description',
     firstStepKey: 'cra.recommendations.dok1.firstStep',
     legalReference: 'Art. 28 CRA, Anhang V',
-    standardReference: 'EN ISO/IEC 17050-1',
+    standardReference: 'Anhang V CRA',
   },
   {
     id: 'rec-dok-2',
@@ -188,7 +188,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     descriptionKey: 'cra.recommendations.dok3.description',
     firstStepKey: 'cra.recommendations.dok3.firstStep',
     legalReference: 'Art. 13 Abs. 18 CRA, Anhang II',
-    standardReference: 'EN ISO/IEC 17050-1, Anhang VII CRA',
+    standardReference: 'Anhang II CRA',
     checklistKey: 'cra.recommendations.dok3.checklist',
   },
 
@@ -202,7 +202,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     descriptionKey: 'cra.recommendations.vm1.description',
     firstStepKey: 'cra.recommendations.vm1.firstStep',
     legalReference: 'Art. 14 Abs. 1-4, Art. 16 CRA',
-    standardReference: 'ENISA Reporting Guidelines',
+    standardReference: 'Art. 14, Art. 16 CRA',
   },
   {
     id: 'rec-vm-2',
@@ -213,7 +213,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     descriptionKey: 'cra.recommendations.vm2.description',
     firstStepKey: 'cra.recommendations.vm2.firstStep',
     legalReference: 'Art. 14 Abs. 2 CRA',
-    standardReference: 'ENISA Reporting Guidelines, CSIRT Network',
+    standardReference: 'Art. 14, Art. 16 CRA',
   },
   {
     id: 'rec-vm-3',
@@ -224,7 +224,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     descriptionKey: 'cra.recommendations.vm3.description',
     firstStepKey: 'cra.recommendations.vm3.firstStep',
     legalReference: 'Art. 14 Abs. 8 CRA',
-    standardReference: 'ENISA Reporting Guidelines',
+    standardReference: 'Art. 14, Art. 16 CRA',
     checklistKey: 'cra.recommendations.vm3.checklist',
   },
 
@@ -238,7 +238,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     descriptionKey: 'cra.recommendations.konf1.description',
     firstStepKey: 'cra.recommendations.konf1.firstStep',
     legalReference: 'Art. 32 CRA, Anhang VIII',
-    standardReference: 'EN ISO/IEC 17065, Anhang VIII CRA',
+    standardReference: 'Anhang VIII CRA',
   },
   {
     id: 'rec-konf-2',
@@ -260,7 +260,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     descriptionKey: 'cra.recommendations.konf3.description',
     firstStepKey: 'cra.recommendations.konf3.firstStep',
     legalReference: 'Art. 32 Abs. 2-4 CRA, Anhang VIII',
-    standardReference: 'EN ISO/IEC 17065, EU-Typenpruefung',
+    standardReference: 'Anhang VIII CRA',
     checklistKey: 'cra.recommendations.konf3.checklist',
   },
 

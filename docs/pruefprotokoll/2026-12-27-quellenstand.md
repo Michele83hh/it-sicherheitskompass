@@ -164,3 +164,5 @@ Geändert sind 101 Empfehlungen im Text (de und en) und 93 Fundstellenfelder. Wo
 `npx tsc --noEmit -p .` ohne Ausgabe, `npx vitest run` 134 bestanden. Im Browser nach Neustart des Dev-Servers: KRITIS-Ergebnisseite deutsch und englisch mit Testantworten geladen, neue Texte sichtbar, alte nicht, kein `MISSING_MESSAGE`.
 
 **Nicht geprüft:** die nicht angezeigten Felder `rtaReference`, `dsbReference`, `standardReference`, `owaspReference`; die Aussagen zu Standardvertragsklauseln und Einzelfallprüfung (`dt2`, `dt3`) gegen EDSA-Empfehlungen 01/2020 und Beschluss (EU) 2021/914; BSI-Standard 200-4 und TR-02102 inhaltlich (nur ihre Existenz); die Grundschutz-Beispiellisten Punkt für Punkt; die C5-Kriterien im Volltext (nur ID und Titel); Zahlen des Tools in „Erster Schritt“ (zum Beispiel „halbjährlich“, „Top 5“); Ergebnisseiten der anderen acht Regelwerke im Browser. Die Empfehlungen zu ISO 27001, ISO 22301, PCI DSS, CIS und SOC 2 bleiben ungeprüft, weil die Normtexte fehlen.
+
+**Nachgeholt am 30.12.2026:** nicht angezeigte Felder, `dt2`/`dt3`, Grundschutz-Listen, C5 im Volltext und die Ergebnisseiten – siehe `2026-12-30-nachpruefung-empfehlungen.md`.

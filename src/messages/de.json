@@ -2642,7 +2642,7 @@
       "dsfa2": {
         "title": "DSFA-Positiv- und Negativliste der Aufsichtsbehörde prüfen",
         "description": "Gleichen Sie Ihre Verarbeitungstätigkeiten mit der Liste der Verarbeitungsvorgänge ab, für die nach Art. 35 Abs. 4 DSGVO eine DSFA durchzuführen ist (Muss-Liste der deutschen Aufsichtsbehörden). Eine Liste DSFA-freier Vorgänge nach Art. 35 Abs. 5 DSGVO ist freiwillig.",
-        "firstStep": "Rufen Sie die DSFA-Liste Ihrer Landesdatenschutzbehörde auf (z.B. DSK-Positivliste) und gleichen Sie Ihre Verarbeitungen ab."
+        "firstStep": "Rufen Sie die DSFA-Liste Ihrer Datenschutzaufsichtsbehörde auf (z. B. die DSFA-Muss-Liste der Datenschutzkonferenz) und gleichen Sie Ihre Verarbeitungen ab."
       },
       "dsfa3": {
         "title": "Systematische DSFA-Methodik etablieren",
@@ -2657,13 +2657,13 @@
       },
       "dt2": {
         "title": "Standardvertragsklauseln oder Angemessenheitsbeschlüsse implementieren",
-        "description": "Sichern Sie Drittlandtransfers ab: durch einen Angemessenheitsbeschluss der EU-Kommission (Art. 45 DSGVO) oder durch geeignete Garantien wie Standardvertragsklauseln (Art. 46 Abs. 2 lit. c DSGVO). Prüfen Sie bei Standardvertragsklauseln zusätzlich im Einzelfall, ob das Schutzniveau im Drittland eingehalten werden kann.",
-        "firstStep": "Schließen Sie mit allen Drittland-Dienstleistern die aktuellen EU-Standardvertragsklauseln (2021) ab oder prüfen Sie Angemessenheitsbeschlüsse."
+        "description": "Sichern Sie Drittlandtransfers ab: durch einen Angemessenheitsbeschluss der EU-Kommission (Art. 45 DSGVO) oder durch geeignete Garantien wie Standardvertragsklauseln (Art. 46 Abs. 2 lit. c DSGVO). Prüfen Sie bei Standardvertragsklauseln zusätzlich, ob Rechtsvorschriften und Gepflogenheiten im Drittland den Datenimporteur an der Einhaltung der Klauseln hindern (Klausel 14 der Standardvertragsklauseln; EDSA-Empfehlungen 01/2020, Schritt 3).",
+        "firstStep": "Prüfen Sie für jedes Drittland, ob ein Angemessenheitsbeschluss vorliegt; schließen Sie andernfalls mit den Dienstleistern die Standardvertragsklauseln nach dem Durchführungsbeschluss (EU) 2021/914 ab."
       },
       "dt3": {
         "title": "Transfer Impact Assessment durchführen",
-        "description": "Führen Sie für jeden Drittlandtransfer ein Transfer Impact Assessment (TIA) durch (nach dem Schrems-II-Urteil und den EDSA-Empfehlungen 01/2020 bei Transfers auf Basis von Art. 46 DSGVO). Dies bewertet, ob das Datenschutzniveau im Zielland durch zusätzliche Maßnahmen (z.B. Verschlüsselung) auf EU-Niveau angehoben werden kann.",
-        "firstStep": "Wählen Sie Ihre kritischsten Drittlandtransfers aus und prüfen Sie anhand der EDSA-Empfehlungen, ob staatlicher Zugriff im Zielland möglich ist.",
+        "description": "Beurteilen Sie für Übermittlungen, die auf ein Instrument nach Art. 46 DSGVO gestützt sind (z. B. Standardvertragsklauseln), ob Rechtsvorschriften oder Praktiken des Drittlands die Wirksamkeit der Garantien beeinträchtigen (EDSA-Empfehlungen 01/2020, Schritt 3; hier als Transfer Impact Assessment bezeichnet, der EDSA verwendet diesen Begriff nicht). Ist das der Fall, sind zusätzliche Maßnahmen (z. B. Verschlüsselung) zu ergreifen oder die Übermittlung ist auszusetzen (Schritt 4). Liegt ein Angemessenheitsbeschluss nach Art. 45 DSGVO vor, genügt es zu überwachen, dass er weiterhin gilt (Schritt 2).",
+        "firstStep": "Wählen Sie Ihre kritischsten Übermittlungen auf Grundlage von Art. 46 DSGVO aus und prüfen Sie anhand der EDSA-Empfehlungen 01/2020, ob Rechtsvorschriften oder Praktiken des Ziellands, etwa behördliche Zugriffe, die Garantien beeinträchtigen.",
         "checklist": "Drittlandtransfers identifizieren und dokumentieren\nAngemessenheitsbeschlüsse und Standardvertragsklauseln prüfen\nTransfer Impact Assessment (TIA) durchführen"
       },
       "dv1": {
@@ -5566,13 +5566,13 @@
         "title": "Standardsoftware sicher einsetzen"
       },
       "app2": {
-        "description": "Sichern Sie Webbrowser (IT-Grundschutz-Baustein APP.1.2). Sinnvoll sind zum Beispiel: Updates automatisieren, Plugins einschränken, Safe Browsing aktivieren, zentrale Browser-Policies ausrollen.",
-        "firstStep": "Deaktivieren Sie unsichere Browser-Plugins (Flash, Java) auf allen Clients und aktivieren Sie automatische Browser-Updates.",
+        "description": "Sichern Sie Webbrowser (IT-Grundschutz-Baustein APP.1.2). Sinnvoll sind zum Beispiel: Sandboxing und isolierte Ausführung von Plug-ins und Erweiterungen (APP.1.2.A1), verschlüsselte Kommunikation (A2), vertrauenswürdige Zertifikate (A3), bei erhöhtem Schutzbedarf die Überprüfung aufgerufener Adressen auf schädliche Inhalte (A11).",
+        "firstStep": "Prüfen Sie, ob die eingesetzten Webbrowser Sandboxing bieten und Plug-ins und Erweiterungen in isolierten Bereichen ausführen (APP.1.2.A1).",
         "title": "Webbrowser absichern"
       },
       "app3": {
         "checklist": "Anwendungssicherheit in Entwicklung integrieren\nWebanwendungen und APIs absichern\nDatenbanken und Verzeichnisdienste härten",
-        "description": "Sichern Sie Ihre Webanwendungen (IT-Grundschutz-Baustein APP.3.1). Sinnvoll sind zum Beispiel: Input-Validierung, Output-Encoding, sichere Session-Verwaltung, HTTPS erzwingen.",
+        "description": "Sichern Sie Ihre Webanwendungen (IT-Grundschutz-Baustein APP.3.1). Sinnvoll sind zum Beispiel: sichere Eingabevalidierung und Ausgabekodierung sowie sicheres Session-Management als Anforderungen bei der Beschaffung (APP.3.1.A9), restriktive HTTP-Header wie Content-Security-Policy und Strict-Transport-Security (A21), Penetrationstests (A22).",
         "firstStep": "Führen Sie einen automatisierten Sicherheitsscan Ihrer wichtigsten Webanwendung durch (z.B. mit OWASP ZAP).",
         "title": "Webanwendungen absichern"
       },
@@ -5614,30 +5614,30 @@
         "title": "ICS/OT-Sicherheitsstrategie etablieren"
       },
       "ind2": {
-        "description": "Sichern Sie speicherprogrammierbare Steuerungen (SPS/PLC; IT-Grundschutz-Bausteine IND.2.1 und IND.2.2). Sinnvoll sind zum Beispiel: Firmware-Updates, Netzwerksegmentierung, Zugriffsschutz, Projektdatei-Backup.",
+        "description": "Sichern Sie speicherprogrammierbare Steuerungen (SPS/PLC; IT-Grundschutz-Bausteine IND.2.1 und IND.2.2). Sinnvoll sind zum Beispiel: Zugriff auf Konfigurations- und Wartungsschnittstellen einschränken (IND.2.1.A1), Netzsegmentierung (A6), Backups vor jeder Systemänderung (A7), aktuelle und freigegebene Sicherheitsupdates (A11).",
         "firstStep": "Inventarisieren Sie alle SPS/PLC mit Hersteller, Modell und Firmware-Version und prüfen Sie verfügbare Updates.",
         "title": "SPS/PLC absichern"
       },
       "ind3": {
         "checklist": "Industrielle Steuerungssysteme (ICS/SCADA) absichern\nOT-Netzwerke segmentieren und überwachen\nSicherheit von IoT-Geräten gewährleisten",
-        "description": "Sichern Sie sicherheitsgerichtete Systeme (Safety Instrumented Systems, SIS) (IT-Grundschutz-Baustein IND.2.7). Sinnvoll sind zum Beispiel: Strikte Trennung von Steuerung und Safety, redundante Auslegung, regelmäßige Tests.",
-        "firstStep": "Prüfen Sie, ob Ihre SIS-Systeme physisch und logisch von der Produktionssteuerung getrennt sind.",
+        "description": "Sichern Sie sicherheitsgerichtete Systeme (Safety Instrumented Systems, SIS) (IT-Grundschutz-Baustein IND.2.7). Sinnvoll sind zum Beispiel: zweckgebundene Nutzung der Hard- und Softwarekomponenten (IND.2.7.A2), Trennung und Unabhängigkeit des SIS von der Umgebung (A7), Absicherung der Daten- und Signalverbindungen (A9).",
+        "firstStep": "Prüfen Sie, ob Ihre SIS rückwirkungsfrei von ihrer Umgebung betrieben werden (IND.2.7.A7).",
         "title": "Safety Instrumented Systems absichern"
       },
       "inf1": {
-        "description": "Etablieren Sie physische Sicherheitsmaßnahmen (IT-Grundschutz-Baustein INF.1). Sinnvoll sind zum Beispiel: Zutrittskontrolle, Alarmanlage, Schließkonzept, Besuchermanagement.",
-        "firstStep": "Erstellen Sie ein Schließkonzept: Wer hat Schlüssel/Zutrittskarten für welche Bereiche? Dokumentieren Sie Zugangsberechtigungen.",
+        "description": "Etablieren Sie physische Sicherheitsmaßnahmen (IT-Grundschutz-Baustein INF.1). Sinnvoll sind zum Beispiel: Zutrittsregelung und -kontrolle (INF.1.A7), Schließplan und Schlüsselverwaltung (A12), Einbruchschutz (A27), bei erhöhtem Schutzbedarf Gefahrenmeldeanlage (A34) und Pforten- oder Sicherheitsdienst (A26).",
+        "firstStep": "Erstellen Sie einen Schließplan für alle Schlüssel des Gebäudes und dokumentieren Sie jede Schlüsselausgabe (INF.1.A12).",
         "title": "Gebäudesicherheit gewährleisten"
       },
       "inf2": {
-        "description": "Sichern Sie Rechenzentrum oder Serverraum (IT-Grundschutz-Baustein INF.2). Sinnvoll sind zum Beispiel: Klimatisierung, USV, Brandschutz, Zugangskontrolle, Überwachung.",
-        "firstStep": "Prüfen Sie, ob Ihr Serverraum über eine unterbrechungsfreie Stromversorgung (USV) verfügt und führen Sie einen Belastungstest durch.",
+        "description": "Sichern Sie Rechenzentrum oder Serverraum (IT-Grundschutz-Baustein INF.2). Sinnvoll sind zum Beispiel: unterbrechungsfreie Stromversorgung (INF.2.A3), Einhaltung von Lufttemperatur und -feuchtigkeit (A5), Zutrittskontrolle (A6), Brandmeldeanlage (A8), automatische Überwachung der Infrastruktur (A11).",
+        "firstStep": "Prüfen Sie, ob Ihr Serverraum über eine unterbrechungsfreie Stromversorgung (USV) verfügt (INF.2.A3), und führen Sie einen Funktionstest durch (INF.2.A19).",
         "title": "Rechenzentrum/Serverraum absichern"
       },
       "inf3": {
         "checklist": "Gebäude und Räume physisch absichern\nRechenzentrum-Schutz umsetzen\nVerkabelung und Infrastruktur dokumentieren",
-        "description": "Schützen Sie technische Räume (Netzwerkverteiler, Patchräume) (IT-Grundschutz-Baustein INF.5). Sinnvoll sind zum Beispiel: Verschlossen, klimatisiert, Zutrittskontrolle, dokumentierte Verkabelung.",
-        "firstStep": "Stellen Sie sicher, dass alle Netzwerkverteiler verschlossen sind und nur autorisierte Personen Zugang haben.",
+        "description": "Schützen Sie technische Räume (Netzwerkverteiler, Patchräume) (IT-Grundschutz-Baustein INF.5). Sinnvoll sind zum Beispiel: Zutrittsregelung und -kontrolle (INF.5.A3), Schutz vor Einbruch (A4), keine Zweckentfremdung etwa als Abstellraum (A7), Einhaltung von Lufttemperatur und -feuchtigkeit (A10).",
+        "firstStep": "Stellen Sie sicher, dass alle Räume mit Netzwerkverteilern gegen unberechtigten Zutritt geschützt sind (INF.5.A3).",
         "title": "Technische Räume schützen"
       },
       "isms1": {
@@ -5657,19 +5657,19 @@
         "title": "Risikoanalyse nach BSI-Standard 200-3 durchführen"
       },
       "net1": {
-        "description": "Segmentieren Sie Ihr Netzwerk (IT-Grundschutz-Baustein NET.1.1). Sinnvoll sind zum Beispiel: VLANs für verschiedene Sicherheitszonen, DMZ für externe Dienste, Zugriffskontrollen zwischen Segmenten.",
+        "description": "Segmentieren Sie Ihr Netzwerk (IT-Grundschutz-Baustein NET.1.1). Sinnvoll sind zum Beispiel: Netztrennung in Zonen mit Firewalls an den Zonenübergängen (NET.1.1.A4), DMZ-Segmentierung für Zugriffe aus dem Internet (A10), sichere logische Trennung mittels VLAN (A24).",
         "firstStep": "Zeichnen Sie Ihre aktuelle Netzwerkarchitektur auf und identifizieren Sie, welche Systeme in unterschiedliche Sicherheitszonen gehören.",
         "title": "Netzwerkarchitektur und Segmentierung umsetzen"
       },
       "net2": {
-        "description": "Härten Sie Netzwerkkomponenten (IT-Grundschutz-Baustein NET.3.1). Sinnvoll sind zum Beispiel: Standardpasswörter ändern, unnötige Dienste deaktivieren, Management-Zugriff absichern, Logging aktivieren.",
-        "firstStep": "Ändern Sie alle Standardpasswörter auf Routern und Switches und deaktivieren Sie Telnet (nur SSH verwenden).",
+        "description": "Härten Sie Netzwerkkomponenten (IT-Grundschutz-Baustein NET.3.1). Sinnvoll sind zum Beispiel: sichere Grundkonfiguration vor dem Einsatz und Deaktivieren nicht benötigter Dienste (NET.3.1.A1), Schutz der Administrationsschnittstellen (A4), Protokollierung (A7).",
+        "firstStep": "Beschränken Sie die Administrationszugänge Ihrer Router und Switches auf einzelne Quell-IP-Adressen (NET.3.1.A4) und deaktivieren Sie unsichere Managementprotokolle (NET.3.1.A13).",
         "title": "Router und Switches härten"
       },
       "net3": {
         "checklist": "Netzwerksegmentierung umsetzen\nFirewall-Regelwerke prüfen und optimieren\nVPN und WLAN absichern",
-        "description": "Sichern Sie Telekommunikationsanlagen (IT-Grundschutz-Baustein NET.4.1). Sinnvoll sind zum Beispiel: Firmware-Updates, starke Authentifizierung, Netzwerksegmentierung für VoIP, Verschlüsselung.",
-        "firstStep": "Prüfen Sie, ob Ihre TK-Anlage über das Internet erreichbar ist, und beschränken Sie den Zugriff auf notwendige IP-Adressen.",
+        "description": "Sichern Sie Telekommunikationsanlagen (IT-Grundschutz-Baustein NET.4.1). Sinnvoll sind zum Beispiel: Protokollierung (NET.4.1.A5), nicht benötigte oder sicherheitskritische Leistungsmerkmale sperren (A8), Datensicherung der Konfigurationsdateien (A12), Wartungs- und Konfigurationsgeräte mit Passwörtern bzw. PINs absichern (A17).",
+        "firstStep": "Prüfen Sie, welche Leistungsmerkmale Ihrer TK-Anlage freigeschaltet sind, und schalten Sie nicht benötigte ab (NET.4.1.A8).",
         "title": "TK-Anlagen absichern"
       },
       "ops1": {
@@ -5678,7 +5678,7 @@
         "title": "Patch- und Update-Management etablieren"
       },
       "ops2": {
-        "description": "Implementieren Sie mehrstufigen Malware-Schutz (IT-Grundschutz-Baustein OPS.1.1.4). Sinnvoll sind zum Beispiel: Virenscanner, Application Whitelisting, E-Mail-Filterung, Verhaltensanalyse.",
+        "description": "Implementieren Sie Schutz vor Schadprogrammen (IT-Grundschutz-Baustein OPS.1.1.4). Sinnvoll sind zum Beispiel: Konzept für den Schutz vor Schadprogrammen (OPS.1.1.4.A1), Virenschutzprogramme mit regelmäßiger Aktualisierung (A3, A6), Sensibilisierung der Benutzenden (A7), bei erhöhtem Schutzbedarf spezielle Analyseumgebungen (A10).",
         "firstStep": "Prüfen Sie, ob auf allen Clients und Servern ein aktueller Virenscanner mit automatischen Updates aktiv ist.",
         "title": "Malware-Schutz implementieren"
       },
@@ -5705,19 +5705,19 @@
         "title": "Security-Awareness-Programm aufbauen"
       },
       "sys1": {
-        "description": "Härten Sie Server (IT-Grundschutz-Baustein SYS.1.1). Sinnvoll sind zum Beispiel: Minimale Installation, unnötige Dienste deaktivieren, Härtungsbenchmarks (CIS) anwenden, Updates automatisieren.",
+        "description": "Härten Sie Server (IT-Grundschutz-Baustein SYS.1.1). Sinnvoll sind zum Beispiel: nicht benötigte Dienste deaktivieren (SYS.1.1.A6), Protokollierung (A10), sichere Installation und Grundkonfiguration (A16), lokale Paketfilter (A19).",
         "firstStep": "Erstellen Sie eine Checkliste mit allen laufenden Diensten auf Ihrem wichtigsten Server und prüfen Sie, welche wirklich benötigt werden.",
         "title": "Server härten"
       },
       "sys2": {
-        "description": "Sichern Sie Client-Systeme (IT-Grundschutz-Baustein SYS.2.1). Sinnvoll sind zum Beispiel: Vollverschlüsselung, sichere Baseline-Konfiguration, automatisches Patching, lokale Admin-Rechte entfernen.",
-        "firstStep": "Aktivieren Sie BitLocker-Festplattenverschlüsselung auf allen Windows-Laptops oder FileVault auf macOS.",
+        "description": "Sichern Sie Client-Systeme (IT-Grundschutz-Baustein SYS.2.1). Sinnvoll sind zum Beispiel: Autoupdate-Mechanismen aktivieren (SYS.2.1.A3), sichere Installation und Konfiguration (A15), nicht benötigte Komponenten und Kennungen deaktivieren (A16), bei erhöhtem Schutzbedarf Verschlüsselung der Clients (A28).",
+        "firstStep": "Prüfen Sie, ob auf allen Clients die automatischen Update-Mechanismen aktiviert sind (SYS.2.1.A3).",
         "title": "Clients absichern"
       },
       "sys3": {
         "checklist": "Server und Clients nach Grundschutz härten\nMobile Endgeräte absichern (MDM)\nVirtualisierung und Cloud-Nutzung absichern",
-        "description": "Implementieren Sie Mobile Device Management (MDM) (IT-Grundschutz-Baustein SYS.3.2.2). Sinnvoll sind zum Beispiel: Geräteverschlüsselung, Remote Wipe, App-Whitelisting, Compliance-Checks.",
-        "firstStep": "Evaluieren Sie MDM-Lösungen (z.B. Microsoft Intune, Jamf, MobileIron) und führen Sie einen Piloten mit 10 Geräten durch.",
+        "description": "Implementieren Sie Mobile Device Management (MDM) (IT-Grundschutz-Baustein SYS.3.2.2). Sinnvoll sind zum Beispiel: Grundkonfiguration über das MDM verteilen (SYS.3.2.2.A4), Block- oder Allow-List für die Installation von Apps (A7), Fernlöschung (A22), bei erhöhtem Schutzbedarf Durchsetzung von Compliance-Anforderungen (A23).",
+        "firstStep": "Legen Sie eine Strategie für das Mobile Device Management fest (SYS.3.2.2.A1), wählen Sie ein MDM-Produkt aus (SYS.3.2.2.A3) und führen Sie einen Piloten mit wenigen Geräten durch.",
         "title": "Mobile Geräte absichern (MDM)"
       }
     }

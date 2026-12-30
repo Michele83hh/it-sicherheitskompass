@@ -2641,7 +2641,7 @@
       },
       "dsfa2": {
         "description": "Compare your processing activities against the list of processing operations requiring a DPIA under Art. 35(4) GDPR (the German supervisory authorities’ mandatory list). A list of operations exempt from a DPIA under Art. 35(5) GDPR is optional.",
-        "firstStep": "Open the DPIA list of your state data protection authority (e.g. the DSK blacklist) and compare your processing operations.",
+        "firstStep": "Open the DPIA list of your data protection supervisory authority (e.g. the mandatory DPIA list of the German Data Protection Conference, DSK) and compare your processing operations against it.",
         "title": "Check the supervisory authority's DPIA blacklist and whitelist"
       },
       "dsfa3": {
@@ -2656,14 +2656,14 @@
         "title": "Identify and document all third-country transfers"
       },
       "dt2": {
-        "description": "Secure third-country transfers: through an EU Commission adequacy decision (Art. 45 GDPR) or through appropriate safeguards such as standard contractual clauses (Art. 46(2)(c) GDPR). When using standard contractual clauses, additionally assess case by case whether the level of protection can be maintained in the third country.",
-        "firstStep": "Conclude the current EU Standard Contractual Clauses (2021) with all third-country providers or check for adequacy decisions.",
+        "description": "Secure third-country transfers: through an EU Commission adequacy decision (Art. 45 GDPR) or through appropriate safeguards such as standard contractual clauses (Art. 46(2)(c) GDPR). When using standard contractual clauses, additionally assess whether laws and practices in the third country prevent the data importer from complying with the clauses (Clause 14 of the standard contractual clauses; EDPB Recommendations 01/2020, step 3).",
+        "firstStep": "For each third country, check whether an adequacy decision exists; otherwise conclude the standard contractual clauses under Implementing Decision (EU) 2021/914 with the providers.",
         "title": "Implement Standard Contractual Clauses or adequacy decisions"
       },
       "dt3": {
         "checklist": "Identify and document third-country transfers\nReview adequacy decisions and standard contractual clauses\nConduct Transfer Impact Assessment (TIA)",
-        "description": "Carry out a Transfer Impact Assessment (TIA) for every third-country transfer (required since Schrems II and EDPB Recommendations 01/2020 for transfers based on Art. 46 GDPR). It assesses whether the level of data protection in the destination country can be raised to the EU level through additional measures (e.g. encryption).",
-        "firstStep": "Select your most critical third-country transfers and use the EDPB recommendations to assess whether government access is possible in the destination country.",
+        "description": "For transfers based on an instrument under Art. 46 GDPR (e.g. standard contractual clauses), assess whether laws or practices of the third country impinge on the effectiveness of the safeguards (EDPB Recommendations 01/2020, step 3; referred to here as a Transfer Impact Assessment, a term the EDPB does not use). If so, adopt supplementary measures (e.g. encryption) or suspend the transfer (step 4). Where an adequacy decision under Art. 45 GDPR exists, it is sufficient to monitor that it remains valid (step 2).",
+        "firstStep": "Select your most critical transfers based on Art. 46 GDPR and use EDPB Recommendations 01/2020 to assess whether laws or practices of the destination country, such as access by public authorities, impinge on the safeguards.",
         "title": "Carry out a Transfer Impact Assessment"
       },
       "dv1": {
@@ -5566,13 +5566,13 @@
         "title": "Use standard software securely"
       },
       "app2": {
-        "description": "Secure web browsers (IT-Grundschutz module APP.1.2). Useful measures include, for example: automate updates, restrict plugins, enable safe browsing, roll out central browser policies.",
-        "firstStep": "Disable insecure browser plugins (Flash, Java) on all clients and enable automatic browser updates.",
+        "description": "Secure web browsers (IT-Grundschutz module APP.1.2). Useful measures include, for example: sandboxing and isolated execution of plug-ins and extensions (APP.1.2.A1), encrypted communication (A2), trustworthy certificates (A3) and, for increased protection needs, checking visited addresses for malicious content (A11).",
+        "firstStep": "Check whether the web browsers in use provide sandboxing and run plug-ins and extensions in isolated areas (APP.1.2.A1).",
         "title": "Secure web browsers"
       },
       "app3": {
         "checklist": "Integrate application security into development\nSecure web applications and APIs\nHarden databases and directory services",
-        "description": "Secure your web applications (IT-Grundschutz module APP.3.1). Useful measures include, for example: input validation, output encoding, secure session management, enforce HTTPS.",
+        "description": "Secure your web applications (IT-Grundschutz module APP.3.1). Useful measures include, for example: secure input validation, output encoding and session management as procurement requirements (APP.3.1.A9), restrictive HTTP headers such as Content-Security-Policy and Strict-Transport-Security (A21), penetration tests (A22).",
         "firstStep": "Run an automated security scan of your most important web application (e.g. with OWASP ZAP).",
         "title": "Secure web applications"
       },
@@ -5614,30 +5614,30 @@
         "title": "Establish an ICS/OT security strategy"
       },
       "ind2": {
-        "description": "Secure programmable logic controllers (PLCs; IT-Grundschutz modules IND.2.1 and IND.2.2). Useful measures include, for example: firmware updates, network segmentation, access protection, project file backups.",
+        "description": "Secure programmable logic controllers (PLCs; IT-Grundschutz modules IND.2.1 and IND.2.2). Useful measures include, for example: restricting access to configuration and maintenance interfaces (IND.2.1.A1), network segmentation (A6), backups before every system change (A7), current and approved security updates (A11).",
         "firstStep": "Inventory all PLCs with manufacturer, model and firmware version and check for available updates.",
         "title": "Secure PLCs"
       },
       "ind3": {
         "checklist": "Secure industrial control systems (ICS/SCADA)\nSegment and monitor OT networks\nEnsure security of IoT devices",
-        "description": "Secure safety instrumented systems (SIS) (IT-Grundschutz module IND.2.7). Useful measures include, for example: strict separation of control and safety, redundant design, regular tests.",
-        "firstStep": "Check whether your SIS systems are physically and logically separated from the production control system.",
+        "description": "Secure safety instrumented systems (SIS) (IT-Grundschutz module IND.2.7). Useful measures include, for example: purpose-bound use of hardware and software components (IND.2.7.A2), separation and independence of the SIS from its environment (A7), protection of data and signal connections (A9).",
+        "firstStep": "Check whether your SIS are operated without interference from their environment (IND.2.7.A7).",
         "title": "Secure safety instrumented systems"
       },
       "inf1": {
-        "description": "Establish physical security measures (IT-Grundschutz module INF.1). Useful measures include, for example: access control, alarm system, locking concept, visitor management.",
-        "firstStep": "Create a locking concept: who has keys/access cards for which areas? Document access authorisations.",
+        "description": "Establish physical security measures (IT-Grundschutz module INF.1). Useful measures include, for example: access rules and access control (INF.1.A7), a locking plan and key management (A12), burglary protection (A27) and, for increased protection needs, an alarm system (A34) and a gate or security service (A26).",
+        "firstStep": "Create a locking plan for all keys of the building and document every key handover (INF.1.A12).",
         "title": "Ensure building security"
       },
       "inf2": {
-        "description": "Secure the data centre or server room (IT-Grundschutz module INF.2). Useful measures include, for example: air conditioning, UPS, fire protection, access control, monitoring.",
-        "firstStep": "Check whether your server room has an uninterruptible power supply (UPS) and run a load test.",
+        "description": "Secure the data centre or server room (IT-Grundschutz module INF.2). Useful measures include, for example: an uninterruptible power supply (INF.2.A3), maintaining air temperature and humidity (A5), access control (A6), a fire alarm system (A8), automatic monitoring of the infrastructure (A11).",
+        "firstStep": "Check whether your server room has an uninterruptible power supply (UPS) (INF.2.A3) and run a functional test (INF.2.A19).",
         "title": "Secure the data centre/server room"
       },
       "inf3": {
         "checklist": "Physically secure buildings and rooms\nImplement data center protection\nDocument cabling and infrastructure",
-        "description": "Protect technical rooms (network distribution, patch rooms) (IT-Grundschutz module INF.5). Useful measures include, for example: locked, air-conditioned, access control, documented cabling.",
-        "firstStep": "Ensure all network distribution points are locked and only authorised persons have access.",
+        "description": "Protect technical rooms (network distribution, patch rooms) (IT-Grundschutz module INF.5). Useful measures include, for example: access rules and access control (INF.5.A3), burglary protection (A4), no misuse, for instance as a storage room (A7), maintaining air temperature and humidity (A10).",
+        "firstStep": "Ensure that all rooms with network distribution points are protected against unauthorised entry (INF.5.A3).",
         "title": "Protect technical rooms"
       },
       "isms1": {
@@ -5657,19 +5657,19 @@
         "title": "Carry out a risk analysis in line with BSI Standard 200-3"
       },
       "net1": {
-        "description": "Segment your network (IT-Grundschutz module NET.1.1). Useful measures include, for example: VLANs for different security zones, a DMZ for external services, access controls between segments.",
+        "description": "Segment your network (IT-Grundschutz module NET.1.1). Useful measures include, for example: separating the network into zones with firewalls at the zone transitions (NET.1.1.A4), DMZ segmentation for access from the internet (A10), secure logical separation using VLANs (A24).",
         "firstStep": "Draw your current network architecture and identify which systems belong in different security zones.",
         "title": "Implement network architecture and segmentation"
       },
       "net2": {
-        "description": "Harden network components (IT-Grundschutz module NET.3.1). Useful measures include, for example: change default passwords, disable unnecessary services, secure management access, enable logging.",
-        "firstStep": "Change all default passwords on routers and switches and disable Telnet (use SSH only).",
+        "description": "Harden network components (IT-Grundschutz module NET.3.1). Useful measures include, for example: a secure basic configuration before deployment and disabling services that are not needed (NET.3.1.A1), protecting the administration interfaces (A4), logging (A7).",
+        "firstStep": "Restrict the administration access of your routers and switches to individual source IP addresses (NET.3.1.A4) and disable insecure management protocols (NET.3.1.A13).",
         "title": "Harden routers and switches"
       },
       "net3": {
         "checklist": "Implement network segmentation\nReview and optimize firewall rules\nSecure VPN and WLAN",
-        "description": "Secure telecommunications systems (IT-Grundschutz module NET.4.1). Useful measures include, for example: firmware updates, strong authentication, network segmentation for VoIP, encryption.",
-        "firstStep": "Check whether your telephone system is reachable from the internet and restrict access to necessary IP addresses.",
+        "description": "Secure telecommunications systems (IT-Grundschutz module NET.4.1). Useful measures include, for example: logging (NET.4.1.A5), blocking features that are not needed or security-critical (A8), backing up the configuration files (A12), protecting maintenance and configuration devices with passwords or PINs (A17).",
+        "firstStep": "Check which features of your telephone system are enabled and switch off those that are not needed (NET.4.1.A8).",
         "title": "Secure telecommunications systems"
       },
       "ops1": {
@@ -5678,7 +5678,7 @@
         "title": "Establish patch and update management"
       },
       "ops2": {
-        "description": "Implement multi-layer malware protection (IT-Grundschutz module OPS.1.1.4). Useful measures include, for example: antivirus, application whitelisting, email filtering, behavioural analysis.",
+        "description": "Implement protection against malware (IT-Grundschutz module OPS.1.1.4). Useful measures include, for example: a concept for protection against malware (OPS.1.1.4.A1), antivirus programs that are updated regularly (A3, A6), raising user awareness (A7) and, for increased protection needs, dedicated analysis environments (A10).",
         "firstStep": "Check whether a current antivirus scanner with automatic updates is active on all clients and servers.",
         "title": "Implement malware protection"
       },
@@ -5705,19 +5705,19 @@
         "title": "Build a security awareness programme"
       },
       "sys1": {
-        "description": "Harden servers (IT-Grundschutz module SYS.1.1). Useful measures include, for example: minimal installation, disable unnecessary services, apply hardening benchmarks (CIS), automate updates.",
+        "description": "Harden servers (IT-Grundschutz module SYS.1.1). Useful measures include, for example: disabling services that are not needed (SYS.1.1.A6), logging (A10), secure installation and basic configuration (A16), local packet filters (A19).",
         "firstStep": "Create a checklist of all running services on your most important server and check which are really needed.",
         "title": "Harden servers"
       },
       "sys2": {
-        "description": "Secure client systems (IT-Grundschutz module SYS.2.1). Useful measures include, for example: full encryption, a secure baseline configuration, automatic patching, remove local admin rights.",
-        "firstStep": "Enable BitLocker disk encryption on all Windows laptops or FileVault on macOS.",
+        "description": "Secure client systems (IT-Grundschutz module SYS.2.1). Useful measures include, for example: enabling auto-update mechanisms (SYS.2.1.A3), secure installation and configuration (A15), disabling components and accounts that are not needed (A16) and, for increased protection needs, encrypting the clients (A28).",
+        "firstStep": "Check whether the automatic update mechanisms are enabled on all clients (SYS.2.1.A3).",
         "title": "Secure clients"
       },
       "sys3": {
         "checklist": "Harden servers and clients per Grundschutz\nSecure mobile devices (MDM)\nSecure virtualization and cloud usage",
-        "description": "Implement mobile device management (MDM) (IT-Grundschutz module SYS.3.2.2). Useful measures include, for example: device encryption, remote wipe, app whitelisting, compliance checks.",
-        "firstStep": "Evaluate MDM solutions (e.g. Microsoft Intune, Jamf, MobileIron) and run a pilot with 10 devices.",
+        "description": "Implement mobile device management (MDM) (IT-Grundschutz module SYS.3.2.2). Useful measures include, for example: distributing the basic configuration via the MDM (SYS.3.2.2.A4), a block or allow list for installing apps (A7), remote wipe (A22) and, for increased protection needs, enforcing compliance requirements (A23).",
+        "firstStep": "Define a strategy for mobile device management (SYS.3.2.2.A1), select an MDM product (SYS.3.2.2.A3) and run a pilot with a few devices.",
         "title": "Secure mobile devices (MDM)"
       }
     }
