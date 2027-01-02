@@ -68,4 +68,4 @@ Nicht geändert: SOC 2 `avlQ2`, `avl1` und die übrigen Wissensseiten nennen die
 
 ## Checks
 
-`npx tsc --noEmit -p .` ohne Ausgabe, `npx vitest run` 134 bestanden. Im Browser nach Neustart des Dev-Servers: Mythen & Fakten, Mythos 8 zeigt den neuen Text und die neue Quelle. Die geänderten Fragen bei NIST CSF, CIS und KRITIS sind nicht im Browser angesehen.
+`npx tsc --noEmit -p .` ohne Ausgabe, `npx vitest run` 134 bestanden. Im Browser nach Neustart des Dev-Servers: Mythen & Fakten, Mythos 8 zeigt den neuen Text und die neue Quelle. NIST CSF, Gap-Analyse, Bereich Protect: neuer Titel und neue Stufe 0 von `nist-pr-q3` sichtbar, „Endpoint-Protection“ nicht mehr; Testdaten entfernt. Die geänderten Hilfetexte bei CIS und KRITIS, die Säule-3-Seite, das Quiz, die Grundschutz-Stufe und alle englischen Seiten sind nicht im Browser angesehen.
