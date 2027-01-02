@@ -51,7 +51,11 @@ Die Idee: die gemeinsamen Maßnahmenthemen beschreiben und die Seite teilweise a
   - A: nur Startseite
   - B: alle Seiten plus neue Start- und Über-mich-Seite
   - C: Seite für Seite
-- [ ] Danach Design-Dokument und Plan erstellen.
+- [x] Design-Dokument (`docs/superpowers/specs/2027-01-02-startseite-design.md`) und Plan (`docs/superpowers/plans/2027-01-02-startseite.md`) erstellt, vom Nutzer am 2.1.2027 freigegeben.
+- [x] Startseite am 2.1.2027 umgesetzt (heller Prototyp ohne Sofort-Einschätzung). Im Browser geprüft: `/de`, `/en`, 375 px, Tastatur, andere Seiten unverändert.
+- [ ] Nicht geprüft: das Aussehen mit den Schriften „Schibsted Grotesk“ und „Public Sans“. Der Dev-Server lädt hier keine Schriften von Google (auch „Inter“ nicht) und zeigt Ersatzschriften. Nach dem nächsten Build oder Deployment ansehen.
+- [ ] Beim Nutzer offen für „Über das Projekt“: Prüfungsergebnis IT-Grundschutz-Praktiker und Stand der Auditor-Ausbildung, Foto, Text gegenlesen (Berufsjahre, „Berufung“), Schreibweise des Namens.
+- [ ] Nächste Seite nach Ansatz C festlegen.
 - [ ] Die Prototypen `public/prototyp/hell.html` und `dunkel.html` liegen nur lokal und werden nicht committet.
 - [ ] Aufräumen: die `node_modules`-Junction im Worktree entfernen, sobald dort nicht mehr gearbeitet wird (`cmd //c "rmdir node_modules"`).
 - [ ] Den GitHub-Token rotieren, falls noch nicht geschehen. Er war in einer früheren Sitzung versehentlich sichtbar.
