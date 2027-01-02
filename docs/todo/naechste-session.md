@@ -1,6 +1,8 @@
 # TODO nächste Session
 
-Stand: 14.11.2026. Reihenfolge = Vorschlag. Was am 13./14.11. erledigt wurde, steht im Prüfprotokoll `docs/pruefprotokoll/2026-11-14-fragenpruefung.md`.
+Stand: 2.1.2027. Pull Request 3 ist am 2.1.2027 nach master gemergt (`a615721`) und über Vercel live; geprüft an `www.it-sicherheitskompass.de` (`/`, `/en`, `/wissen/mythen-faq`, `/nist-csf`, `/imprint`). Diese Datei ist danach geändert worden; die Änderung ist erst mit dem nächsten Pull Request auf master.
+
+Früherer Stand: 14.11.2026. Reihenfolge = Vorschlag. Was am 13./14.11. erledigt wurde, steht im Prüfprotokoll `docs/pruefprotokoll/2026-11-14-fragenpruefung.md`.
 
 ## 1. Selbst gegenlesen (KI-erstellt)
 
