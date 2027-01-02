@@ -5730,7 +5730,11 @@
         "title": "IT Security Compass for SMEs",
         "subtitle": "Your structured path to NIS2, GDPR & more — built for small and medium businesses.",
         "cta": "Which regulations apply to me?",
-        "frameworkBasis": "Based on BSI IT-Grundschutz, ISO 27001, NIS2 Directive, and 8 additional frameworks"
+        "frameworkBasis": "Based on BSI IT-Grundschutz, ISO 27001, NIS2 Directive, and 8 additional frameworks",
+        "heading": "Which IT security rules apply to your business?",
+        "lead": "NIS2, GDPR, ISO 27001, TISAX and eleven further frameworks, translated into concrete questions. You see what is missing and where to start.",
+        "ctaPrimary": "Start the full check",
+        "ctaSecondary": "View all {count} frameworks"
       },
       "trustBar": {
         "basis": "BSI IT-Grundschutz based",
@@ -5766,6 +5770,34 @@
         "authorName": "André Michele Joannou",
         "authorRole": "IT Specialist for Data and Process Analysis",
         "projectLabel": "Capstone Project · Retraining 2025/26"
+      },
+      "facts": {
+        "free": "Free of charge, no sign-up",
+        "anonymous": "Anonymous, data stays in your browser"
+      },
+      "steps": {
+        "title": "From a first overview to an action plan",
+        "intro": "The check runs in three steps. You can stop after any step.",
+        "s1": {
+          "title": "Clarify what applies",
+          "desc": "Four questions about your sector and size. Afterwards you know which frameworks may apply to you."
+        },
+        "s2": {
+          "title": "Find the gaps",
+          "desc": "For each framework you answer questions on four maturity levels. The questions name their reference in the law or standard."
+        },
+        "s3": {
+          "title": "Plan measures",
+          "desc": "You receive a list ordered by priority, with effort and a first step."
+        }
+      },
+      "about": {
+        "title": "A hobby became a calling",
+        "p1": "I am André Michele Joannou. I worked in freight forwarding and logistics for around 20 years. There, IT security requirements usually arrive as a questionnaire: without explanation, with a deadline.",
+        "p2": "The compass started as a hobby. I wanted to understand what NIS2 and similar rules mean for such businesses. The hobby became a project covering 15 frameworks, the project sparked curiosity about how information security really works. And the curiosity became a calling: I am moving into information security.",
+        "p3": "The compass is built with AI support; its content is checked against the texts of the laws and standards.",
+        "cvTitle": "Freight forwarding and logistics",
+        "cvDesc": "around 20 years of professional experience"
       }
     },
     "navigator": {

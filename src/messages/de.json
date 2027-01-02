@@ -5730,7 +5730,11 @@
         "title": "IT-Sicherheitskompass für KMU",
         "subtitle": "Ihr strukturierter Weg zu NIS2, DSGVO & Co. — entwickelt für den Mittelstand.",
         "cta": "Welche Regelwerke betreffen mich?",
-        "frameworkBasis": "Basierend auf BSI IT-Grundschutz, ISO 27001, NIS2-Richtlinie und 8 weiteren Regelwerken"
+        "frameworkBasis": "Basierend auf BSI IT-Grundschutz, ISO 27001, NIS2-Richtlinie und 8 weiteren Regelwerken",
+        "heading": "Welche IT-Sicherheitsregeln gelten für Ihren Betrieb?",
+        "lead": "NIS2, DSGVO, ISO 27001, TISAX und elf weitere Regelwerke, übersetzt in konkrete Fragen. Sie sehen, was fehlt und womit Sie anfangen.",
+        "ctaPrimary": "Vollständigen Check starten",
+        "ctaSecondary": "Alle {count} Regelwerke ansehen"
       },
       "trustBar": {
         "basis": "BSI-Grundschutz basierend",
@@ -5766,6 +5770,34 @@
         "authorName": "André Michele Joannou",
         "authorRole": "Fachinformatiker für Daten- und Prozessanalyse",
         "projectLabel": "Praxisprojekt · Umschulung 2025/26"
+      },
+      "facts": {
+        "free": "Kostenlos und ohne Anmeldung",
+        "anonymous": "Anonym, Daten bleiben im Browser"
+      },
+      "steps": {
+        "title": "Vom ersten Überblick zum Maßnahmenplan",
+        "intro": "Der Check läuft in drei Schritten. Sie können nach jedem Schritt aufhören.",
+        "s1": {
+          "title": "Betroffenheit klären",
+          "desc": "Vier Fragen zu Branche und Größe. Danach wissen Sie, welche Regelwerke für Sie in Frage kommen."
+        },
+        "s2": {
+          "title": "Lücken finden",
+          "desc": "Je Regelwerk beantworten Sie Fragen mit vier Reifegraden. Die Fragen nennen ihre Fundstelle im Gesetz oder in der Norm."
+        },
+        "s3": {
+          "title": "Maßnahmen planen",
+          "desc": "Sie erhalten eine Liste nach Priorität, mit Aufwand und erstem Schritt."
+        }
+      },
+      "about": {
+        "title": "Aus einem Hobby wurde eine Berufung",
+        "p1": "Ich bin André Michele Joannou. Rund 20 Jahre habe ich in Spedition und Logistik gearbeitet. Dort kommen Anforderungen zur IT-Sicherheit meist als Fragebogen an: ohne Erklärung, mit Frist.",
+        "p2": "Der Kompass begann als Hobby. Ich wollte verstehen, was NIS2 und Co. für solche Betriebe bedeuten. Aus dem Hobby wurde ein Projekt mit 15 Regelwerken, aus dem Projekt Neugier darauf, wie Informationssicherheit wirklich funktioniert. Und aus der Neugier eine Berufung: Ich wechsle in die Informationssicherheit.",
+        "p3": "Gebaut ist der Kompass mit KI-Unterstützung; die Inhalte werden gegen Gesetzestexte und Normen geprüft.",
+        "cvTitle": "Spedition und Logistik",
+        "cvDesc": "rund 20 Jahre Berufserfahrung"
       }
     },
     "navigator": {
