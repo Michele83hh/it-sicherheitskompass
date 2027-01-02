@@ -34,8 +34,8 @@ export const RECOMMENDATIONS: Recommendation[] = [
     titleKey: 'bsiGrundschutz.recommendations.isms2.title',
     descriptionKey: 'bsiGrundschutz.recommendations.isms2.description',
     firstStepKey: 'bsiGrundschutz.recommendations.isms2.firstStep',
-    legalReference: 'BSI-Standard 200-1 Kap. 7.3, ISMS.1',
-    bsiReference: 'ISMS.1.A3',
+    legalReference: 'BSI-Standard 200-1 Kap. 7.2, ISMS.1',
+    bsiReference: 'ISMS.1.A4',
   },
   {
     id: 'rec-isms-3',
@@ -45,7 +45,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     titleKey: 'bsiGrundschutz.recommendations.isms3.title',
     descriptionKey: 'bsiGrundschutz.recommendations.isms3.description',
     firstStepKey: 'bsiGrundschutz.recommendations.isms3.firstStep',
-    legalReference: 'BSI-Standard 200-3 Kap. 4, ISMS.1',
+    legalReference: 'BSI-Standard 200-3, ISMS.1',
     bsiReference: 'ISMS.1.A7',
     checklistKey: 'bsiGrundschutz.recommendations.isms3.checklist',
   },
@@ -84,7 +84,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     descriptionKey: 'bsiGrundschutz.recommendations.orp3.description',
     firstStepKey: 'bsiGrundschutz.recommendations.orp3.firstStep',
     legalReference: 'IT-Grundschutz-Kompendium, ORP.3',
-    bsiReference: 'ORP.3.A1',
+    bsiReference: 'ORP.3.A3',
     checklistKey: 'bsiGrundschutz.recommendations.orp3.checklist',
   },
 
@@ -214,7 +214,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     descriptionKey: 'bsiGrundschutz.recommendations.app1.description',
     firstStepKey: 'bsiGrundschutz.recommendations.app1.firstStep',
     legalReference: 'IT-Grundschutz-Kompendium, APP.1.1',
-    bsiReference: 'APP.1.1.A1',
+    bsiReference: 'APP.1.1.A2',
   },
   {
     id: 'rec-app-2',
@@ -376,7 +376,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     titleKey: 'bsiGrundschutz.recommendations.ind2.title',
     descriptionKey: 'bsiGrundschutz.recommendations.ind2.description',
     firstStepKey: 'bsiGrundschutz.recommendations.ind2.firstStep',
-    legalReference: 'IT-Grundschutz-Kompendium, IND.2.1',
+    legalReference: 'IT-Grundschutz-Kompendium, IND.2.1, IND.2.2',
     bsiReference: 'IND.2.1.A1',
   },
   {

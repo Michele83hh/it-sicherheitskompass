@@ -23,7 +23,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     titleKey: 'dsgvo.recommendations.dsfa1.title',
     descriptionKey: 'dsgvo.recommendations.dsfa1.description',
     firstStepKey: 'dsgvo.recommendations.dsfa1.firstStep',
-    legalReference: 'Art. 35 Abs. 1, 3 DSGVO, §67 BDSG',
+    legalReference: 'Art. 35 Abs. 1, 3 DSGVO',
     dsbReference: 'DSK-Kurzpapier Nr. 5 (DSFA)',
   },
   {
@@ -35,7 +35,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     descriptionKey: 'dsgvo.recommendations.dsfa2.description',
     firstStepKey: 'dsgvo.recommendations.dsfa2.firstStep',
     legalReference: 'Art. 35 Abs. 4 DSGVO',
-    dsbReference: 'BfDI DSFA-Muss-Liste',
+    dsbReference: 'DSK DSFA-Muss-Liste (Version 1.1)',
   },
   {
     id: 'rec-dsfa-3',
@@ -61,7 +61,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     titleKey: 'dsgvo.recommendations.vv1.title',
     descriptionKey: 'dsgvo.recommendations.vv1.description',
     firstStepKey: 'dsgvo.recommendations.vv1.firstStep',
-    legalReference: 'Art. 30 Abs. 1 DSGVO, §70 BDSG',
+    legalReference: 'Art. 30 Abs. 1, 4, Art. 5 Abs. 2 DSGVO',
     dsbReference: 'DSK-Kurzpapier Nr. 1 (Verarbeitungsverzeichnis)',
   },
   {
@@ -84,7 +84,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     titleKey: 'dsgvo.recommendations.vv3.title',
     descriptionKey: 'dsgvo.recommendations.vv3.description',
     firstStepKey: 'dsgvo.recommendations.vv3.firstStep',
-    legalReference: 'Art. 30 Abs. 4 DSGVO',
+    legalReference: 'Art. 30 Abs. 1, 4 DSGVO',
     dsbReference: 'DSK-Kurzpapier Nr. 1',
   },
 
@@ -99,7 +99,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     titleKey: 'dsgvo.recommendations.ew1.title',
     descriptionKey: 'dsgvo.recommendations.ew1.description',
     firstStepKey: 'dsgvo.recommendations.ew1.firstStep',
-    legalReference: 'Art. 6 Abs. 1, Art. 7 DSGVO, §26 BDSG',
+    legalReference: 'Art. 4 Nr. 11, Art. 6 Abs. 1, Art. 7 DSGVO, §26 BDSG',
     dsbReference: 'DSK-Kurzpapier Nr. 20 (Einwilligung)',
   },
   {
@@ -160,7 +160,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     descriptionKey: 'dsgvo.recommendations.br3.description',
     firstStepKey: 'dsgvo.recommendations.br3.firstStep',
     legalReference: 'Art. 17, 20 DSGVO, §35 BDSG',
-    dsbReference: 'DSK-Kurzpapier Nr. 11 (Loeschung)',
+    dsbReference: 'DSK-Kurzpapier Nr. 11 (Recht auf Löschung)',
   },
 
   // ============================================================
@@ -174,8 +174,8 @@ export const RECOMMENDATIONS: Recommendation[] = [
     titleKey: 'dsgvo.recommendations.dv1.title',
     descriptionKey: 'dsgvo.recommendations.dv1.description',
     firstStepKey: 'dsgvo.recommendations.dv1.firstStep',
-    legalReference: 'Art. 33 Abs. 1 DSGVO, §65 BDSG',
-    dsbReference: 'DSK-Kurzpapier Nr. 18 (Datenpannenmeldung)',
+    legalReference: 'Art. 33 Abs. 1, Art. 83 Abs. 4 lit. a DSGVO',
+    dsbReference: 'EDSA Leitlinien 9/2022 (Meldung von Verletzungen des Schutzes personenbezogener Daten)',
   },
   {
     id: 'rec-dv-2',
@@ -186,7 +186,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     descriptionKey: 'dsgvo.recommendations.dv2.description',
     firstStepKey: 'dsgvo.recommendations.dv2.firstStep',
     legalReference: 'Art. 33 Abs. 5 DSGVO',
-    dsbReference: 'DSK-Kurzpapier Nr. 18',
+    dsbReference: 'EDSA Leitlinien 9/2022 (Meldung von Verletzungen des Schutzes personenbezogener Daten)',
   },
   {
     id: 'rec-dv-3',
@@ -197,7 +197,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     descriptionKey: 'dsgvo.recommendations.dv3.description',
     firstStepKey: 'dsgvo.recommendations.dv3.firstStep',
     legalReference: 'Art. 33-34 DSGVO',
-    dsbReference: 'DSK-Kurzpapier Nr. 18',
+    dsbReference: 'EDSA Leitlinien 9/2022 (Meldung von Verletzungen des Schutzes personenbezogener Daten)',
     checklistKey: 'dsgvo.recommendations.dv3.checklist',
   },
 
@@ -234,7 +234,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     titleKey: 'dsgvo.recommendations.dsb3.title',
     descriptionKey: 'dsgvo.recommendations.dsb3.description',
     firstStepKey: 'dsgvo.recommendations.dsb3.firstStep',
-    legalReference: 'Art. 39 DSGVO',
+    legalReference: 'Art. 38 Abs. 4, Art. 39 DSGVO',
     dsbReference: 'DSK-Kurzpapier Nr. 12',
   },
 
@@ -249,7 +249,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     titleKey: 'dsgvo.recommendations.dt1.title',
     descriptionKey: 'dsgvo.recommendations.dt1.description',
     firstStepKey: 'dsgvo.recommendations.dt1.firstStep',
-    legalReference: 'Art. 44-49 DSGVO, §78-80 BDSG',
+    legalReference: 'Art. 44-49 DSGVO',
     dsbReference: 'DSK-Kurzpapier Nr. 4 (Drittlandtransfer)',
   },
   {
@@ -260,8 +260,8 @@ export const RECOMMENDATIONS: Recommendation[] = [
     titleKey: 'dsgvo.recommendations.dt2.title',
     descriptionKey: 'dsgvo.recommendations.dt2.description',
     firstStepKey: 'dsgvo.recommendations.dt2.firstStep',
-    legalReference: 'Art. 46 Abs. 2 lit. c DSGVO',
-    dsbReference: 'EDSA Empfehlungen 01/2020 (Schrems II)',
+    legalReference: 'Art. 45, Art. 46 Abs. 2 lit. c DSGVO',
+    dsbReference: 'EDSA Empfehlungen 01/2020, Durchführungsbeschluss (EU) 2021/914',
   },
   {
     id: 'rec-dt-3',
@@ -287,8 +287,8 @@ export const RECOMMENDATIONS: Recommendation[] = [
     titleKey: 'dsgvo.recommendations.tom1.title',
     descriptionKey: 'dsgvo.recommendations.tom1.description',
     firstStepKey: 'dsgvo.recommendations.tom1.firstStep',
-    legalReference: 'Art. 32 Abs. 1 DSGVO, §64 BDSG',
-    dsbReference: 'SDM-Methodik V3.0 (Standard-Datenschutzmodell)',
+    legalReference: 'Art. 32 Abs. 1 DSGVO',
+    dsbReference: 'Standard-Datenschutzmodell (SDM) Version 3.1',
   },
   {
     id: 'rec-tom-2',
@@ -298,8 +298,8 @@ export const RECOMMENDATIONS: Recommendation[] = [
     titleKey: 'dsgvo.recommendations.tom2.title',
     descriptionKey: 'dsgvo.recommendations.tom2.description',
     firstStepKey: 'dsgvo.recommendations.tom2.firstStep',
-    legalReference: 'Art. 32 Abs. 1 lit. a DSGVO',
-    dsbReference: 'SDM-Methodik V3.0',
+    legalReference: 'Art. 32 Abs. 1 lit. a, Art. 34 Abs. 3 lit. a DSGVO',
+    dsbReference: 'Standard-Datenschutzmodell (SDM) Version 3.1',
   },
   {
     id: 'rec-tom-3',
@@ -310,7 +310,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     descriptionKey: 'dsgvo.recommendations.tom3.description',
     firstStepKey: 'dsgvo.recommendations.tom3.firstStep',
     legalReference: 'Art. 32 Abs. 1 lit. d DSGVO',
-    dsbReference: 'SDM-Methodik V3.0',
+    dsbReference: 'Standard-Datenschutzmodell (SDM) Version 3.1',
     checklistKey: 'dsgvo.recommendations.tom3.checklist',
   },
 
@@ -325,7 +325,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     titleKey: 'dsgvo.recommendations.pbd1.title',
     descriptionKey: 'dsgvo.recommendations.pbd1.description',
     firstStepKey: 'dsgvo.recommendations.pbd1.firstStep',
-    legalReference: 'Art. 25 Abs. 1 DSGVO, §71 BDSG',
+    legalReference: 'Art. 25 Abs. 1 DSGVO',
     dsbReference: 'EDSA Leitlinien 4/2019 (Art. 25)',
   },
   {
@@ -336,7 +336,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     titleKey: 'dsgvo.recommendations.pbd2.title',
     descriptionKey: 'dsgvo.recommendations.pbd2.description',
     firstStepKey: 'dsgvo.recommendations.pbd2.firstStep',
-    legalReference: 'Art. 25 Abs. 2 DSGVO',
+    legalReference: 'Art. 25 Abs. 2 DSGVO, Erwägungsgrund 32',
     dsbReference: 'EDSA Leitlinien 4/2019',
   },
   {
@@ -362,7 +362,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     titleKey: 'dsgvo.recommendations.av1.title',
     descriptionKey: 'dsgvo.recommendations.av1.description',
     firstStepKey: 'dsgvo.recommendations.av1.firstStep',
-    legalReference: 'Art. 28 Abs. 1, 3 DSGVO, §62 BDSG',
+    legalReference: 'Art. 28 Abs. 1, 3 DSGVO',
     dsbReference: 'DSK-Kurzpapier Nr. 13 (Auftragsverarbeitung)',
   },
   {
@@ -384,7 +384,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     titleKey: 'dsgvo.recommendations.av3.title',
     descriptionKey: 'dsgvo.recommendations.av3.description',
     firstStepKey: 'dsgvo.recommendations.av3.firstStep',
-    legalReference: 'Art. 28 Abs. 2, 4 DSGVO',
+    legalReference: 'Art. 28 Abs. 2 DSGVO',
     dsbReference: 'DSK-Kurzpapier Nr. 13',
     checklistKey: 'dsgvo.recommendations.av3.checklist',
   },

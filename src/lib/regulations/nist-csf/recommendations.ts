@@ -39,7 +39,6 @@ export const RECOMMENDATIONS: Recommendation[] = [
     firstStepKey: 'nist-csf.recommendations.gv2.firstStep',
     legalReference: 'NIST CSF 2.0 GV.RM-01, GV.RM-02, GV.RR-01',
     bsiReference: 'ISMS.1, BSI-Standard 200-2',
-    checklistKey: 'nist-csf.recommendations.gv2.checklist',
   },
 
   // ============================================================
@@ -64,9 +63,8 @@ export const RECOMMENDATIONS: Recommendation[] = [
     titleKey: 'nist-csf.recommendations.id2.title',
     descriptionKey: 'nist-csf.recommendations.id2.description',
     firstStepKey: 'nist-csf.recommendations.id2.firstStep',
-    legalReference: 'NIST CSF 2.0 ID.RA-01, ID.RA-02, ID.RA-03',
+    legalReference: 'NIST CSF 2.0 ID.RA-03, ID.RA-04, ID.RA-05',
     bsiReference: 'BSI-Standard 200-3',
-    checklistKey: 'nist-csf.recommendations.id2.checklist',
   },
 
   // ============================================================
@@ -91,8 +89,8 @@ export const RECOMMENDATIONS: Recommendation[] = [
     titleKey: 'nist-csf.recommendations.pr2.title',
     descriptionKey: 'nist-csf.recommendations.pr2.description',
     firstStepKey: 'nist-csf.recommendations.pr2.firstStep',
-    legalReference: 'NIST CSF 2.0 PR.AT-01, PR.AT-02, PR.DS-01',
-    bsiReference: 'ORP.3, CON.1',
+    legalReference: 'NIST CSF 2.0 PR.AT-01, PR.AT-02',
+    bsiReference: 'ORP.3',
   },
 
   // ============================================================
@@ -106,7 +104,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     titleKey: 'nist-csf.recommendations.de1.title',
     descriptionKey: 'nist-csf.recommendations.de1.description',
     firstStepKey: 'nist-csf.recommendations.de1.firstStep',
-    legalReference: 'NIST CSF 2.0 DE.CM-01, DE.CM-02, DE.CM-03',
+    legalReference: 'NIST CSF 2.0 DE.CM-01, DE.CM-09',
     bsiReference: 'OPS.1.1.4, DER.1',
   },
   {
@@ -119,7 +117,6 @@ export const RECOMMENDATIONS: Recommendation[] = [
     firstStepKey: 'nist-csf.recommendations.de2.firstStep',
     legalReference: 'NIST CSF 2.0 DE.AE-02, DE.AE-03, DE.AE-06',
     bsiReference: 'DER.1, DER.2.1',
-    checklistKey: 'nist-csf.recommendations.de2.checklist',
   },
 
   // ============================================================
@@ -144,7 +141,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     titleKey: 'nist-csf.recommendations.rs2.title',
     descriptionKey: 'nist-csf.recommendations.rs2.description',
     firstStepKey: 'nist-csf.recommendations.rs2.firstStep',
-    legalReference: 'NIST CSF 2.0 RS.AN-03, RS.AN-06, RS.MI-01',
+    legalReference: 'NIST CSF 2.0 ID.IM-02',
     bsiReference: 'DER.2.1, DER.2.3',
   },
 
@@ -170,9 +167,8 @@ export const RECOMMENDATIONS: Recommendation[] = [
     titleKey: 'nist-csf.recommendations.rc2.title',
     descriptionKey: 'nist-csf.recommendations.rc2.description',
     firstStepKey: 'nist-csf.recommendations.rc2.firstStep',
-    legalReference: 'NIST CSF 2.0 RC.RP-04, RC.RP-05, RC.CO-03',
+    legalReference: 'NIST CSF 2.0 RC.RP-03, RC.RP-05, ID.IM-02',
     bsiReference: 'DER.4, BSI-Standard 200-4',
-    checklistKey: 'nist-csf.recommendations.rc2.checklist',
   },
 ];
 
