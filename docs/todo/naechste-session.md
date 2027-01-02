@@ -66,11 +66,11 @@ Einzelheiten in `docs/pruefprotokoll/2026-11-14-wortlautpruefung.md`.
 - [x] BSI C5: am 14.11. auf C5:2026 umgestellt (BSI empfiehlt ihn für Prüfzeiträume mit Ende ab 1.6.2027).
 - [ ] Selbst gegenlesen: die Zuordnungstabelle C5:2020 → C5:2026 im Nachtrag des Protokolls. Falls die Zielgruppe überwiegend früher endende Prüfzeiträume hat, wäre C5:2020 die passendere Fassung.
 - [x] BSI-KritisV: gilt am 14.11.2026 weiter (zuletzt geändert 15.5.2026). Nach ihrem § 12 tritt sie außer Kraft, sobald die Rechtsverordnung nach § 4 Abs. 3 und § 5 Abs. 1 KRITIS-Dachgesetz in Kraft tritt.
-- [ ] Beobachten: Sobald diese Verordnung in Kraft ist, die Zusatzzeile „BSI-KritisV“ bei 26 KRITIS-Fragen ersetzen. Stand 27.12.2026: noch nicht in Kraft.
+- [ ] Beobachten: Sobald diese Verordnung in Kraft ist, die Zusatzzeile „BSI-KritisV“ bei 26 KRITIS-Fragen ersetzen. Stand 2.1.2027: BSI-KritisV unverändert im Bestand.
 - [x] Quellenstand am 27.12.2026 neu geprüft (`docs/pruefprotokoll/2026-12-27-quellenstand.md`): nur das BSIG ist geändert (G v. 30.11.2026). Im Hilfetext von KRITIS `rm-q3` ist der Satz zur Nachweispflicht für die Angriffserkennung gestrichen.
 - [ ] Entscheiden: Neue Pflicht in § 31 Abs. 3 BSIG (automatisierte Übermittlung von Indikatoren an das BSI) hat keine Frage im Tool. Sie greift frühestens zwölf Monate, nachdem das BSI die Anforderungen veröffentlicht hat.
 - [ ] Zum 11.12.2027: „§ 65 BSIG“ (Bußgeld) wird § 68 (BGBl. 2026 I Nr. 355). Im Tool stehen 23 Stellen.
-- [ ] Prüfen: Gesetz vom 21.12.2026 (BGBl. 2026 I Nr. 412) ändert AO und HGB. Aufbewahrungsfristen in den DSGVO-Texten (10 und 8 Jahre) dagegenlegen, sobald der Wortlaut eingearbeitet ist.
+- [x] Gesetz vom 21.12.2026 (BGBl. 2026 I Nr. 412) am 2.1.2027 geprüft: Es ändert die Form der Aufbewahrung (§ 147 Abs. 2 AO, § 257 Abs. 3 HGB), nicht die Fristen. Die Angaben 10 und 8 Jahre in der App stimmen (Nachtrag im Protokoll vom 30.12.2026).
 - [x] Wortlautprotokoll am 27.12.2026 geteilt (50-KB-Grenze): Zwischenstände zu ASVS 4.0.3, C5:2020 und ISA 6.0.2 stehen in `2026-11-14-wortlautpruefung-archiv.md`.
 - [x] VDA ISA: am 14.11. auf 2027.1 umgestellt (Grundlage für ab 1.1.2027 beauftragte Assessments; 30 von 36 verwendeten Controls unverändert).
 - [ ] Selbst gegenlesen: die drei neu zugeordneten Prototypenschutz-Fragen im Nachtrag des Protokolls.
@@ -79,12 +79,12 @@ Einzelheiten in `docs/pruefprotokoll/2026-11-14-wortlautpruefung.md`.
 - [ ] Selbst gegenlesen: Nachtrag 3 und die beiden Wortlautdateien.
 - [x] Nachprüfung am 30.12.2026 (`docs/pruefprotokoll/2026-12-30-nachpruefung-empfehlungen.md`): nicht angezeigte Felder (39 geändert), `dt2`/`dt3`, 16 Grundschutz-Listen (14 neu gefasst), C5 im Volltext, 16 Ergebnisseiten im Browser.
 - [ ] Selbst gegenlesen: die beiden Tabellen im Protokoll vom 30.12.2026.
-- [ ] Weiter nicht geprüft bei den Empfehlungen: ISO 27001, ISO 22301, PCI DSS, SOC 2 und die Safeguard-Nummern der CIS Controls (Texte nur gegen Kauf, Lizenzannahme oder Anmeldung); Geltungsstand des Beschlusses (EU) 2021/914; C5-Empfehlungen nicht Satz für Satz.
+- [ ] Weiter nicht geprüft bei den Empfehlungen: ISO 27001, ISO 22301, PCI DSS, SOC 2 und die Safeguard-Nummern der CIS Controls (Texte nur gegen Kauf, Lizenzannahme oder Anmeldung); Geltungsstand des Beschlusses (EU) 2021/914 (EUR-Lex lässt keinen automatisierten Abruf zu); C5-Empfehlungen nicht Satz für Satz.
 - [x] TISAX-Hilfetexte: Erfahrungsaussagen ohne Quelle am 27.12.2026 durch Wortlaut aus VDA ISA 2027.1 und Teilnehmerhandbuch 2.8 ersetzt oder gestrichen (18 Fragen).
 - [ ] Selbst gegenlesen: die Tabelle dazu im Protokoll vom 27.12.2026.
 - [x] TISAX am 27.12.2026 ganz gegen den VDA ISA 2027.1 gelegt: alle 36 Hilfetexte, alle 24 Empfehlungen, 35 Stufentexte mit Normbezug (Nachtrag 2 im Protokoll vom 27.12.2026).
 - [ ] Selbst gegenlesen: die beiden Tabellen dazu.
-- [ ] Nicht geprüft bei TISAX: 109 Stufentexte ohne Normbezug und die Empfehlungsanzeige auf der Ergebnisseite.
+- [ ] Nicht geprüft bei TISAX: 109 Stufentexte ohne Normbezug. Die Empfehlungsanzeige auf der Ergebnisseite ist am 2.1.2027 geprüft (24 Empfehlungen, deutsch und englisch).
 
 ## Testwerkzeug
 

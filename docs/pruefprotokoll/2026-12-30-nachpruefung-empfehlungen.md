@@ -104,3 +104,12 @@ Quellen abgerufen am 27.12.2026 (BSI-Kompendium Edition 2023, C5:2026-Auswertung
 | owasp-asvs | `iv2` | `owaspReference` | OWASP Top 10 A03:2021, CWE-116 | OWASP Top 10 A03:2021, CWE-89 |
 | owasp-asvs | `cr2` | `owaspReference` | OWASP Top 10 A02:2021, CWE-320 | OWASP Top 10 A02:2021, CWE-916 |
 | owasp-asvs | `el1` | `owaspReference` | OWASP Top 10 A09:2021, CWE-532 | OWASP Top 10 A04:2021, CWE-209 |
+
+## Nachtrag 2.1.2027: vier offene Punkte aus der TODO-Liste
+
+Keine Änderung an Texten oder Code.
+
+- **Aufbewahrungsfristen (Gesetz vom 21.12.2026, BGBl. 2026 I Nr. 412):** Gesetzestext von recht.bund.de gelesen. Es ersetzt § 147 Abs. 2 AO und § 257 Abs. 3 Satz 1 HGB (Aufbewahrung als Wiedergabe auf Datenträgern), nicht die Fristen. § 147 Abs. 3 AO und § 257 Abs. 4 HGB (gesetze-im-internet.de, abgerufen 2.1.2027) nennen weiter zehn Jahre für Bücher und Jahresabschlüsse, acht Jahre für Buchungsbelege, sechs Jahre für das Übrige. Die zwei Stellen der App (DSGVO-Hilfetext mit „Buchungsbelege nach 8 Jahren“, Grundschutz `ops3` mit „10 Jahre für Handelsbücher und Jahresabschlüsse, 8 Jahre für Buchungsbelege“) stimmen. Hinweis: Nach § 257 Abs. 4 Satz 2 HGB bewahren Kredit-, Versicherungs- und Wertpapierinstitute Buchungsbelege zehn Jahre auf; die App nennt diese Ausnahme nicht. In der AO sind die Änderungen durch Nr. 412 auf gesetze-im-internet.de noch nicht eingearbeitet.
+- **BSI-KritisV:** Stand 2.1.2027 unverändert im Bestand (zuletzt geändert 15.5.2026). In der Titelliste K von gesetze-im-internet.de steht zum KRITIS-Dachgesetz nur das Gesetz selbst, keine Verordnung. Eine Suche im Bundesgesetzblatt ist nicht erfolgt.
+- **Beschluss (EU) 2021/914, Geltungsstand:** nicht geprüft. EUR-Lex beantwortet automatisierte Abrufe nicht (leere Antwort); nicht umgangen.
+- **TISAX-Ergebnisseite:** deutsch und englisch mit Testantworten geladen, Reiter „Maßnahmenplan“, alle Kategorien aufgeklappt: 24 Empfehlungen, 24 Fundstellen mit „VDA ISA 2027.1“, kein `MISSING_MESSAGE`, keine Rohschlüssel. Testdaten entfernt.
