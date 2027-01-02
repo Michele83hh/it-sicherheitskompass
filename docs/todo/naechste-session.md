@@ -56,7 +56,8 @@ Die Idee: die gemeinsamen Maßnahmenthemen beschreiben und die Seite teilweise a
 - [x] Aussehen mit den Schriften „Schibsted Grotesk“ und „Public Sans“ am 2.1.2027 am lokalen Produktions-Build geprüft (Desktop und 320 px); keine Anfrage an fremde Server. Im Worktree baut nur `npx next build --webpack`, Turbopack scheitert an der `node_modules`-Junction.
 - [x] Acht Kleinigkeiten der Schlussprüfung behoben (Schrift der Schritt-Titel, Pfeil bei Tastaturfokus, Rahmen des Nebenknopfs 3,4:1, Hinweise als Liste, englische Begriffe, Test erweitert, Leerraum über Sprungziel, ungenutzte Farbe); dazu Trennstelle in „Sicherheits-regeln“.
 - [ ] Bekannt: „elf weitere“ und „15 Regelwerken“ stehen fest im Text der Startseite. Der Test „alle 15 Regelwerke sind registriert“ schlägt an, wenn sich die Zahl ändert; dann beide Texte anpassen.
-- [ ] Beim Nutzer offen für „Über das Projekt“: Prüfungsergebnis IT-Grundschutz-Praktiker und Stand der Auditor-Ausbildung, Foto, Text gegenlesen (Berufsjahre, „Berufung“), Schreibweise des Namens.
+- [x] Text „Über das Projekt“ vom Nutzer am 2.1.2027 bestätigt („Text passt so“).
+- [ ] Beim Nutzer offen für „Über das Projekt“: Prüfungsergebnis IT-Grundschutz-Praktiker und Stand der Auditor-Ausbildung (dann zwei Zeilen ergänzen), Foto.
 - [ ] Nächste Seite nach Ansatz C festlegen.
 - [ ] Die Prototypen `public/prototyp/hell.html` und `dunkel.html` liegen nur lokal und werden nicht committet.
 - [ ] Aufräumen: die `node_modules`-Junction im Worktree entfernen, sobald dort nicht mehr gearbeitet wird (`cmd //c "rmdir node_modules"`).
