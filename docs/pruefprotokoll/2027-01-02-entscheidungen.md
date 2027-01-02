@@ -44,7 +44,7 @@ Nicht geändert: SOC 2 `avlQ2`, `avl1` und die übrigen Wissensseiten nennen die
 
 **Entscheidung:** Keine bewertete Frage. Im Hilfetext von KRITIS `rm-q3` steht jetzt ein Hinweis auf die Pflicht.
 
-**Begründung:** Nach § 31 Abs. 3 BSIG (gesetze-im-internet.de) greift die Übermittlung „nicht früher als zwölf Monate nach der Veröffentlichung der Anforderungen gemäß Absatz 6“; nach Abs. 6 legt das BSI die Anforderungen fest und veröffentlicht sie. Solange sie fehlen, kann niemand die Pflicht erfüllen; eine Stufe ließe sich nicht wählen. Ob das BSI die Anforderungen schon veröffentlicht hat, ist nicht geprüft. Sobald sie vorliegen: Frage ergänzen.
+**Begründung:** Nach § 31 Abs. 3 BSIG (gesetze-im-internet.de) greift die Übermittlung „nicht früher als zwölf Monate nach der Veröffentlichung der Anforderungen gemäß Absatz 6“; nach Abs. 6 legt das BSI die Anforderungen fest und veröffentlicht sie. Solange sie fehlen, kann niemand die Pflicht erfüllen; eine Stufe ließe sich nicht wählen. Eine Suche auf bsi.bund.de am 2.1.2027 fand kein Dokument mit Anforderungen an Anbindung und Ausleitung nach § 31 Abs. 6; das ist ein Suchergebnis, kein Nachweis, dass es keines gibt. Sobald sie vorliegen: Frage ergänzen.
 
 ## 5. Gemeinsamer Fragenkern: Weg B verworfen, Weg A zurückgestellt
 
@@ -68,4 +68,4 @@ Nicht geändert: SOC 2 `avlQ2`, `avl1` und die übrigen Wissensseiten nennen die
 
 ## Checks
 
-`npx tsc --noEmit -p .` ohne Ausgabe, `npx vitest run` 134 bestanden. Im Browser nach Neustart des Dev-Servers: Mythen & Fakten, Mythos 8 zeigt den neuen Text und die neue Quelle. NIST CSF, Gap-Analyse, Bereich Protect: neuer Titel und neue Stufe 0 von `nist-pr-q3` sichtbar, „Endpoint-Protection“ nicht mehr; Testdaten entfernt. Die geänderten Hilfetexte bei CIS und KRITIS, die Säule-3-Seite, das Quiz, die Grundschutz-Stufe und alle englischen Seiten sind nicht im Browser angesehen.
+`npx tsc --noEmit -p .` ohne Ausgabe, `npx vitest run` 134 bestanden. Im Browser nach Neustart des Dev-Servers: Mythen & Fakten, Mythos 8 zeigt den neuen Text und die neue Quelle. NIST CSF, Gap-Analyse, Bereich Protect: neuer Titel und neue Stufe 0 von `nist-pr-q3` sichtbar, „Endpoint-Protection“ nicht mehr; Testdaten entfernt. Nachtrag: Säule-3-Seite (Nutzen, Szenario), Hilfetexte von `cis-vm-q3` und `rm-q3` und Stufe 3 von `con-q2` in Deutsch und Englisch sichtbar, alte Fassungen nicht; `nist-pr-q3` auch englisch (Titel, Hilfetext, Stufe 3); kein `MISSING_MESSAGE`; Testdaten entfernt. Nicht im Browser angesehen: Quizfrage 8 und die englische Seite „Mythen & Fakten“.
