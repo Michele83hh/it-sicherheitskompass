@@ -94,7 +94,7 @@ export default function HubPage() {
 
       {/* Einstieg */}
       <section className={`${WRAP} pt-11 pb-16 lg:pt-[72px] lg:pb-[88px]`}>
-        <h1 className={`${HEADING} max-w-[20ch] text-[clamp(36px,5.2vw,60px)] leading-[1.04] tracking-[-0.025em] hyphens-auto`}>
+        <h1 className={`${HEADING} max-w-[20ch] text-[clamp(36px,5.2vw,60px)] leading-[1.04] tracking-[-0.025em] hyphens-auto break-words`}>
           {t('hero.heading')}
         </h1>
         <p className="mt-5 max-w-[46ch] text-[19px] leading-relaxed text-[var(--slate)]">

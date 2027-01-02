@@ -5749,7 +5749,7 @@
         },
         "s2": {
           "title": "Find the gaps",
-          "desc": "For each framework you answer questions on four maturity levels. The questions name their reference in the law or standard."
+          "desc": "For each framework you answer questions with four maturity levels. The questions name their reference in the law or standard."
         },
         "s3": {
           "title": "Plan measures",
@@ -5759,7 +5759,7 @@
       "about": {
         "title": "A hobby became a calling",
         "p1": "I am André Michele Joannou. I worked in freight forwarding and logistics for around 20 years. There, IT security requirements usually arrive as a questionnaire: without explanation, with a deadline.",
-        "p2": "The compass started as a hobby. I wanted to understand what NIS2 and similar rules mean for such businesses. The hobby became a project covering 15 frameworks, the project sparked curiosity about how information security really works. And the curiosity became a calling: I am moving into information security.",
+        "p2": "The compass started as a hobby. I wanted to understand what NIS2 and similar rules mean for such businesses. The hobby became a project covering 15 frameworks, and the project sparked curiosity about how information security really works. And the curiosity became a calling: I am moving into information security.",
         "p3": "The compass is built with AI support; its content is checked against the texts of the laws and standards.",
         "cvTitle": "Freight forwarding and logistics",
         "cvDesc": "around 20 years of professional experience"
