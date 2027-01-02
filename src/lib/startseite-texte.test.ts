@@ -24,8 +24,10 @@ describe('Texte der Startseite', () => {
     expect(hub(en).about.p3).toMatch(/AI/);
   });
   it('nennt keine unbestätigten Abschlüsse und kein festes Datum', () => {
-    const s = JSON.stringify([hub(de).about, hub(en).about, hub(de).hero.heading, hub(de).hero.lead, hub(en).hero.heading, hub(en).hero.lead]);
-    expect(s).not.toMatch(/Praktiker|Auditor|TÜV|20\d\d/);
+    // Alles außer Seitentitel und Beschreibung (hero.title, hero.subtitle), die andere Seiten mitnutzen.
+    const ohne = (m: unknown) => ({ ...hub(m), hero: { ...hub(m).hero, title: '', subtitle: '' } });
+    const s = JSON.stringify([ohne(de), ohne(en)]);
+    expect(s).not.toMatch(/Praktiker|Auditor|TÜV|20\d\d|Pflicht|mandatory/);
   });
   it('Zahl der Regelwerke ist ein Parameter', () => {
     expect(hub(de).hero.ctaSecondary).toContain('{count}');

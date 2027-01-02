@@ -30,8 +30,8 @@ const THEME = {
   '--ink': '#12233f',
   '--signal': '#1f5bd8',
   '--signal-dark': '#1747ad',
-  '--mist': '#eef2f7',
   '--line': '#d7dee8',
+  '--edge': '#7f8ca3', // Rahmen des Nebenknopfs: 3,4:1 auf Weiß
   '--slate': '#5a6b85',
   fontFamily: 'var(--font-body), system-ui, sans-serif',
 } as React.CSSProperties;
@@ -111,17 +111,17 @@ export default function HubPage() {
           </Link>
           <a
             href="#regelwerke"
-            className={`inline-flex min-h-12 items-center rounded-[6px] border border-[var(--line)] bg-white px-[22px] py-2 text-base font-semibold text-[var(--ink)] hover:border-[var(--slate)] ${FOCUS}`}
+            className={`inline-flex min-h-12 items-center rounded-[6px] border border-[var(--edge)] bg-white px-[22px] py-2 text-base font-semibold text-[var(--ink)] hover:border-[var(--slate)] ${FOCUS}`}
           >
             {t('hero.ctaSecondary', { count: regulations.length })}
           </a>
         </div>
 
-        <p className="mt-10 flex flex-wrap gap-x-7 gap-y-2 text-[15px] text-[var(--slate)]">
-          <span>{t('facts.free')}</span>
-          <span>{t('facts.anonymous')}</span>
-          <span>{tFooter('legalDate')}</span>
-        </p>
+        <ul className="mt-10 flex flex-wrap gap-x-7 gap-y-2 text-[15px] text-[var(--slate)]">
+          <li>{t('facts.free')}</li>
+          <li>{t('facts.anonymous')}</li>
+          <li>{tFooter('legalDate')}</li>
+        </ul>
       </section>
 
       {/* Ablauf */}
@@ -135,8 +135,8 @@ export default function HubPage() {
           <ol className="mt-11 grid gap-7 lg:grid-cols-3 lg:gap-10">
             {([1, 2, 3] as const).map((n) => (
               <li key={n} className="border-t-2 border-[var(--ink)] pt-[18px]">
-                <span className="mb-2.5 block text-[15px] font-[650] text-[var(--signal)]">{n}</span>
-                <h3 className="text-xl font-[650] text-[var(--ink)]">{t(`steps.s${n}.title`)}</h3>
+                <span className="mb-2.5 block font-[family-name:var(--font-display)] text-[15px] font-[650] text-[var(--signal)]">{n}</span>
+                <h3 className="font-[family-name:var(--font-display)] text-xl font-[650] text-[var(--ink)]">{t(`steps.s${n}.title`)}</h3>
                 <p className="mt-2 text-base text-[var(--slate)]">{t(`steps.s${n}.desc`)}</p>
               </li>
             ))}
@@ -145,7 +145,7 @@ export default function HubPage() {
       </section>
 
       {/* Regelwerke */}
-      <section id="regelwerke" className="scroll-mt-20 border-t border-[var(--line)]">
+      <section id="regelwerke" className="border-t border-[var(--line)]">
         <div className={`${WRAP} py-16 lg:py-[88px]`}>
           <h2 className={`${HEADING} text-[clamp(28px,3.4vw,38px)] leading-[1.12] tracking-[-0.018em]`}>
             {t('directAccessTitle')}
@@ -173,7 +173,7 @@ export default function HubPage() {
                       {t('regulationQuestions', { count: reg.questions.length })}
                     </p>
                   </div>
-                  <ArrowRight className="size-4 flex-shrink-0 text-[var(--slate)] opacity-0 transition-opacity group-hover:opacity-100" aria-hidden="true" />
+                  <ArrowRight className="size-4 flex-shrink-0 text-[var(--slate)] opacity-0 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100" aria-hidden="true" />
                 </Link>
               );
             })}
@@ -182,7 +182,7 @@ export default function HubPage() {
       </section>
 
       {/* Über das Projekt */}
-      <section id="ueber" className="scroll-mt-20 border-t border-[var(--line)]">
+      <section id="ueber" className="border-t border-[var(--line)]">
         <div className={`${WRAP} py-16 lg:py-[88px]`}>
           <h2 className={`${HEADING} max-w-[22ch] text-[clamp(28px,3.4vw,38px)] leading-[1.12] tracking-[-0.018em]`}>
             {t('about.title')}

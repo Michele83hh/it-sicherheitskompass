@@ -5734,7 +5734,7 @@
         "ctaPrimary": "Start the full check",
         "ctaSecondary": "View all {count} frameworks"
       },
-      "directAccessTitle": "Go directly to a regulation",
+      "directAccessTitle": "Go directly to a framework",
       "regulationQuestions": "{count} questions",
       "facts": {
         "free": "Free of charge, no sign-up",
