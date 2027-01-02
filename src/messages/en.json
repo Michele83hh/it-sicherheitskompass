@@ -3101,7 +3101,7 @@
         "tooltip": "§30(1) BSIG requires appropriate, proportionate and effective technical and organisational measures and their documentation (sentence 3). The law does not prescribe a specific management system; an ISMS is the usual framework. See BSI building block ISMS.1 (security management)."
       },
       "rmQ3": {
-        "help": "Attack detection systems (SzA) comprise technical measures such as SIEM systems, IDS/IPS, log analysis and anomaly detection. In its guidance, the BSI distinguishes three areas: logging (collecting logs), detection (recognising attacks) and response (reacting to detected attacks).",
+        "help": "Attack detection systems (SzA) comprise technical measures such as SIEM systems, IDS/IPS, log analysis and anomaly detection. In its guidance, the BSI distinguishes three areas: logging (collecting logs), detection (recognising attacks) and response (reacting to detected attacks). Note: Under Section 31(3) BSIG, availability indicators and indicators of attacks must also be transmitted to the BSI automatically – no earlier than twelve months after the BSI has published the requirements (Section 31(6) BSIG). This obligation is not assessed here.",
         "maturity": {
           "level0": "No attack detection systems in use",
           "level1": "Basic log collection in place, but no systematic evaluation or detection",
@@ -5234,7 +5234,7 @@
           "level0": "No data backup concept — backups are not created or only sporadically, no recovery tests",
           "level1": "Backups are created, but without a documented concept — no defined backup intervals, no storage location defined, no restore tests",
           "level2": "Documented data backup concept with defined backup cycles, an external storage location (e.g. offsite medium or cloud), occasional restore tests",
-          "level3": "Complete data backup concept per CON.3 with automated backups, the 3-2-1 rule (3 copies, 2 media, 1 offsite), regular documented restore tests, ransomware-resistant backups (e.g. immutable storage)"
+          "level3": "Complete data backup concept per CON.3 with automated backups, several copies on different media stored physically separate (e.g. following the 3-2-1 rule of thumb, which is not taken from CON.3), regular documented restore tests, ransomware-resistant backups (e.g. immutable storage)"
         },
         "title": "Has a data backup concept been created, and are backups performed and tested regularly?",
         "tooltip": "IT-Grundschutz module CON.3 (Compendium, Edition 2023) covers a data backup concept. It should define which data is backed up how often, where backups are stored and how restoration is tested."
@@ -7847,9 +7847,9 @@
       "components": {
         "backup-3-2-1": {
           "name": "3-2-1 Backup Strategy",
-          "scenario": "A print shop is hit by ransomware. All files encrypted, including the backup on the network share. The only remaining backup set is 8 months old. Result: €45,000 ransom payment and still 3 months of data reconstruction.\n\nThe 3-2-1 rule prevents exactly this scenario: 3 copies, 2 different media, 1 copy offsite.",
+          "scenario": "A print shop is hit by ransomware. All files encrypted, including the backup on the network share. The only remaining backup set is 8 months old. Result: €45,000 ransom payment and still 3 months of data reconstruction.\n\nThe 3-2-1 rule addresses exactly this: 3 copies, 2 different media, 1 copy offsite.",
           "solution": "1. Automatic daily backup to local storage (NAS or server)\n2. Second copy on different medium (external hard drive or tape)\n3. Third copy offsite: cloud backup or off-site rotation\n4. Monthly restore test: can you actually recover?\n5. Enable backup encryption and securely store keys",
-          "benefit": "The 3-2-1 strategy makes you immune to ransomware extortion. Recovery time drops from weeks to hours. Cyber insurers require this strategy as a minimum standard.",
+          "benefit": "With an offsite copy that is disconnected from the network, one backup survives even if ransomware encrypts the drives it can reach. Only a restore test shows whether recovery actually works.",
           "nextStep": "Check your current backup situation with our checklist and implement the missing elements of the 3-2-1 rule.",
           "legal": {
             "nis2": "Backup management and recovery concepts as part of risk measures",
@@ -9902,8 +9902,8 @@
         },
         "m8": {
           "myth": "We have a backup — nothing can happen to us",
-          "fact": "A backup is essential, but: Is it regularly tested? Is it stored offline/air-gapped? Modern ransomware specifically searches for backups and encrypts them too. The 3-2-1 rule is the minimum.",
-          "source": "BSI IT-Grundschutz Compendium CON.3"
+          "fact": "A backup is essential, but: Is it regularly tested? Is it stored physically separate from the systems it backs up? Many ransomware variants search for network drives with write access and encrypt the backups there as well. As a rule of thumb, follow the 3-2-1 rule: 3 copies, 2 different media, 1 copy offsite.",
+          "source": "BSI IT-Grundschutz Compendium CON.3 (ransomware, separate storage); 3-2-1 rule: US-CERT, \"Data Backup Options\""
         },
         "m9": {
           "myth": "Data protection and IT security are the same thing",
@@ -11426,7 +11426,7 @@
           "c": "Only before major updates",
           "d": "Backups are overrated",
           "correct": "b",
-          "explanation": "The 3-2-1 rule recommends: 3 copies, 2 different media, 1 copy offsite. Daily for business-critical data, weekly as minimum."
+          "explanation": "What matters is how much data loss you can tolerate: anything created since the last backup is lost in an emergency. In addition, follow the 3-2-1 rule of thumb: 3 copies, 2 different media, 1 copy offsite."
         },
         "q9": {
           "question": "What does 'Social Engineering' mean?",
@@ -13795,7 +13795,7 @@
       "vmQ3": {
         "title": "Are email and browser protection measures as well as anti-malware solutions in place?",
         "tooltip": "CIS Controls 9-10: Email/Browser Protection and Malware Defense",
-        "help": "Email and browsers are the most common entry points for malware.",
+        "help": "This question combines CIS Control 9 (Email and Web Browser Protections) and CIS Control 10 (Malware Defenses). If the parts are implemented to different degrees, choose the level of the weaker part.",
         "maturity": {
           "level0": "There is no malware protection and no email or web filter.",
           "level1": "Antivirus is installed on some devices but not managed centrally.",
@@ -14450,14 +14450,14 @@
         }
       },
       "prQ3": {
-        "title": "Are technical safeguards such as encryption and endpoint protection in place?",
+        "title": "Is data protected at rest, in transit and in use, for example through encryption?",
         "tooltip": "NIST CSF 2.0 PR.DS: Data Security",
-        "help": "Technical controls complement organizational measures.",
+        "help": "PR.DS requires protecting the confidentiality, integrity and availability of data-at-rest (PR.DS-01), data-in-transit (PR.DS-02) and data-in-use (PR.DS-10).",
         "maturity": {
-          "level0": "There is neither encryption nor endpoint protection.",
-          "level1": "Individual devices have antivirus; encryption is used only sporadically.",
-          "level2": "Encryption and endpoint protection are set up on important systems according to documented rules.",
-          "level3": "All devices are protected and encrypted under central management; the measures are adapted to new threats."
+          "level0": "Data is protected neither on storage media nor in transit.",
+          "level1": "Protection is sporadic, for example individual laptops or individual connections are encrypted.",
+          "level2": "Stored and transmitted data is protected on important systems according to documented rules.",
+          "level3": "Protection covers all systems, is managed centrally and reviewed regularly; data in use is covered as well."
         }
       },
       "deQ1": {

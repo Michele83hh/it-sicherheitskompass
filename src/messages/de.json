@@ -3103,7 +3103,7 @@
       "rmQ3": {
         "title": "Werden Systeme zur Angriffserkennung (SzA) gemäß §31 Abs. 2 BSIG eingesetzt?",
         "tooltip": "§31 Abs. 2 BSIG verpflichtet Betreiber kritischer Anlagen, für die informationstechnischen Systeme, Komponenten und Prozesse, die für die Funktionsfähigkeit der kritischen Anlagen maßgeblich sind, Systeme zur Angriffserkennung einzusetzen. Diese müssen geeignete Parameter und Merkmale aus dem laufenden Betrieb kontinuierlich und automatisch erfassen und auswerten.",
-        "help": "Systeme zur Angriffserkennung (SzA) umfassen technische Maßnahmen wie SIEM-Systeme, IDS/IPS, Log-Analyse und Anomalieerkennung. Das BSI unterscheidet in seiner Orientierungshilfe drei Bereiche: Protokollierung (Logs sammeln), Detektion (Angriffe erkennen) und Reaktion (auf erkannte Angriffe reagieren).",
+        "help": "Systeme zur Angriffserkennung (SzA) umfassen technische Maßnahmen wie SIEM-Systeme, IDS/IPS, Log-Analyse und Anomalieerkennung. Das BSI unterscheidet in seiner Orientierungshilfe drei Bereiche: Protokollierung (Logs sammeln), Detektion (Angriffe erkennen) und Reaktion (auf erkannte Angriffe reagieren). Hinweis: Nach §31 Abs. 3 BSIG sind außerdem Verfügbarkeitsindikatoren und Indikatoren zu Angriffen automatisiert an das BSI zu übermitteln – frühestens zwölf Monate, nachdem das BSI die Anforderungen dazu veröffentlicht hat (§31 Abs. 6 BSIG). Diese Pflicht wird hier nicht bewertet.",
         "maturity": {
           "level0": "Keine Systeme zur Angriffserkennung im Einsatz",
           "level1": "Grundlegende Log-Sammlung vorhanden, aber keine systematische Auswertung oder Detektion",
@@ -5236,7 +5236,7 @@
           "level0": "Kein Datensicherungskonzept — Backups werden nicht oder nur sporadisch erstellt, keine Wiederherstellungstests",
           "level1": "Backups werden erstellt, aber ohne dokumentiertes Konzept — keine definierten Sicherungsintervalle, kein Aufbewahrungsort festgelegt, keine Rücksicherungstests",
           "level2": "Dokumentiertes Datensicherungskonzept mit definierten Sicherungszyklen, externem Aufbewahrungsort (z.B. ausgelagertes Medium oder Cloud), gelegentliche Rücksicherungstests",
-          "level3": "Vollständiges Datensicherungskonzept nach CON.3 mit automatisierten Backups, 3-2-1-Regel (3 Kopien, 2 Medien, 1 extern), regelmäßigen dokumentierten Rücksicherungstests, Ransomware-resistente Backups (z.B. Immutable Storage)"
+          "level3": "Vollständiges Datensicherungskonzept nach CON.3 mit automatisierten Backups, mehreren Kopien auf verschiedenen Medien und räumlich getrennter Aufbewahrung (z. B. nach der 3-2-1-Faustregel, die nicht aus CON.3 stammt), regelmäßigen dokumentierten Rücksicherungstests, Ransomware-resistente Backups (z.B. Immutable Storage)"
         }
       },
       "conQ3": {
@@ -7847,9 +7847,9 @@
       "components": {
         "backup-3-2-1": {
           "name": "3-2-1-Backup-Strategie",
-          "scenario": "Eine Druckerei wird von Ransomware getroffen. Alle Dateien verschlüsselt, auch das Backup auf der Netzwerkfreigabe. Der einzige verbleibende Backup-Satz ist 8 Monate alt. Ergebnis: 45.000 € Lösegeldzahlung und trotzdem 3 Monate Datenrekonstruktion.\n\nDie 3-2-1-Regel verhindert genau dieses Szenario: 3 Kopien, 2 verschiedene Medien, 1 Kopie extern.",
+          "scenario": "Eine Druckerei wird von Ransomware getroffen. Alle Dateien verschlüsselt, auch das Backup auf der Netzwerkfreigabe. Der einzige verbleibende Backup-Satz ist 8 Monate alt. Ergebnis: 45.000 € Lösegeldzahlung und trotzdem 3 Monate Datenrekonstruktion.\n\nDie 3-2-1-Regel setzt genau hier an: 3 Kopien, 2 verschiedene Medien, 1 Kopie extern.",
           "solution": "1. Automatisches tägliches Backup auf lokalen Speicher (NAS oder Server)\n2. Zweite Kopie auf anderem Medium (externe Festplatte oder Band)\n3. Dritte Kopie extern: Cloud-Backup oder Off-Site-Rotation\n4. Monatlicher Restore-Test: Können Sie tatsächlich wiederherstellen?\n5. Backup-Verschlüsselung aktivieren und Schlüssel sicher verwahren",
-          "benefit": "Die 3-2-1-Strategie macht Sie immun gegen Ransomware-Erpressung. Wiederherstellungszeit sinkt von Wochen auf Stunden. Cyber-Versicherungen fordern diese Strategie als Mindeststandard.",
+          "benefit": "Mit einer externen, vom Netz getrennten Kopie bleibt eine Sicherung erhalten, auch wenn Ransomware die erreichbaren Laufwerke verschlüsselt. Ob die Wiederherstellung funktioniert, zeigt erst der Restore-Test.",
           "nextStep": "Prüfen Sie Ihre aktuelle Backup-Situation mit unserer Checkliste und implementieren Sie die fehlenden Elemente der 3-2-1-Regel.",
           "legal": {
             "nis2": "Backup-Management und Wiederherstellungskonzepte als Teil der Risikomaßnahmen",
@@ -9902,8 +9902,8 @@
         },
         "m8": {
           "myth": "Wir haben ein Backup — uns kann nichts passieren",
-          "fact": "Ein Backup ist essenziell, aber: Wird es regelmäßig getestet? Ist es offline/air-gapped gespeichert? Moderne Ransomware sucht gezielt nach Backups und verschlüsselt sie mit. Die 3-2-1-Regel ist Minimum.",
-          "source": "BSI IT-Grundschutz-Kompendium CON.3"
+          "fact": "Ein Backup ist essenziell, aber: Wird es regelmäßig getestet? Wird es räumlich getrennt von den gesicherten Systemen aufbewahrt? Viele Ransomware-Varianten suchen nach Netzlaufwerken mit Schreibzugriff und verschlüsseln die Sicherungen dort mit. Als Faustregel gilt die 3-2-1-Regel: 3 Kopien, 2 verschiedene Medien, 1 Kopie außer Haus.",
+          "source": "BSI IT-Grundschutz-Kompendium CON.3 (Ransomware, getrennte Aufbewahrung); 3-2-1-Regel: US-CERT, „Data Backup Options“"
         },
         "m9": {
           "myth": "Datenschutz und IT-Sicherheit sind das Gleiche",
@@ -11426,7 +11426,7 @@
           "c": "Nur vor grossen Updates",
           "d": "Backups sind überbewertet",
           "correct": "b",
-          "explanation": "Die 3-2-1-Regel empfiehlt: 3 Kopien, 2 verschiedene Medien, 1 Kopie extern. Täglich für geschäftskritische Daten, wöchentlich als Minimum."
+          "explanation": "Maßgeblich ist, wie viel Datenverlust Sie verkraften: Was seit der letzten Sicherung entstanden ist, ist im Ernstfall verloren. Ergänzend gilt die 3-2-1-Faustregel: 3 Kopien, 2 verschiedene Medien, 1 Kopie extern."
         },
         "q9": {
           "question": "Was bedeutet 'Social Engineering'?",
@@ -13795,7 +13795,7 @@
       "vmQ3": {
         "title": "Sind E-Mail- und Browser-Schutzmaßnahmen sowie Anti-Malware-Lösungen im Einsatz?",
         "tooltip": "CIS Controls 9-10: E-Mail/Browser-Schutz und Malware-Abwehr",
-        "help": "E-Mail und Browser sind die häufigsten Einfallstore für Malware.",
+        "help": "Die Frage fasst CIS Control 9 (E-Mail- und Browser-Schutz) und CIS Control 10 (Malware-Abwehr) zusammen. Sind die Teile unterschiedlich weit umgesetzt, wählen Sie die Stufe des schwächeren Teils.",
         "maturity": {
           "level0": "Es gibt keinen Schutz vor Schadsoftware und keinen E-Mail- oder Web-Filter.",
           "level1": "Ein Virenschutz ist auf einigen Geräten installiert, wird aber nicht zentral verwaltet.",
@@ -14450,14 +14450,14 @@
         }
       },
       "prQ3": {
-        "title": "Sind technische Schutzmaßnahmen wie Verschlüsselung und Endpoint-Protection im Einsatz?",
+        "title": "Sind Daten bei der Speicherung, der Übertragung und der Verwendung geschützt, zum Beispiel durch Verschlüsselung?",
         "tooltip": "NIST CSF 2.0 PR.DS: Data Security (Datensicherheit)",
-        "help": "Technische Kontrollen ergänzen organisatorische Maßnahmen.",
+        "help": "PR.DS verlangt, Vertraulichkeit, Integrität und Verfügbarkeit von gespeicherten Daten (PR.DS-01), übertragenen Daten (PR.DS-02) und Daten in Verwendung (PR.DS-10) zu schützen.",
         "maturity": {
-          "level0": "Es gibt weder Verschlüsselung noch Schutz der Endgeräte.",
-          "level1": "Einzelne Geräte haben Virenschutz; verschlüsselt wird nur vereinzelt.",
-          "level2": "Verschlüsselung und Endgeräteschutz sind nach dokumentierten Vorgaben auf den wichtigen Systemen eingerichtet.",
-          "level3": "Alle Geräte sind zentral verwaltet geschützt und verschlüsselt; die Maßnahmen werden an neue Bedrohungen angepasst."
+          "level0": "Daten sind weder auf Datenträgern noch bei der Übertragung geschützt.",
+          "level1": "Geschützt wird nur vereinzelt, etwa einzelne Laptops oder einzelne Verbindungen sind verschlüsselt.",
+          "level2": "Gespeicherte und übertragene Daten sind nach dokumentierten Vorgaben auf den wichtigen Systemen geschützt.",
+          "level3": "Der Schutz gilt für alle Systeme, wird zentral verwaltet und regelmäßig überprüft; auch Daten in Verwendung sind berücksichtigt."
         }
       },
       "deQ1": {

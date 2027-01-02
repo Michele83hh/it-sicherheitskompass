@@ -20,20 +20,20 @@ Die Vorschläge stehen in `docs/pruefprotokoll/2026-11-14-fragen-vorschlaege.md`
 - [x] Antwort „trifft nicht zu“ eingeführt (Abschnitt 3.2), bei 21 Fragen.
 - [ ] Selbst prüfen: Ist die Auswahl der 21 Fragen richtig? Sie ist KI-erstellt. Liste in Abschnitt 3.2 der Vorschläge.
 - [x] NIS2-Fragen, die über die Richtlinie hinausgehen (Abschnitt 3.4): Frist aus `bc-q2` entfernt, drei Fragen gekennzeichnet. Am deutschen Wortlaut von Art. 21 Abs. 2 geprüft, Einordnung bestätigt.
-- [ ] Entscheiden: Sollen die drei gekennzeichneten NIS2-Fragen weiter in den Wert eingehen? Derzeit ja.
+- [x] Die gekennzeichneten NIS2-Fragen gehen weiter in den Wert ein (KI-Entscheidung vom 2.1.2027, `docs/pruefprotokoll/2027-01-02-entscheidungen.md`).
 - [x] Gleiche Stellen außerhalb von NIS2: DSGVO `tom-q3` und CIS-Empfehlung `rn1` am 27.12.2026 bereinigt (`docs/pruefprotokoll/2026-12-27-quellenstand.md`).
-- [ ] Die 3-2-1-Regel steht noch in Texten zu SOC 2 (`avlQ2`, `avl1`), IT-Grundschutz (`conQ2`) und auf den Wissensseiten. Nicht an einer Norm belegt.
+- [x] 3-2-1-Regel: bleibt als Faustregel (Quelle US-CERT), fünf Stellen mit Normzuschreibung oder unbelegten Versprechen korrigiert (KI-Entscheidung vom 2.1.2027, `docs/pruefprotokoll/2027-01-02-entscheidungen.md`).
 - [x] Doppelungen je Regelwerk: abgegrenzt statt gestrichen, 42 Texte je Sprache (Abschnitt 4a).
 - [ ] Selbst gegenlesen: die Tabelle in Abschnitt 4a, vor allem die neu gefassten Fragen DORA `rt-q4` und DSGVO `dv-q2`.
 - [x] Normbezüge DORA: `da-q2` und die Zusatzzeilen sind am 14.11. am Amtstext geklärt (Wortlautprüfung).
 - [ ] Normbezug klären: PCI DSS `ac-q2` (Req. 7.2 oder 7.3). Der Normtext lag nicht vor.
 - [x] Übrige Punkte aus Abschnitt 4: Einzelbefunde, Abkürzungen, lange Titel (Abschnitt 4b).
-- [ ] Entscheiden: `cis-vm-q3` und `nist-pr-q3` teilen? (Abschnitt 3.6, Begründung in 4b)
+- [x] `cis-vm-q3` und `nist-pr-q3` nicht geteilt; `nist-pr-q3` auf PR.DS zugeschnitten, `cis-vm-q3` mit Auswahlhinweis (KI-Entscheidung vom 2.1.2027, `docs/pruefprotokoll/2027-01-02-entscheidungen.md`).
 - [ ] Selbst gegenlesen: die gekürzten DSGVO-Titel (23 Stück) gegen den Wortlaut der Artikel.
 - [x] „Wie“-Fragen bei SOC 2 und ISO 27001 umformuliert, 29 Titel je Sprache (Abschnitt 3.3).
 - [ ] Selbst gegenlesen: die 29 neuen Titel in der Gap-Analyse von SOC 2 und ISO 27001.
 - [x] Kern und Vertiefung bei DSGVO eingeschaltet (Abschnitt 3.1).
-- [ ] Gemeinsamer Fragenkern: Weg A oder B (Abschnitt 5). Erst nach dem Gegenlesen der 49 Themen.
+- [x] Gemeinsamer Fragenkern: Weg B verworfen, Weg A zurückgestellt, bis die 49 Themen gegengelesen sind oder Nutzung mehrerer Regelwerke belegt ist (KI-Entscheidung vom 2.1.2027, `docs/pruefprotokoll/2027-01-02-entscheidungen.md`).
 
 ## 3. Ausrichtung besprechen: Umsetzung für ISO-27001-Audits (Wunsch Nutzer)
 
@@ -46,7 +46,8 @@ Die Idee: die gemeinsamen Maßnahmenthemen beschreiben und die Seite teilweise a
 
 ## 4. Sonstiges Offenes
 
-- [ ] Design: Entscheidung zu Ansatz A, B oder C steht aus.
+- [x] Design: Ansatz C, beginnend mit der Startseite (KI-Entscheidung vom 2.1.2027, `docs/pruefprotokoll/2027-01-02-entscheidungen.md`). Nicht begonnen.
+- [ ] Selbst gegenlesen: die sechs KI-Entscheidungen vom 2.1.2027 und die neu gefasste Frage `nist-pr-q3`.
   - A: nur Startseite
   - B: alle Seiten plus neue Start- und Über-mich-Seite
   - C: Seite für Seite
@@ -68,7 +69,7 @@ Einzelheiten in `docs/pruefprotokoll/2026-11-14-wortlautpruefung.md`.
 - [x] BSI-KritisV: gilt am 14.11.2026 weiter (zuletzt geändert 15.5.2026). Nach ihrem § 12 tritt sie außer Kraft, sobald die Rechtsverordnung nach § 4 Abs. 3 und § 5 Abs. 1 KRITIS-Dachgesetz in Kraft tritt.
 - [ ] Beobachten: Sobald diese Verordnung in Kraft ist, die Zusatzzeile „BSI-KritisV“ bei 26 KRITIS-Fragen ersetzen. Stand 2.1.2027: BSI-KritisV unverändert im Bestand.
 - [x] Quellenstand am 27.12.2026 neu geprüft (`docs/pruefprotokoll/2026-12-27-quellenstand.md`): nur das BSIG ist geändert (G v. 30.11.2026). Im Hilfetext von KRITIS `rm-q3` ist der Satz zur Nachweispflicht für die Angriffserkennung gestrichen.
-- [ ] Entscheiden: Neue Pflicht in § 31 Abs. 3 BSIG (automatisierte Übermittlung von Indikatoren an das BSI) hat keine Frage im Tool. Sie greift frühestens zwölf Monate, nachdem das BSI die Anforderungen veröffentlicht hat.
+- [x] § 31 Abs. 3 BSIG: keine bewertete Frage, Hinweis im Hilfetext von KRITIS `rm-q3` (KI-Entscheidung vom 2.1.2027, `docs/pruefprotokoll/2027-01-02-entscheidungen.md`). Beobachten: Sobald das BSI die Anforderungen nach § 31 Abs. 6 veröffentlicht, Frage ergänzen.
 - [ ] Zum 11.12.2027: „§ 65 BSIG“ (Bußgeld) wird § 68 (BGBl. 2026 I Nr. 355). Im Tool stehen 23 Stellen.
 - [x] Gesetz vom 21.12.2026 (BGBl. 2026 I Nr. 412) am 2.1.2027 geprüft: Es ändert die Form der Aufbewahrung (§ 147 Abs. 2 AO, § 257 Abs. 3 HGB), nicht die Fristen. Die Angaben 10 und 8 Jahre in der App stimmen (Nachtrag im Protokoll vom 30.12.2026).
 - [x] Wortlautprotokoll am 27.12.2026 geteilt (50-KB-Grenze): Zwischenstände zu ASVS 4.0.3, C5:2020 und ISA 6.0.2 stehen in `2026-11-14-wortlautpruefung-archiv.md`.
