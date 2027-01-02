@@ -5729,48 +5729,13 @@
       "hero": {
         "title": "IT Security Compass for SMEs",
         "subtitle": "Your structured path to NIS2, GDPR & more — built for small and medium businesses.",
-        "cta": "Which regulations apply to me?",
-        "frameworkBasis": "Based on BSI IT-Grundschutz, ISO 27001, NIS2 Directive, and 8 additional frameworks",
         "heading": "Which IT security rules apply to your business?",
         "lead": "NIS2, GDPR, ISO 27001, TISAX and eleven further frameworks, translated into concrete questions. You see what is missing and where to start.",
         "ctaPrimary": "Start the full check",
         "ctaSecondary": "View all {count} frameworks"
       },
-      "trustBar": {
-        "basis": "BSI IT-Grundschutz based",
-        "regulations": "11 Regulations & Standards",
-        "free": "Free",
-        "anonymous": "Anonymous",
-        "questions": "4 Questions"
-      },
-      "howItWorks": {
-        "title": "How It Works",
-        "step1": {
-          "title": "Orientation",
-          "desc": "4 questions about your industry and size — find out which regulations apply.",
-          "time": "2 min"
-        },
-        "step2": {
-          "title": "Analysis",
-          "desc": "Quick check or full gap analysis per regulation — identify concrete gaps.",
-          "time": "5–20 min"
-        },
-        "step3": {
-          "title": "Measures",
-          "desc": "Prioritized recommendations with costs and timeframes — your plan.",
-          "time": "Instant"
-        }
-      },
       "directAccessTitle": "Go directly to a regulation",
-      "showAllRegulations": "Show {count} more regulations & standards",
-      "startCheck": "Start check",
       "regulationQuestions": "{count} questions",
-      "identity": {
-        "createdBy": "A project by",
-        "authorName": "André Michele Joannou",
-        "authorRole": "IT Specialist for Data and Process Analysis",
-        "projectLabel": "Capstone Project · Retraining 2025/26"
-      },
       "facts": {
         "free": "Free of charge, no sign-up",
         "anonymous": "Anonymous, data stays in your browser"

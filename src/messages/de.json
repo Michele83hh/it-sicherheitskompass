@@ -5729,48 +5729,13 @@
       "hero": {
         "title": "IT-Sicherheitskompass für KMU",
         "subtitle": "Ihr strukturierter Weg zu NIS2, DSGVO & Co. — entwickelt für den Mittelstand.",
-        "cta": "Welche Regelwerke betreffen mich?",
-        "frameworkBasis": "Basierend auf BSI IT-Grundschutz, ISO 27001, NIS2-Richtlinie und 8 weiteren Regelwerken",
         "heading": "Welche IT-Sicherheitsregeln gelten für Ihren Betrieb?",
         "lead": "NIS2, DSGVO, ISO 27001, TISAX und elf weitere Regelwerke, übersetzt in konkrete Fragen. Sie sehen, was fehlt und womit Sie anfangen.",
         "ctaPrimary": "Vollständigen Check starten",
         "ctaSecondary": "Alle {count} Regelwerke ansehen"
       },
-      "trustBar": {
-        "basis": "BSI-Grundschutz basierend",
-        "regulations": "15 Regelwerke & Standards",
-        "free": "Kostenlos",
-        "anonymous": "Anonym",
-        "questions": "4 Fragen"
-      },
-      "howItWorks": {
-        "title": "So funktioniert's",
-        "step1": {
-          "title": "Orientierung",
-          "desc": "4 Fragen zu Branche und Größe — Sie wissen, welche Regelwerke gelten.",
-          "time": "Unter 1 Min."
-        },
-        "step2": {
-          "title": "Analyse",
-          "desc": "Schnellcheck oder vollständige Gap-Analyse pro Regelwerk — konkrete Lücken identifizieren.",
-          "time": "2–15 Min."
-        },
-        "step3": {
-          "title": "Maßnahmen",
-          "desc": "Priorisierte Handlungsempfehlungen mit Kosten und Zeitaufwand — Ihr Plan.",
-          "time": "Sofort"
-        }
-      },
       "directAccessTitle": "Direkt zu einem Regelwerk",
-      "showAllRegulations": "Weitere {count} Regelwerke & Standards anzeigen",
-      "startCheck": "Prüfung starten",
       "regulationQuestions": "{count} Prüffragen",
-      "identity": {
-        "createdBy": "Ein Projekt von",
-        "authorName": "André Michele Joannou",
-        "authorRole": "Fachinformatiker für Daten- und Prozessanalyse",
-        "projectLabel": "Praxisprojekt · Umschulung 2025/26"
-      },
       "facts": {
         "free": "Kostenlos und ohne Anmeldung",
         "anonymous": "Anonym, Daten bleiben im Browser"

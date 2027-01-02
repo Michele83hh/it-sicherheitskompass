@@ -1,6 +1,6 @@
 import { Link } from '@/lib/i18n/routing';
 import { useTranslations } from 'next-intl';
-import { Button } from '@/components/ui/button';
+import { Schibsted_Grotesk, Public_Sans } from 'next/font/google';
 import {
   ArrowRight,
   Shield,
@@ -10,9 +10,6 @@ import {
   Cpu,
   BookOpen,
   Building2,
-  Search,
-  ClipboardCheck,
-  Target,
   Award,
   BadgeCheck,
   CreditCard,
@@ -24,6 +21,24 @@ import {
 } from 'lucide-react';
 import { getRegulation } from '@/lib/regulations/registry';
 import '@/lib/regulations/init';
+
+/* Schriften und Farben gelten nur auf dieser Seite (Design vom 2.1.2027, Ansatz C). */
+const display = Schibsted_Grotesk({ subsets: ['latin'], variable: '--font-display' });
+const body = Public_Sans({ subsets: ['latin'], variable: '--font-body' });
+
+const THEME = {
+  '--ink': '#12233f',
+  '--signal': '#1f5bd8',
+  '--signal-dark': '#1747ad',
+  '--mist': '#eef2f7',
+  '--line': '#d7dee8',
+  '--slate': '#5a6b85',
+  fontFamily: 'var(--font-body), system-ui, sans-serif',
+} as React.CSSProperties;
+
+const HEADING = 'font-[family-name:var(--font-display)] font-[650] text-[var(--ink)]';
+const FOCUS = 'focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-[var(--signal)]';
+const WRAP = 'mx-auto max-w-[1160px] px-6';
 
 /* ─── Icon & Style Maps ─── */
 
@@ -63,14 +78,11 @@ const REG_ORDER: string[] = [
   'cis-controls', 'owasp-asvs',
 ];
 
-/* ─── Step Icons ─── */
-
-const STEP_ICONS = [Search, ClipboardCheck, Target] as const;
-
 /* ─── Page ─── */
 
 export default function HubPage() {
   const t = useTranslations('platform.hub');
+  const tFooter = useTranslations('footer');
   const tReg = useTranslations();
 
   const regulations = REG_ORDER
@@ -78,118 +90,90 @@ export default function HubPage() {
     .filter((r): r is NonNullable<typeof r> => r != null);
 
   return (
-    <div className="bg-white">
+    <div className={`${display.variable} ${body.variable} bg-white text-[var(--ink)]`} style={THEME}>
 
-      {/* ══════════════════════════════════════════════════════
-          HERO — Neuer Stil: kompakt, grüner CTA, Trust einzeilig
-         ══════════════════════════════════════════════════════ */}
-      <section className="bg-gradient-to-b from-slate-900 to-slate-800">
-        <div className="mx-auto max-w-5xl px-4 py-10 sm:px-6 sm:py-14 lg:px-8 text-center flex flex-col items-center justify-center min-h-[14rem] sm:min-h-[16rem] lg:min-h-[19rem]">
-          <h1 className="text-3xl font-bold tracking-tight text-white sm:text-4xl">
-            {t('hero.title')}
-          </h1>
-          <p className="mt-4 text-lg text-slate-300 whitespace-pre-line">
-            {t('hero.subtitle')}
-          </p>
+      {/* Einstieg */}
+      <section className={`${WRAP} pt-11 pb-16 lg:pt-[72px] lg:pb-[88px]`}>
+        <h1 className={`${HEADING} max-w-[15ch] text-[clamp(36px,5.2vw,60px)] leading-[1.04] tracking-[-0.025em] hyphens-auto`}>
+          {t('hero.heading')}
+        </h1>
+        <p className="mt-5 max-w-[46ch] text-[19px] leading-relaxed text-[var(--slate)]">
+          {t('hero.lead')}
+        </p>
 
-          <div className="mt-4 flex flex-wrap items-center justify-center gap-x-2 text-sm text-slate-400">
-            <span>{t('trustBar.basis')}</span>
-            <span className="text-slate-600">·</span>
-            <span>{t('trustBar.free')}</span>
-            <span className="text-slate-600">·</span>
-            <span>{t('trustBar.anonymous')}</span>
-            <span className="text-slate-600">·</span>
-            <span>{t('trustBar.questions')}</span>
-          </div>
-        </div>
-      </section>
-
-      {/* ══════════════════════════════════════════════════════
-          SO FUNKTIONIERT'S (3 Schritte) — Original
-         ══════════════════════════════════════════════════════ */}
-      <section className="mx-auto max-w-5xl px-4 py-12 sm:px-6 sm:py-14 lg:px-8">
-        <div className="text-center mb-10">
-          <h2 className="text-2xl font-bold text-foreground">
-            {t('howItWorks.title')}
-          </h2>
-        </div>
-
-        <div className="grid gap-6 sm:grid-cols-3">
-          {[1, 2, 3].map((step) => {
-            const Icon = STEP_ICONS[step - 1];
-            return (
-              <div key={step} className="relative flex flex-col items-center text-center">
-                <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-slate-100 text-slate-700 mb-3">
-                  <Icon className="size-5" />
-                </div>
-
-                {/* Connector */}
-                {step < 3 && (
-                  <div className="hidden sm:block absolute top-6 left-[calc(50%+28px)] w-[calc(100%-56px)] h-px bg-slate-200" aria-hidden="true" />
-                )}
-
-                <h3 className="text-base font-semibold text-foreground mb-1">
-                  {t(`howItWorks.step${step}.title`)}
-                </h3>
-                <p className="text-sm text-muted-foreground leading-relaxed mb-2">
-                  {t(`howItWorks.step${step}.desc`)}
-                </p>
-                <span className="inline-block rounded-full bg-slate-100 px-2.5 py-0.5 text-xs font-medium text-slate-600">
-                  {t(`howItWorks.step${step}.time`)}
-                </span>
-              </div>
-            );
-          })}
-        </div>
-      </section>
-
-      {/* ══════════════════════════════════════════════════════
-          CTA — Zentraler Button zwischen Schritte und Regelwerke
-         ══════════════════════════════════════════════════════ */}
-      <section className="text-center pb-12">
-        <Button
-          size="lg"
-          className="bg-emerald-500 hover:bg-emerald-600 text-white text-lg px-10 py-7 font-semibold rounded-lg shadow-md shadow-emerald-500/20"
-          asChild
-        >
-          <Link href="/navigator">
-            {t('hero.cta')}
-            <ArrowRight className="ml-2 size-5" />
+        <div className="mt-8 flex flex-wrap items-center gap-3">
+          <Link
+            href="/navigator"
+            className={`inline-flex min-h-12 items-center rounded-[6px] bg-[var(--signal)] px-[22px] py-2 text-base font-semibold text-white hover:bg-[var(--signal-dark)] ${FOCUS}`}
+          >
+            {t('hero.ctaPrimary')}
+            <ArrowRight className="ml-2 size-4" aria-hidden="true" />
           </Link>
-        </Button>
+          <a
+            href="#regelwerke"
+            className={`inline-flex min-h-12 items-center rounded-[6px] border border-[var(--line)] bg-white px-[22px] py-2 text-base font-semibold text-[var(--ink)] hover:border-[var(--slate)] ${FOCUS}`}
+          >
+            {t('hero.ctaSecondary', { count: regulations.length })}
+          </a>
+        </div>
+
+        <p className="mt-10 flex flex-wrap gap-x-7 gap-y-2 text-[15px] text-[var(--slate)]">
+          <span>{t('facts.free')}</span>
+          <span>{t('facts.anonymous')}</span>
+          <span>{tFooter('legalDate')}</span>
+        </p>
       </section>
 
-      {/* ══════════════════════════════════════════════════════
-          REGELWERKE — Sortiert nach Kategorien (15 Regelwerke)
-         ══════════════════════════════════════════════════════ */}
-      <section className="border-t border-slate-100">
-        <div className="mx-auto max-w-5xl px-4 py-8 sm:px-6 sm:py-10 lg:px-8">
-          <h2 className="text-center text-lg font-semibold text-muted-foreground mb-6">
+      {/* Ablauf */}
+      <section className="border-t border-[var(--line)]">
+        <div className={`${WRAP} py-16 lg:py-[88px]`}>
+          <h2 className={`${HEADING} max-w-[22ch] text-[clamp(28px,3.4vw,38px)] leading-[1.12] tracking-[-0.018em]`}>
+            {t('steps.title')}
+          </h2>
+          <p className="mt-3.5 max-w-[60ch] text-[17px] text-[var(--slate)]">{t('steps.intro')}</p>
+
+          <ol className="mt-11 grid gap-7 lg:grid-cols-3 lg:gap-10">
+            {([1, 2, 3] as const).map((n) => (
+              <li key={n} className="border-t-2 border-[var(--ink)] pt-[18px]">
+                <span className="mb-2.5 block text-[15px] font-[650] text-[var(--signal)]">{n}</span>
+                <h3 className="text-xl font-[650] text-[var(--ink)]">{t(`steps.s${n}.title`)}</h3>
+                <p className="mt-2 text-base text-[var(--slate)]">{t(`steps.s${n}.desc`)}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      {/* Regelwerke */}
+      <section id="regelwerke" className="scroll-mt-20 border-t border-[var(--line)]">
+        <div className={`${WRAP} py-16 lg:py-[88px]`}>
+          <h2 className={`${HEADING} text-[clamp(28px,3.4vw,38px)] leading-[1.12] tracking-[-0.018em]`}>
             {t('directAccessTitle')}
           </h2>
 
-          <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
+          <div className="mt-9 grid gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
             {regulations.map((reg) => {
               const s = REG_STYLE[reg.id] || REG_STYLE.nis2;
               const Icon = REG_ICON_MAP[reg.icon] || Shield;
               return (
                 <Link
                   key={reg.id}
+                  // eslint-disable-next-line @typescript-eslint/no-explicit-any
                   href={`/${reg.id}` as any}
-                  className="group flex items-center gap-2.5 rounded-lg border border-slate-200 bg-white px-3 py-2.5 transition-colors hover:border-slate-300 hover:bg-slate-50"
+                  className={`group flex items-center gap-3 rounded-[6px] border border-[var(--line)] bg-white px-3.5 py-3 transition-colors hover:border-[var(--slate)] ${FOCUS}`}
                 >
-                  <div className={`flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-lg ${s.bg}`}>
-                    <Icon className={`size-4 ${s.text}`} />
+                  <div className={`flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-[6px] ${s.bg}`}>
+                    <Icon className={`size-[18px] ${s.text}`} />
                   </div>
                   <div className="min-w-0 flex-1">
-                    <p className="text-sm font-semibold text-foreground truncate">
+                    <p className="truncate text-[15.5px] font-semibold text-[var(--ink)]">
                       {tReg(reg.nameKey)}
                     </p>
-                    <p className="text-[11px] text-muted-foreground">
+                    <p className="text-[13px] text-[var(--slate)]">
                       {t('regulationQuestions', { count: reg.questions.length })}
                     </p>
                   </div>
-                  <ArrowRight className="size-3.5 text-muted-foreground opacity-0 group-hover:opacity-100 transition-opacity flex-shrink-0" />
+                  <ArrowRight className="size-4 flex-shrink-0 text-[var(--slate)] opacity-0 transition-opacity group-hover:opacity-100" aria-hidden="true" />
                 </Link>
               );
             })}
@@ -197,17 +181,21 @@ export default function HubPage() {
         </div>
       </section>
 
-      {/* ══════════════════════════════════════════════════════
-          IDENTITÄT — Original
-         ══════════════════════════════════════════════════════ */}
-      <section className="border-t border-slate-100 bg-slate-50 py-6">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="flex flex-col items-center justify-center gap-1 text-sm text-muted-foreground">
-            <span>{t('identity.createdBy')}</span>
-            <span className="font-semibold text-foreground text-base">{t('identity.authorName')}</span>
-            <span>{t('identity.authorRole')}</span>
-            <span className="text-xs mt-1">{t('identity.projectLabel')}</span>
+      {/* Über das Projekt */}
+      <section id="ueber" className="scroll-mt-20 border-t border-[var(--line)]">
+        <div className={`${WRAP} py-16 lg:py-[88px]`}>
+          <h2 className={`${HEADING} max-w-[22ch] text-[clamp(28px,3.4vw,38px)] leading-[1.12] tracking-[-0.018em]`}>
+            {t('about.title')}
+          </h2>
+          <div className="mt-[18px] max-w-[62ch] space-y-3.5 text-[17px] leading-[1.55]">
+            <p>{t('about.p1')}</p>
+            <p>{t('about.p2')}</p>
+            <p>{t('about.p3')}</p>
           </div>
+          <dl className="mt-[26px] text-[15px]">
+            <dt className="font-semibold">{t('about.cvTitle')}</dt>
+            <dd className="mt-0.5 text-[var(--slate)]">{t('about.cvDesc')}</dd>
+          </dl>
         </div>
       </section>
     </div>
